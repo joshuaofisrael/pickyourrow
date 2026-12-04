@@ -20,17 +20,16 @@ const latestNews = [...news].sort((a, b) => b.datePublished.localeCompare(a.date
 const inventoryLine = `${airlines.length} airlines, ${aircraftConfigs.length} aircraft configs, ${guides.length} guides`;
 
 const featuredGuideSlugs = [
+  'best-seats-on-a-737-max-for-sleep',
+  'how-to-pick-an-exit-row',
+  'window-or-aisle-on-a-long-haul-flight',
+  'best-seats-for-families-with-infants',
+  'premium-economy-or-extra-legroom',
+  'where-to-sit-on-a-787-overnight',
   'southwest-assigned-seating-guide',
-  'do-exit-row-seats-recline',
-  'ryanair-737-8200-seats',
   'seat-map-glossary',
-  'cabin-class-primer',
-  'how-pickyourrow-scores-work',
-  'exit-row-tips',
-  'seat-pitch-and-width-explained',
+  'how-to-read-a-seat-map',
   'how-to-verify-your-aircraft-type',
-  'seat-selection-checklist-before-you-fly',
-  'unassigned-seats-versus-paid-selection',
 ];
 const featuredGuides = [
   ...featuredGuideSlugs.map((s) => guides.find((g) => g.slug === s)).filter(Boolean),
@@ -81,6 +80,7 @@ const jsonLd = [
       <a class="btn" href="/airlines/">Browse airlines</a>
       <a class="btn secondary" href="/methodology/">Methodology and sources</a>
       <a class="btn secondary" href="/guides/">Seat selection guides</a>
+      <a class="btn secondary" href="/rss.xml">RSS</a>
     </div>
     <p class="note info">
       Configurations vary by aircraft registration and retrofit. Treat every map as an illustrative schematic and

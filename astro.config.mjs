@@ -24,7 +24,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       // Per airline and per aircraft best seats pages canonicalize to the airline hub and seat map pages.
-      filter: (page) => !unlisted.has(page) && !/\/best-seats\/[^/]+\//.test(page),
+      filter: (page) => !unlisted.has(page) && !/\/best-seats\/[^/]+\//.test(page) && !page.includes('/rss.xml'),
     }),
   ],
 });

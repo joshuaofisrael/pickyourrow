@@ -13,6 +13,7 @@ import { resolveAirlineAircraft, aircraftUrlParam } from '../../../../../lib/res
 import { topSeats, cautionSeats } from '../../../../../lib/scoring';
 import { photoForText } from '../../../../../lib/photos';
 import guides from '../../../../../data/guides.json';
+import seatReviews from '../../../../../data/seat-reviews.json';
 
 export function getStaticPaths() {
   assertLeafMeta(airlines, aircraftConfigs);
@@ -167,7 +168,27 @@ function relatedGuides(seed: string, count = 4) {
   scored.sort((a, b) => b.score - a.score);
   return scored.slice(0, count).map((x) => x.g);
 }
-const related = relatedGuides(config.slug);
+type SeatReview = { slug: string; paragraphs: string[]; related?: string[] };
+const review = (seatReviews as SeatReview[]).find((item) => item.slug === config.slug);
+
+function linkParts(text: string): { text: string; href?: string }[] {
+  return text
+    .split(/(\[[^\]]+\]\(\/[^)]+\))/g)
+    .filter(Boolean)
+    .map((part) => {
+      const match = part.match(/^\[([^\]]+)\]\((\/[^)]+)\)$/);
+      if (!match) return { text: part };
+      return { text: match[1], href: match[2] };
+    });
+}
+
+const pinned = (review?.related ?? [])
+  .map((slug) => guides.find((guide) => guide.slug === slug))
+  .filter((guide): guide is (typeof guides)[number] => Boolean(guide));
+const related = [
+  ...pinned,
+  ...relatedGuides(config.slug, 6).filter((guide) => !pinned.some((item) => item.slug === guide.slug)),
+].slice(0, 4);
 const relatedItems = related.map((g) => ({
   href: `/guides/${g.slug}/`,
   title: softenProseDashes(g.title),
@@ -217,6 +238,17 @@ const compareLinks = [
       Green highlighted seats are sample editorial picks ({tops.map((s) => s.seatId).join(', ')}).
       Full rankings and caution seats are <a href="#ranked-seats">below</a>.
     </p>
+
+    {review && (
+      <section class="prose" aria-labelledby="cabin-notes">
+        <h2 id="cabin-notes">How to choose a seat on this {config.aircraftType}</h2>
+        {review.paragraphs.map((paragraph) => (
+          <p>
+            {linkParts(paragraph).map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
+          </p>
+        ))}
+      </section>
+    )}
 
     <OverheadView config={config} />
 

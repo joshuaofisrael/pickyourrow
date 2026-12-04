@@ -48,6 +48,7 @@ const fullTitle = title.includes('Pick Your Row') ? title : `${title} · Pick Yo
     )}
     {!ogImage && <meta name="twitter:card" content="summary" />}
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" type="application/rss+xml" title="Pick Your Row guides and news" href="https://pickyourrow.com/rss.xml" />
     {jsonLd && (
       <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     )}

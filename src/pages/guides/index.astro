@@ -5,7 +5,18 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import guides from '../../data/guides.json';
 import { breadcrumbItemList } from '../../lib/schema';
 
-const featuredSlugs = ['seat-map-glossary', 'cabin-class-primer', 'how-pickyourrow-scores-work', 'exit-row-tips'];
+const featuredSlugs = [
+  'best-seats-on-a-737-max-for-sleep',
+  'how-to-pick-an-exit-row',
+  'window-or-aisle-on-a-long-haul-flight',
+  'best-seats-for-families-with-infants',
+  'premium-economy-or-extra-legroom',
+  'seats-to-avoid-near-a-lavatory',
+  'best-seats-for-tall-travelers',
+  'where-to-sit-on-a-787-overnight',
+  'how-to-choose-an-economy-seat-on-a-777',
+  'what-a-missing-row-on-a-seat-map-means',
+];
 const featured = featuredSlugs.flatMap((s) => {
   const guide = guides.find((g) => g.slug === s);
   return guide ? [guide] : [];
@@ -38,6 +49,7 @@ const jsonLd = breadcrumbItemList({
       Original Pick Your Row articles on reading a seat map, choosing a row, and understanding cabin products.
       Each card below is one published guide. For scoring rules and outbound citations to public authorities, see
       <a href="/methodology/">Methodology and sources</a>.
+      New cabin articles are also in the <a href="/rss.xml">RSS feed</a>.
     </p>
     <Photo name="window-view" variant="banner" />
     <nav class="hub-links" aria-label="Related hubs">

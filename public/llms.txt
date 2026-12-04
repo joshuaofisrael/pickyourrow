@@ -1,6 +1,6 @@
 # Pick Your Row
 
-> Pick Your Row (pickyourrow.com) publishes original, illustrative airline seat maps and editorial best seat picks for 188 typical cabin configurations across 56 airlines and 33 aircraft types, plus 64 evergreen guides on choosing a seat. The maps are drawn from publicly known typical cabin facts, are not scraped from airlines or other seat map sites, and can differ from the aircraft on a given flight, so always confirm seats with the airline. Pick Your Row is not affiliated with, endorsed by, or sponsored by any airline.
+> Pick Your Row (pickyourrow.com) publishes original, illustrative airline seat maps and editorial best seat picks for 188 typical cabin configurations across 56 airlines and 33 aircraft types, plus 74 evergreen guides on choosing a seat. The maps are drawn from publicly known typical cabin facts, are not scraped from airlines or other seat map sites, and can differ from the aircraft on a given flight, so always confirm seats with the airline. Pick Your Row is not affiliated with, endorsed by, or sponsored by any airline.
 
 Ownership, governing law and legal contact details are on the Terms page: https://pickyourrow.com/terms/
 
@@ -34,6 +34,16 @@ Seat scores and picks are editorial opinions for planning, not guarantees and no
 - [Airbus A220 seats](https://pickyourrow.com/guides/airbus-a220-seat-guide/): Which side has the two seat pair, and how Delta, JetBlue, Air Canada, and Breeze fit the cabin.
 - [Basic economy seat selection](https://pickyourrow.com/guides/basic-economy-seat-selection/): Who lets you pick a seat, and when the seat is assigned, from each airline's own pages.
 - [Family seating rules](https://pickyourrow.com/guides/family-seating-rules/): Which US airlines seat a child next to you at no extra cost.
+- [Best seats on a 737 MAX for sleep](https://pickyourrow.com/guides/best-seats-on-a-737-max-for-sleep/): Quiet windows on the Southwest and Alaska MAX drawings, without invented pitch numbers.
+- [How to pick an exit row](https://pickyourrow.com/guides/how-to-pick-an-exit-row/): Eligibility, recline, and the exit row numbers on the narrowbodies we draw.
+- [Window or aisle on a long haul flight](https://pickyourrow.com/guides/window-or-aisle-on-a-long-haul-flight/): How a second aisle and a window pair change the choice on our widebody drawings.
+- [Best seats for families with infants](https://pickyourrow.com/guides/best-seats-for-families-with-infants/): Why exit rows are the wrong plan, and how to use a bulkhead without inventing a bassinet.
+- [Premium economy or extra legroom](https://pickyourrow.com/guides/premium-economy-or-extra-legroom/): How to tell a separate premium cabin from an economy seat with more floor.
+- [Seats to avoid near a lavatory](https://pickyourrow.com/guides/seats-to-avoid-near-a-lavatory/): Lavatory rows on our drawings, including exits that sit beside one.
+- [Best seats for tall travelers](https://pickyourrow.com/guides/best-seats-for-tall-travelers/): Exit rows, extra legroom blocks, and the published inches we will actually cite.
+- [Where to sit on a 787 overnight](https://pickyourrow.com/guides/where-to-sit-on-a-787-overnight/): Sleep rows on the United, American, and Hawaiian 787 drawings.
+- [How to choose an economy seat on a 777](https://pickyourrow.com/guides/how-to-choose-an-economy-seat-on-a-777/): Letters and lavatory exits on the United and American 777 drawings.
+- [What a missing row on a seat map means](https://pickyourrow.com/guides/what-a-missing-row-on-a-seat-map-means/): Skipped numbers, partial rows, and why a gap is not a lavatory.
 
 ## Top airline hubs
 

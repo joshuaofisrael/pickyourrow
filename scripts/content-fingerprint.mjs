@@ -121,6 +121,13 @@ export function contentHashes() {
   const aircraft = JSON.parse(read('src/data/aircraft.json'));
   const guides = JSON.parse(read('src/data/guides.json'));
   const news = JSON.parse(read('src/data/news.json'));
+  let seatReviews = [];
+  try {
+    seatReviews = JSON.parse(read('src/data/seat-reviews.json'));
+  } catch {
+    seatReviews = [];
+  }
+  const reviewBySlug = new Map(seatReviews.map((review) => [review.slug, review]));
   let seatPitch = [];
   try {
     seatPitch = JSON.parse(read('src/data/seat-pitch.json'));
@@ -197,11 +204,30 @@ export function contentHashes() {
     });
   }
   for (const config of aircraft) {
+    const review = reviewBySlug.get(config.slug);
     put(`/airlines/${config.airlineSlug}/${aircraftParam(config)}/seat-map/`, {
       config,
       booking,
+      ...(review ? { review } : {}),
     });
   }
+  put(
+    '/rss.xml',
+    {
+      guides: guides.map((guide) => ({
+        slug: guide.slug,
+        title: guide.title,
+        description: guide.description,
+        date: guide.dateModified ?? guide.updated ?? guide.datePublished ?? guide.published ?? '',
+      })),
+      news: news.map((item) => ({
+        slug: item.slug,
+        title: item.title,
+        description: item.description,
+        datePublished: item.datePublished,
+      })),
+    },
+  );
   for (const [slug, configs] of byType) {
     put(`/aircraft/${slug}/`, { configs: configs.map(summarizeConfig) });
   }
