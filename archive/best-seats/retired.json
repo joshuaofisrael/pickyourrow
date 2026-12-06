@@ -1,0 +1,825 @@
+{
+  "note": "Best seats URLs retired because the drawn cabin matched another airline of the same aircraft type. The configs remain in src/data/aircraft.json. This file is the backup of what those URLs described on 6 December 2026.",
+  "checkedOn": "2026-12-06",
+  "retired": [
+    {
+      "url": "/best-seats/ryanair/737-800/",
+      "redirectTo": "/aircraft/737-800/",
+      "reason": "Same drawn cabin as Norwegian (norwegian-737-800). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/norwegian/737-800/",
+      "config": {
+        "configNote": "Illustrative schematic from publicly known typical layout facts. Actual seat counts and exit rows vary by registration and retrofit.",
+        "slug": "ryanair-737-800",
+        "airlineSlug": "ryanair",
+        "aircraftType": "Boeing 737-800",
+        "aircraftFamily": "737",
+        "name": "Ryanair 737-800 (typical)",
+        "totalSeatsApprox": 189,
+        "cabins": [
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 1,
+            "endRow": 33,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          1,
+          16,
+          17
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 16,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 17,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 33,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 33,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "High-density single-cabin 3-3 typical of Ryanair 737-800 operations (~189 seats common).",
+          "Front and overwing rows are often paid Priority / Extra Legroom seats."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/easyjet/a320neo/",
+      "redirectTo": "/aircraft/a320neo/",
+      "reason": "Same drawn cabin as Spirit Airlines (spirit-a320neo). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/spirit/a320neo/",
+      "config": {
+        "slug": "easyjet-a320neo",
+        "airlineSlug": "easyjet",
+        "aircraftType": "Airbus A320neo",
+        "aircraftFamily": "A320",
+        "name": "easyJet A320neo (typical)",
+        "configNote": "Illustrative schematic from publicly known typical layout facts. Actual seat counts and exit rows vary by registration and retrofit.",
+        "totalSeatsApprox": 186,
+        "cabins": [
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 1,
+            "endRow": 31,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          1,
+          11,
+          12
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 11,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 12,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 31,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 31,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "Typical high density neo single cabin used across much of the easyJet network.",
+          "Up Front and Extra Legroom rows often sit at the front and overwing exits."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/wizz-air/a320neo/",
+      "redirectTo": "/aircraft/a320neo/",
+      "reason": "Same drawn cabin as Spirit Airlines (spirit-a320neo). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/spirit/a320neo/",
+      "config": {
+        "slug": "wizz-air-a320neo",
+        "airlineSlug": "wizz-air",
+        "aircraftType": "Airbus A320neo",
+        "aircraftFamily": "A320",
+        "name": "Wizz Air A320neo (typical)",
+        "configNote": "Illustrative schematic from publicly known typical layout facts. Actual seat counts and exit rows vary by registration and retrofit.",
+        "totalSeatsApprox": 186,
+        "cabins": [
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 1,
+            "endRow": 31,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          1,
+          11,
+          12
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 11,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 12,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 31,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 31,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "ULCC single cabin neo. Almost every seat is a paid selection in practice.",
+          "Front and exit rows usually price highest in the seat map."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/frontier/a321neo/",
+      "redirectTo": "/aircraft/a321neo/",
+      "reason": "Same drawn cabin as Spirit Airlines (spirit-a321neo). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/spirit/a321neo/",
+      "config": {
+        "slug": "frontier-a321neo",
+        "airlineSlug": "frontier",
+        "aircraftType": "Airbus A321neo",
+        "aircraftFamily": "A321",
+        "name": "Frontier A321neo (typical)",
+        "configNote": "Illustrative schematic from publicly known typical layout facts. Actual seat counts and exit rows vary by registration and retrofit.",
+        "totalSeatsApprox": 230,
+        "cabins": [
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 1,
+            "endRow": 39,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          1,
+          16,
+          17
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 16,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 17,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 39,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 39,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "Higher-capacity A321neo ULCC schematic with dense 3-3 seating.",
+          "Forward and overwing rows are the usual premium-seat upsells."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/iberia/a321/",
+      "redirectTo": "/aircraft/a321/",
+      "reason": "Same drawn cabin as ANA (All Nippon Airways) (ana-a321). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/ana/a321/",
+      "config": {
+        "slug": "iberia-a321",
+        "airlineSlug": "iberia",
+        "aircraftType": "Airbus A321",
+        "aircraftFamily": "A321",
+        "name": "Iberia A321 (typical)",
+        "configNote": "Illustrative schematic from publicly known typical layout facts. Actual seat counts and exit rows vary by registration and retrofit.",
+        "totalSeatsApprox": 201,
+        "cabins": [
+          {
+            "id": "biz",
+            "cabinClass": "business",
+            "label": "Business",
+            "startRow": 1,
+            "endRow": 3,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "F"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 8,
+            "endRow": 38,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          16,
+          17
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 0,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 3,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 16,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 17,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 38,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 38,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "Short/medium-haul A321 with a small business cabin and dense 3-3 economy.",
+          "Some leisure flights may open business as economy — schematic remains dual-cabin for orientation."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/wizz-air/a320/",
+      "redirectTo": "/aircraft/a320/",
+      "reason": "Same drawn cabin as Aer Lingus (aer-lingus-a320). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/aer-lingus/a320/",
+      "config": {
+        "slug": "wizz-air-a320",
+        "airlineSlug": "wizz-air",
+        "aircraftType": "Airbus A320",
+        "aircraftFamily": "A320",
+        "name": "Wizz Air A320 (typical)",
+        "configNote": "Illustrative schematic from publicly known typical layout facts. Actual seat counts and exit rows vary by registration and retrofit.",
+        "totalSeatsApprox": 180,
+        "cabins": [
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 1,
+            "endRow": 30,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          1,
+          12,
+          13
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 0,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 1,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 12,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 13,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 30,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 30,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "High-density ULCC single-cabin schematic (~180 seats on many A320s per public fleet tables).",
+          "Public refs: Wizz Air About Us fleet section (wizzair.com); Wikipedia — Wizz Air fleet table.",
+          "Paid seat selection is the norm — confirm exit-row eligibility on the live booking map."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/finnair/a320/",
+      "redirectTo": "/aircraft/a320/",
+      "reason": "Same drawn cabin as Austrian Airlines (austrian-a320). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/austrian/a320/",
+      "config": {
+        "slug": "finnair-a320",
+        "airlineSlug": "finnair",
+        "aircraftType": "Airbus A320",
+        "aircraftFamily": "A320",
+        "name": "Finnair A320 (typical)",
+        "configNote": "Illustrative schematic built from public seat count facts for the version named here. Row numbers are simplified and exit rows are approximate; actual layouts vary by registration and retrofit. Check the airline seat map before you choose.",
+        "totalSeatsApprox": 174,
+        "cabins": [
+          {
+            "id": "b1",
+            "cabinClass": "business",
+            "label": "Business (middle seat kept free)",
+            "startRow": 1,
+            "endRow": 4,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "e2",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 7,
+            "endRow": 31,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "F"
+                ]
+              }
+            ]
+          }
+        ],
+        "exitRows": [
+          7,
+          19
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both",
+            "note": "Forward galley"
+          },
+          {
+            "afterRow": 4,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 7,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 19,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 18,
+            "type": "lav",
+            "side": "both",
+            "note": "Mid cabin lavatories typical"
+          },
+          {
+            "afterRow": 31,
+            "type": "lav",
+            "side": "both",
+            "note": "Aft lavatories"
+          },
+          {
+            "afterRow": 31,
+            "type": "galley",
+            "side": "center",
+            "note": "Aft galley"
+          }
+        ],
+        "notes": [
+          "Public refs: Finnair fleet — A320 (finnair.com); Wikipedia — Finnair.",
+          "Confirm exact business block size; Finnair sizes short-haul business dynamically.",
+          "Seat counts follow the public fleet figures: A320 174 seats."
+        ]
+      }
+    },
+    {
+      "url": "/best-seats/thai-airways/787-8/",
+      "redirectTo": "/aircraft/787-8/",
+      "reason": "Same drawn cabin as Air India (air-india-787-8). Kept one shortlist and pointed this URL at the aircraft page.",
+      "keeperBestSeats": "/best-seats/air-india/787-8/",
+      "config": {
+        "slug": "thai-airways-787-8",
+        "airlineSlug": "thai-airways",
+        "aircraftType": "Boeing 787-8",
+        "aircraftFamily": "787",
+        "name": "Thai Airways 787-8 (typical)",
+        "configNote": "Illustrative schematic from publicly known typical wide body layout facts. Subfleets differ substantially. Confirm with your airline.",
+        "totalSeatsApprox": 256,
+        "cabins": [
+          {
+            "id": "biz",
+            "cabinClass": "business",
+            "label": "Business",
+            "startRow": 1,
+            "endRow": 6,
+            "layout": [
+              {
+                "letters": [
+                  "A"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "G"
+                ]
+              },
+              {
+                "letters": [
+                  "K"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "prem",
+            "cabinClass": "premium",
+            "label": "Premium Economy",
+            "startRow": 11,
+            "endRow": 14,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "G"
+                ]
+              },
+              {
+                "letters": [
+                  "H",
+                  "K"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "eco",
+            "cabinClass": "economy",
+            "label": "Economy",
+            "startRow": 20,
+            "endRow": 42,
+            "layout": [
+              {
+                "letters": [
+                  "A",
+                  "B",
+                  "C"
+                ]
+              },
+              {
+                "letters": [
+                  "D",
+                  "E",
+                  "G"
+                ]
+              },
+              {
+                "letters": [
+                  "H",
+                  "J",
+                  "K"
+                ]
+              }
+            ],
+            "missingRows": [
+              30
+            ]
+          }
+        ],
+        "exitRows": [
+          20,
+          31
+        ],
+        "facilities": [
+          {
+            "afterRow": 0,
+            "type": "galley",
+            "side": "both"
+          },
+          {
+            "afterRow": 6,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 6,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 10,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 14,
+            "type": "bulkhead",
+            "side": "both"
+          },
+          {
+            "afterRow": 20,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 31,
+            "type": "exit",
+            "side": "both"
+          },
+          {
+            "afterRow": 29,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 42,
+            "type": "lav",
+            "side": "both"
+          },
+          {
+            "afterRow": 42,
+            "type": "galley",
+            "side": "center"
+          }
+        ],
+        "notes": [
+          "787-8 three class schematic on Thai Airways medium and long haul sectors.",
+          "Public refs: Thai Airways Dreamliner pages. Boeing 787 overview.",
+          "Window alignment and bassinet bulkheads vary. Confirm facilities on your ticketed aircraft."
+        ]
+      }
+    }
+  ]
+}

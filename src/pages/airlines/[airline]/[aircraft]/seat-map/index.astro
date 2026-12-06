@@ -6,7 +6,8 @@ import BookingCTA from '../../../../../components/BookingCTA.astro';
 import Byline from '../../../../../components/Byline.astro';
 import RelatedReads from '../../../../../components/RelatedReads.astro';
 import CompareBox from '../../../../../components/CompareBox.astro';
-import { airlines, aircraftConfigs, layoutString } from '../../../../../data';
+import { airlines, aircraftConfigs, assertDominantLayouts, layoutString } from '../../../../../data';
+import { lookupShared } from '../../../../../lib/configDuplicates.mjs';
 import { assertLeafMeta, leafDescription, leafHeading, leafTitle, softenProseDashes } from '../../../../../lib/leafMeta';
 import { peerSeatMaps, siblingSeatMaps, typeHubAnchor, typeHubPath } from '../../../../../lib/relatedSeatMaps';
 import { resolveAirlineAircraft, aircraftUrlParam } from '../../../../../lib/resolve';
@@ -17,6 +18,7 @@ import seatReviews from '../../../../../data/seat-reviews.json';
 
 export function getStaticPaths() {
   assertLeafMeta(airlines, aircraftConfigs);
+  assertDominantLayouts(aircraftConfigs);
   return aircraftConfigs.map((c) => ({
     params: {
       airline: c.airlineSlug,
@@ -32,7 +34,12 @@ const { airline, config } = resolved;
 const tops = topSeats(config, 5);
 const rankedTops = topSeats(config, 10);
 const cautions = cautionSeats(config, 6);
-const bestSeatsHref = `/best-seats/${airline.slug}/${acParam}/`;
+const sharedCabin = lookupShared(config.slug);
+const keptShortlist = sharedCabin?.group.keeperBestSeatsPath;
+const bestSeatsHref =
+  sharedCabin && !sharedCabin.member.keeper && keptShortlist
+    ? keptShortlist
+    : `/best-seats/${airline.slug}/${acParam}/`;
 const typeHubHref = typeHubPath(config);
 const typeHubLabel = typeHubAnchor(config.aircraftType);
 const siblingMaps = siblingSeatMaps(config, airlines, aircraftConfigs);
@@ -115,6 +122,7 @@ const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
 ];
 
 const pagePath = `/airlines/${airline.slug}/${acParam}/seat-map/`;
+const canonicalPath = sharedCabin && !sharedCabin.member.keeper ? typeHubHref : pagePath;
 const pageTitle = leafTitle(airline, config);
 const pageDescription = leafDescription(airline, config);
 const heading = leafHeading(airline, config);
@@ -207,7 +215,7 @@ const compareLinks = [
 <BaseLayout
   title={pageTitle}
   description={pageDescription}
-  canonicalPath={pagePath}
+  canonicalPath={canonicalPath}
   jsonLd={jsonLd}
 >
   <div class="wrap">
@@ -225,6 +233,13 @@ const compareLinks = [
       Exit rows {config.exitRows.join(', ') || 'none marked'}. Cabins: {cabinSummary}.
     </p>
     <p class="note">{softenProseDashes(config.configNote)}</p>
+    {sharedCabin && !sharedCabin.member.keeper && (
+      <p class="note">
+        This drawing matches the {sharedCabin.group.keeperAirline} cabin seat for seat.
+        The aircraft page compares the airlines that share it.
+        The {sharedCabin.group.keeperAirline} best seats page is the shortlist.
+      </p>
+    )}
 
     <div class="sticky-best-cta" aria-label="Quick actions">
       <a class="btn" href={bestSeatsHref}>Editorial best seats</a>

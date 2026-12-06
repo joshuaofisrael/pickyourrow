@@ -10,6 +10,7 @@
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { nonCanonicalSeatMapPaths, retiredBestSeatRedirects } from '../src/lib/configDuplicates.mjs';
 
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
 const distRoot = normalize(dist);
@@ -18,6 +19,8 @@ const SITE = 'https://pickyourrow.com';
 
 const airlines = JSON.parse(readFileSync(new URL('../src/data/airlines.json', import.meta.url), 'utf8'));
 const configs = JSON.parse(readFileSync(new URL('../src/data/aircraft.json', import.meta.url), 'utf8'));
+const retiredBestSeats = retiredBestSeatRedirects();
+const nonCanonicalSeatMaps = new Set(nonCanonicalSeatMapPaths());
 
 function decode(value) {
   return value
@@ -305,9 +308,21 @@ for (const config of configs) {
   }
 
   const bestPath = seatMap.replace('/airlines/', '/best-seats/').replace(/\/seat-map\/$/, '/');
+  const retiredTarget = retiredBestSeats[bestPath];
   const best = readPage(bestPath);
   if (!best) {
     failures.push(`Missing best seats page ${bestPath}`);
+    continue;
+  }
+  if (retiredTarget) {
+    const refresh = best.html.match(/http-equiv="refresh"[^>]*url=([^";]+)/i);
+    const canonical = best.html.match(/<link rel="canonical" href="([^"]+)"/i);
+    const targetPath = retiredTarget.endsWith('/') ? retiredTarget : `${retiredTarget}/`;
+    const refreshOk = refresh && (refresh[1] === targetPath || refresh[1].endsWith(targetPath));
+    const canonicalOk = canonical && canonical[1].endsWith(targetPath);
+    if (!refreshOk || !canonicalOk) {
+      failures.push(`${bestPath}: retired best seats page should redirect to ${targetPath}`);
+    }
     continue;
   }
   const bestAnchors = anchors(best.html);
@@ -367,8 +382,33 @@ const sitemap = readFileSync(join(dist, 'sitemap-0.xml'), 'utf8');
 if (!sitemapIndex.includes('sitemap-0.xml')) failures.push('sitemap-index.xml does not reference sitemap-0.xml');
 const locs = [...sitemap.matchAll(/<loc>([^<]*)<\/loc>/g)].map((match) => decode(match[1]));
 for (const config of configs) {
-  const loc = `${SITE}${seatMapPath(config)}`;
+  const path = seatMapPath(config);
+  const loc = `${SITE}${path}`;
+  if (nonCanonicalSeatMaps.has(path)) {
+    if (locs.includes(loc)) failures.push(`Sitemap should omit shared cabin copy ${loc}`);
+    const page = readPage(path);
+    const typeHub = typeHubPath(config);
+    const canonical = page?.html.match(/<link rel="canonical" href="([^"]+)"/i);
+    if (!canonical || !canonical[1].endsWith(typeHub)) {
+      failures.push(`${path}: shared cabin copy should canonicalize to ${typeHub}`);
+    }
+    continue;
+  }
   if (!locs.includes(loc)) failures.push(`Sitemap is missing ${loc}`);
+}
+
+const redirectsFile = join(dist, '_redirects');
+if (!existsSync(redirectsFile)) {
+  failures.push('dist/_redirects is missing. Cloudflare Pages needs it for HTTP 301s.');
+} else {
+  const rules = readFileSync(redirectsFile, 'utf8')
+    .split('\n')
+    .map((line) => line.trim())
+    .filter((line) => line && !line.startsWith('#'));
+  for (const [from, to] of Object.entries(retiredBestSeats)) {
+    const rule = `${from} ${to} 301`;
+    if (!rules.includes(rule)) failures.push(`_redirects is missing ${rule}`);
+  }
 }
 
 if (failures.length > 0) {

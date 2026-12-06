@@ -1,0 +1,10 @@
+# Retired best seats URLs. Same drawn cabin as another airline of this type.
+# HTTP 301 to the aircraft page. Snapshots live in archive/best-seats/retired.json.
+/best-seats/easyjet/a320neo/ /aircraft/a320neo/ 301
+/best-seats/finnair/a320/ /aircraft/a320/ 301
+/best-seats/frontier/a321neo/ /aircraft/a321neo/ 301
+/best-seats/iberia/a321/ /aircraft/a321/ 301
+/best-seats/ryanair/737-800/ /aircraft/737-800/ 301
+/best-seats/thai-airways/787-8/ /aircraft/787-8/ 301
+/best-seats/wizz-air/a320/ /aircraft/a320/ 301
+/best-seats/wizz-air/a320neo/ /aircraft/a320neo/ 301

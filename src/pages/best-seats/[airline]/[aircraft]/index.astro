@@ -6,6 +6,8 @@ import Byline from '../../../../components/Byline.astro';
 import RelatedReads from '../../../../components/RelatedReads.astro';
 import CompareBox from '../../../../components/CompareBox.astro';
 import { aircraftConfigs } from '../../../../data';
+import { bestSeatReasoning } from '../../../../lib/bestSeatCopy';
+import { lookupShared } from '../../../../lib/configDuplicates.mjs';
 import { seatMapAnchor, typeHubAnchor, typeHubPath } from '../../../../lib/relatedSeatMaps';
 import { resolveAirlineAircraft, aircraftUrlParam } from '../../../../lib/resolve';
 import { topSeats, cautionSeats } from '../../../../lib/scoring';
@@ -13,12 +15,17 @@ import { photoForText } from '../../../../lib/photos';
 import guides from '../../../../data/guides.json';
 
 export function getStaticPaths() {
-  return aircraftConfigs.map((c) => ({
-    params: {
-      airline: c.airlineSlug,
-      aircraft: aircraftUrlParam(c),
-    },
-  }));
+  return aircraftConfigs
+    .filter((c) => {
+      const shared = lookupShared(c.slug);
+      return !shared || shared.member.keeper;
+    })
+    .map((c) => ({
+      params: {
+        airline: c.airlineSlug,
+        aircraft: aircraftUrlParam(c),
+      },
+    }));
 }
 
 const { airline: aSlug, aircraft: acParam } = Astro.params;
@@ -122,6 +129,34 @@ const moreAdvice = guides
     description: g.description,
     photo: photoForText(g.title, g.slug),
   }));
+
+function listAnd(names: string[]): string {
+  if (names.length <= 1) return names[0] ?? '';
+  if (names.length === 2) return `${names[0]} and ${names[1]}`;
+  return `${names.slice(0, -1).join(', ')}, and ${names[names.length - 1]}`;
+}
+
+const sharedCabin = lookupShared(config.slug);
+const copiedAirlines = sharedCabin
+  ? sharedCabin.group.members.filter((member) => !member.keeper).map((member) => member.airlineName)
+  : [];
+const sharedSentence =
+  copiedAirlines.length === 0
+    ? ''
+    : copiedAirlines.length === 1
+      ? `${copiedAirlines[0]} draws this same cabin. That best seats URL redirects to the aircraft page, so the same rows are not published twice.`
+      : `${listAnd(copiedAirlines)} draw this same cabin. Those best seats URLs redirect to the aircraft page, so the same rows are not published twice.`;
+const reasoning = [...bestSeatReasoning(config), ...(sharedSentence ? [sharedSentence] : [])];
+
+function assertNoDash(text: string) {
+  const labels = [airline.name, config.aircraftType, ...copiedAirlines].sort((a, b) => b.length - a.length);
+  let stripped = text;
+  for (const label of labels) stripped = stripped.split(label).join('');
+  if (/[-–—]/.test(stripped)) {
+    throw new Error(`Best seats prose contains a dash (${config.slug}): ${stripped}`);
+  }
+}
+for (const paragraph of reasoning) assertNoDash(paragraph);
 ---
 <BaseLayout
   title={`Best seats on ${airline.name} ${config.aircraftType} (editorial)`}
@@ -161,6 +196,15 @@ const moreAdvice = guides
         Full rules: <a href="/methodology/">Methodology</a>.
       </p>
       <p class="muted" style="margin-bottom:0">{config.configNote}</p>
+    </section>
+
+    <section class="prose" aria-labelledby="why-these-rows">
+      <h2 id="why-these-rows">Why these rows</h2>
+      {reasoning.map((paragraph) => <p>{paragraph}</p>)}
+      <p>
+        Carrier rules for door rows are in <a href="/guides/exit-row-tips/">exit row tips</a>.
+        Score rules are in the <a href="/methodology/">methodology</a>.
+      </p>
     </section>
 
     <div class="sticky-best-cta" aria-label="Quick actions">

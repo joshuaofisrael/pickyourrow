@@ -3,6 +3,7 @@ import Photo from '../../components/Photo.astro';
 import { photoForText, pickPhoto, photoForAircraft } from '../../lib/photos';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { airlines, getUniqueAircraftTypes, layoutString } from '../../data';
+import { bestSeatsLink, crossTypeShares, sharedCabinGroups } from '../../lib/configDuplicates.mjs';
 import { shortAircraftType } from '../../lib/leafMeta';
 import { aircraftUrlParam } from '../../lib/resolve';
 import { breadcrumbItemList } from '../../lib/schema';
@@ -182,7 +183,15 @@ const heading = typeHubHeading(entry);
 const intro = typeHubIntro(entry);
 const analysis = typeHubAnalysis(entry, airlines);
 const caption = typeHubCaption(entry);
-const allowedLabels = [entry.label, shortAircraftType(entry.label), ...airlineNames].sort((a, b) => b.length - a.length);
+const allowedLabels = [
+  entry.label,
+  shortAircraftType(entry.label),
+  ...airlineNames,
+  ...sharedCabinGroups()
+    .filter((group) => group.aircraftType === entry.label)
+    .flatMap((group) => group.members.map((member) => member.airlineName)),
+  ...crossTypeShares(entry.label).flatMap((share) => [share.otherType, share.here, ...share.airlines]),
+].sort((a, b) => b.length - a.length);
 
 function assertNoDash(kind: string, raw: string) {
   let stripped = raw;
@@ -202,6 +211,37 @@ assertNoDash('Intro', intro);
 assertNoDash('Analysis', analysis);
 assertNoDash('Caption', caption);
 assertNoDash('Cabin count note', CABIN_COUNT_NOTE);
+
+function sameCabinSentences(): string {
+  const parts: string[] = [];
+  for (const group of sharedCabinGroups().filter((item) => item.aircraftType === entry.label)) {
+    const others = group.members.filter((member) => !member.keeper).map((member) => member.airlineName);
+    if (others.length === 1) {
+      parts.push(
+        `${others[0]} uses the same drawn cabin as ${group.keeperAirline}. That best seats URL redirects to this aircraft page. The ${group.keeperAirline} shortlist is the one we keep.`,
+      );
+    } else if (others.length > 1) {
+      parts.push(
+        `${listNames(others)} use the same drawn cabin as ${group.keeperAirline}. Those best seats URLs redirect to this aircraft page. The ${group.keeperAirline} shortlist is the one we keep.`,
+      );
+    }
+  }
+  for (const share of crossTypeShares(entry.label)) {
+    const others = share.airlines.filter((name) => name !== share.here);
+    if (share.airlines.includes(share.here) && others.length === 0) {
+      parts.push(`${share.here} draws this same cabin on the ${share.otherType} page as well.`);
+    } else if (share.airlines.includes(share.here)) {
+      parts.push(
+        `${share.here} draws this same cabin on the ${share.otherType} page as well, along with ${listNames(others)}.`,
+      );
+    } else {
+      parts.push(`${share.here} uses the same drawing as ${listNames(share.airlines)} on the ${share.otherType} page.`);
+    }
+  }
+  return parts.join(' ');
+}
+const shareCopy = sameCabinSentences();
+if (shareCopy) assertNoDash('Shared cabin note', shareCopy);
 
 const jsonLd = [
   ...breadcrumbItemList({
@@ -263,6 +303,7 @@ const jsonLd = [
     <section aria-labelledby="layout-comparison">
       <h2 id="layout-comparison">Airline layout comparison</h2>
       <p>{analysis}</p>
+      {shareCopy && <p>{shareCopy}</p>}
       <p class="muted">{CABIN_COUNT_NOTE}</p>
       <div class="table-scroll">
         <table class="fleet type-compare">
@@ -281,6 +322,7 @@ const jsonLd = [
           <tbody>
             {namedConfigs.map(({ config, airline }) => {
               const ap = aircraftUrlParam(config);
+              const best = bestSeatsLink(config);
               return (
                 <tr>
                   <th scope="row"><a href={`/airlines/${airline.slug}/`}>{airline.name}</a></th>
@@ -289,7 +331,7 @@ const jsonLd = [
                   <td>{layoutString(config)}</td>
                   <td>{exitRowPhrase(config)}</td>
                   <td><a href={`/airlines/${airline.slug}/${ap}/seat-map/`}>Seat map</a></td>
-                  <td><a href={`/best-seats/${airline.slug}/${ap}/`}>Best seats</a></td>
+                  <td><a href={best.href}>{best.label}</a></td>
                 </tr>
               );
             })}
@@ -301,12 +343,13 @@ const jsonLd = [
       {entry.configs.map((c) => {
         const airline = airlines.find((a) => a.slug === c.airlineSlug)!;
         const ap = aircraftUrlParam(c);
+        const best = bestSeatsLink(c);
         return (
           <article class="card">
             <span class="badge">{airline.name}</span>
             <h2><a href={`/airlines/${airline.slug}/${ap}/seat-map/`}>{c.name}</a></h2>
             <p>~{c.totalSeatsApprox} seats · layout {layoutString(c)}</p>
-            <p><a href={`/best-seats/${airline.slug}/${ap}/`}>Best seats</a></p>
+            <p><a href={best.href}>{best.label}</a></p>
           </article>
         );
       })}
