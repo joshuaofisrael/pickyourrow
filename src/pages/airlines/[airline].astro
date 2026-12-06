@@ -6,6 +6,7 @@ import CompareBox from '../../components/CompareBox.astro';
 import { photoForText, pickPhoto, photoForAircraft } from '../../lib/photos';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { airlines, getAircraftByAirline, getUniqueAircraftTypes, layoutString } from '../../data';
+import { bestSeatsLink } from '../../lib/configDuplicates.mjs';
 import type { AircraftConfig } from '../../data/types';
 import { assertIndefiniteArticleSamples, indefiniteArticle } from '../../lib/englishArticle';
 import { aircraftUrlParam } from '../../lib/resolve';
@@ -595,6 +596,7 @@ const peerAirlines = airlines
               {configs.map((c) => {
                 const ap = aircraftUrlParam(c);
                 const typeSlug = typeSlugByLabel.get(c.aircraftType);
+                const best = bestSeatsLink(c);
                 return (
                   <tr>
                     <th scope="row">
@@ -605,7 +607,7 @@ const peerAirlines = airlines
                     <td>{exitRowPhrase(c)}</td>
                     <td class="products">{cabinProductsPhrase(c)}</td>
                     <td><a href={`/airlines/${airline.slug}/${ap}/seat-map/`}>Seat map</a></td>
-                    <td><a href={`/best-seats/${airline.slug}/${ap}/`}>Best seats</a></td>
+                    <td><a href={best.href}>{best.label}</a></td>
                   </tr>
                 );
               })}
@@ -617,6 +619,7 @@ const peerAirlines = airlines
     <div class="grid cols-2">
       {configs.map((c) => {
         const ap = aircraftUrlParam(c);
+        const best = bestSeatsLink(c);
         return (
           <article class="card">
             <h2><a href={`/airlines/${airline.slug}/${ap}/seat-map/`}>{c.aircraftType}</a></h2>
@@ -624,7 +627,7 @@ const peerAirlines = airlines
             <p class="btn-row">
               <a href={`/airlines/${airline.slug}/${ap}/seat-map/`}>Seat map</a>
               ·
-              <a href={`/best-seats/${airline.slug}/${ap}/`}>Best seats</a>
+              <a href={best.href}>{best.label}</a>
             </p>
           </article>
         );

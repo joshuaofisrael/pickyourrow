@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { airlines, aircraftConfigs, getAircraftByAirline, layoutString } from '../../data';
+import { bestSeatsLink } from '../../lib/configDuplicates.mjs';
 import { aircraftUrlParam } from '../../lib/resolve';
 import { topSeats } from '../../lib/scoring';
 
@@ -29,12 +30,12 @@ const jsonLd = [
     numberOfItems: totalConfigs,
     itemListElement: groups.flatMap((g) => g.configs).map((c, i) => {
       const airline = groups.find((g) => g.airline.slug === c.airlineSlug)!.airline;
-      const ap = aircraftUrlParam(c);
+      const best = bestSeatsLink(c);
       return {
         '@type': 'ListItem',
         position: i + 1,
         name: `Best seats on ${airline.name} ${c.aircraftType}`,
-        url: `https://pickyourrow.com/best-seats/${c.airlineSlug}/${ap}/`,
+        url: `https://pickyourrow.com${best.href}`,
       };
     }),
   },
@@ -98,7 +99,7 @@ const jsonLd = [
           <div class="grid cols-2">
             {configs.map((c) => {
               const ap = aircraftUrlParam(c);
-              const href = `/best-seats/${airline.slug}/${ap}/`;
+              const best = bestSeatsLink(c);
               const tops = topSeats(c, 3).map((s) => s.seatId).join(', ');
               return (
                 <article
@@ -106,7 +107,7 @@ const jsonLd = [
                   data-filter={`${airline.name} ${airline.iata} ${c.aircraftType} ${c.aircraftFamily} ${c.name} ${ap}`.toLowerCase()}
                 >
                   <span class="badge">{c.aircraftFamily}</span>
-                  <h3><a href={href}>{c.aircraftType}</a></h3>
+                  <h3><a href={best.href}>{c.aircraftType}</a></h3>
                   <p>
                     About {c.totalSeatsApprox} seats · economy layout {layoutString(c)}
                   </p>
@@ -114,7 +115,7 @@ const jsonLd = [
                     Editorial shortlist starts with {tops || 'the ranked table on the detail page'}.
                   </p>
                   <p class="btn-row" style="margin-bottom:0">
-                    <a class="btn" href={href}>Best seats</a>
+                    <a class="btn" href={best.href}>{best.label}</a>
                     <a class="btn secondary" href={`/airlines/${airline.slug}/${ap}/seat-map/`}>Seat map</a>
                   </p>
                 </article>

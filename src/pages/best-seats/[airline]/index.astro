@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { airlines, getAircraftByAirline, layoutString } from '../../../data';
+import { bestSeatsLink } from '../../../lib/configDuplicates.mjs';
 import { aircraftUrlParam } from '../../../lib/resolve';
 import { topSeats } from '../../../lib/scoring';
 
@@ -180,12 +181,12 @@ const jsonLd = [
     name: `Editorial best seats on ${airline.name}`,
     numberOfItems: configs.length,
     itemListElement: configs.map((c, i) => {
-      const ap = aircraftUrlParam(c);
+      const best = bestSeatsLink(c);
       return {
         '@type': 'ListItem',
         position: i + 1,
         name: `Best seats on ${airline.name} ${c.aircraftType}`,
-        url: `https://pickyourrow.com/best-seats/${airline.slug}/${ap}/`,
+        url: `https://pickyourrow.com${best.href}`,
       };
     }),
   },
@@ -237,13 +238,13 @@ const jsonLd = [
     <div class="grid cols-2">
       {configs.map((c) => {
         const ap = aircraftUrlParam(c);
-        const href = `/best-seats/${airline.slug}/${ap}/`;
+        const best = bestSeatsLink(c);
         const seatMapHref = `/airlines/${airline.slug}/${ap}/seat-map/`;
         const tops = topSeats(c, 3).map((s) => s.seatId).join(', ');
         return (
           <article class="card config-card">
             <span class="badge">{c.aircraftFamily}</span>
-            <h2><a href={href}>{c.aircraftType}</a></h2>
+            <h2><a href={best.href}>{c.aircraftType}</a></h2>
             <p>
               About {c.totalSeatsApprox} seats · economy layout {layoutString(c)}
             </p>
@@ -251,7 +252,7 @@ const jsonLd = [
               Editorial shortlist starts with {tops || 'the ranked table on the detail page'}.
             </p>
             <p class="btn-row" style="margin-bottom:0">
-              <a class="btn" href={href}>Best seats</a>
+              <a class="btn" href={best.href}>{best.label}</a>
               <a class="btn secondary" href={seatMapHref}>Seat map</a>
             </p>
           </article>

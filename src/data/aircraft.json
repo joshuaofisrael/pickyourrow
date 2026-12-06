@@ -3649,30 +3649,6 @@
             ]
           }
         ]
-      },
-      {
-        "id": "e6",
-        "cabinClass": "economy",
-        "label": "Main Cabin",
-        "startRow": 45,
-        "endRow": 45,
-        "layout": [
-          {
-            "letters": [
-              "A"
-            ]
-          },
-          {
-            "letters": [
-              "D"
-            ]
-          },
-          {
-            "letters": [
-              "H"
-            ]
-          }
-        ]
       }
     ],
     "exitRows": [
@@ -3713,22 +3689,22 @@
         "note": "Mid cabin lavatories typical"
       },
       {
-        "afterRow": 45,
+        "afterRow": 44,
         "type": "lav",
         "side": "both",
         "note": "Aft lavatories"
       },
       {
-        "afterRow": 45,
+        "afterRow": 44,
         "type": "galley",
         "side": "center",
         "note": "Aft galley"
       }
     ],
     "notes": [
-      "Wide-body economy often 2-4-2 on older A330s or 3-3-3 on denser fits — this schematic uses 3-3-3 for a common published pattern.",
-      "Delta One and Comfort+ counts vary by registration.",
-      "Seat counts follow the public fleet figures: A330-300 34 Delta One, 21 Premium Select, 24 Comfort+, 203 Main Cabin, 282 total."
+      "Delta publishes 282 seats on this A330 300: 34 Delta One, 21 Premium Select, 24 Comfort+, and 203 Main Cabin. Source: the Delta Air Lines Airbus A330 300 aircraft page, checked 6 December 2026.",
+      "Main Cabin on this drawing is two, four, two from row 20 through row 44 (200 seats). The drawing does not add a shortened tail row. Delta's published tail is not a full row, and those seats are not invented here.",
+      "Delta's armrest list uses different row numbers and the aisle letters B, C, G, and H. Letters on this drawing are a simplified pair pattern. Confirm the live map."
     ]
   },
   {

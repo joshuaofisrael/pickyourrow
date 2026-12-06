@@ -4,6 +4,7 @@ import { photoForText, pickPhoto, photoForAircraft } from '../lib/photos';
 import { ORGANIZATION, PUBLISHER } from '../lib/schema';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { airlines, aircraftConfigs, layoutString, getAircraftByAirline } from '../data';
+import { bestSeatsLink } from '../lib/configDuplicates.mjs';
 import { aircraftUrlParam } from '../lib/resolve';
 import guides from '../data/guides.json';
 import news from '../data/news.json';
@@ -186,6 +187,7 @@ const jsonLd = [
       {featured.map((c) => {
         const airline = airlines.find((a) => a.slug === c.airlineSlug)!;
         const ap = aircraftUrlParam(c);
+        const best = bestSeatsLink(c);
         return (
           <article class="card">
             <Photo name={photoForAircraft(c.aircraftType)} variant="thumb" />
@@ -196,7 +198,7 @@ const jsonLd = [
             </p>
             <p class="btn-row" style="margin-bottom:0">
               <a class="btn secondary" href={`/airlines/${airline.slug}/${ap}/seat-map/`}>Seat map</a>
-              <a class="btn" href={`/best-seats/${airline.slug}/${ap}/`}>Best seats</a>
+              <a class="btn" href={best.href}>{best.label}</a>
             </p>
           </article>
         );
