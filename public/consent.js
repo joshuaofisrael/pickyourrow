@@ -1,7 +1,8 @@
-/* Pick Your Row cookie banner for Google Analytics (Consent Mode v2).
-   The Google tag is downloaded only after "Accept". Reject and no choice
-   do not load gtag.js and do not send a cookieless hit. The choice is kept
-   in localStorage. Any element with data-consent-open reopens the banner. */
+/* Pick Your Row cookie banner for Google Analytics (Consent Mode v2, advanced).
+   The page head loads gtag.js on every visit and sets consent defaults.
+   This file stores the choice and calls gtag("consent","update").
+   A stored Reject is applied in the head, before config. Ads storage stays denied.
+   The choice is kept in localStorage. Any element with data-consent-open reopens the banner. */
 (function () {
   var KEY = "mtm-analytics-consent";
   function read() {
@@ -12,26 +13,6 @@
   }
   function gtagSafe() {
     if (typeof window.gtag === "function") window.gtag.apply(null, arguments);
-  }
-  function loadGa() {
-    if (window.__mtmGaLoaded) return;
-    var id = window.__mtmGaId;
-    if (!id) return;
-    window.__mtmGaLoaded = true;
-    window.dataLayer = window.dataLayer || [];
-    if (typeof window.gtag !== "function") window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag("set", "ads_data_redaction", true);
-    window.gtag("set", "url_passthrough", false);
-    window.gtag("consent", "update", { analytics_storage: "granted" });
-    window.gtag("js", new Date());
-    window.gtag("config", id, {
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
-    });
-    var s = document.createElement("script");
-    s.async = true;
-    s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(id);
-    document.head.appendChild(s);
   }
   function clearGaCookies() {
     var host = location.hostname.replace(/^www\./, "");
@@ -64,12 +45,10 @@
     if (el) el.parentNode.removeChild(el);
   }
   function choose(v) {
+    if (v === "granted") gtagSafe("consent", "update", { analytics_storage: "granted" });
+    else gtagSafe("consent", "update", { analytics_storage: "denied" });
     save(v);
-    if (v === "granted") loadGa();
-    else {
-      gtagSafe("consent", "update", { analytics_storage: "denied" });
-      clearGaCookies();
-    }
+    if (v !== "granted") clearGaCookies();
     close();
   }
   function show(focus) {
@@ -80,8 +59,9 @@
     box.setAttribute("role", "region");
     box.setAttribute("aria-label", "Cookie choices");
     box.innerHTML =
-      '<div class="in"><p>We use Google Analytics cookies to count visits, only if you accept. ' +
-      'The Google script loads only after Accept. Cloudflare Web Analytics (cookieless) runs either way. ' +
+      '<div class="in"><p>Google Analytics loads on every visit to count pages. ' +
+      'In the EEA, UK and Switzerland, analytics cookies are set only after Accept, and only cookieless pings are sent before that. ' +
+      'Elsewhere, analytics is on unless you press Reject. Cloudflare Web Analytics runs either way. ' +
       '<a href="/privacy/#google-analytics">Privacy Policy</a></p>' +
       '<div class="b"><button type="button" class="acc">Accept</button>' +
       '<button type="button" class="rej">Reject</button></div></div>';
@@ -97,8 +77,7 @@
   function init() {
     ensureStyle();
     var v = read();
-    if (v === "granted") loadGa();
-    else if (v !== "denied") show(false);
+    if (v !== "granted" && v !== "denied") show(false);
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
   else init();

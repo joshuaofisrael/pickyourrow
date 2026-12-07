@@ -28,7 +28,39 @@ const fullTitle = title.includes('Pick Your Row') ? title : `${title} · Pick Yo
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script is:inline>window.__mtmGaId="G-V69JBP9Y09";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});</script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: "denied",
+        region: ["AT","BE","BG","CY","CZ","DE","DK","EE","ES","FI","FR","GR","HR","HU","IE","IT","LT","LU","LV","MT","NL","PL","PT","RO","SE","SI","SK","IS","LI","NO","GB","CH"],
+        wait_for_update: 500
+      });
+      gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied",
+        ad_personalization: "denied",
+        analytics_storage: "granted"
+      });
+      try {
+        var choice = localStorage.getItem("mtm-analytics-consent");
+        if (choice === "denied") gtag("consent", "update", { analytics_storage: "denied" });
+        else if (choice === "granted") gtag("consent", "update", { analytics_storage: "granted" });
+      } catch (e) {}
+    </script>
+    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-V69JBP9Y09"></script>
+    <script is:inline>
+      gtag("set", "ads_data_redaction", true);
+      gtag("set", "url_passthrough", false);
+      gtag("js", new Date());
+      gtag("config", "G-V69JBP9Y09", {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+    </script>
     <script is:inline src="/consent.js" defer></script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
