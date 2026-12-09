@@ -571,5 +571,565 @@
       "On the schematic, the aft economy block is rows 41 to 72 as ABC, DEFG, and HJK, three seats then four then three, plus a short last row. Exits are marked at 41 and 57. A lavatory is marked at row 56 and another at row 73. Row 57 is an exit next to that mid lavatory zone. If you want space, row 41 is the start of this economy block and an exit. If you want sleep, do not sit on row 56 or 57, and do not sit the partial last row. Premium economy is drawn ahead of this block, rows 31 to 38, which is a different product from an economy exit. The [premium economy guide](/guides/premium-economy-or-extra-legroom/) is why those are not the same purchase.",
       "An A380 has two decks and more exits than we drew. If Emirates' map shows a seat on the upper deck, this lower deck sketch is the wrong picture. Use it to learn what a three four three economy block feels like, then match the letter on the airline map the day you fly. We are not affiliated with Emirates or with Airbus."
     ]
+  },
+  {
+    "slug": "spirit-a321",
+    "related": [
+      "low-cost-carrier-seat-fees",
+      "where-to-sit-on-an-airbus-a320",
+      "how-to-pick-an-exit-row",
+      "unassigned-seats-versus-paid-selection"
+    ],
+    "paragraphs": [
+      "Spirit's A321 on this drawing is the long single cabin, about 218 seats, rows 1 to 37, six across. Exits are the front door at row 1 and the overwing pair at 12 and 13. The lavatory and the aft galley are both at row 37. There is no mid cabin toilet, so the noise is the last rows, not the middle. Compare that with our Spirit A319 drawing, where the overwing doors are already at rows 10 and 11 because the fuselage is shorter. A row 16 habit from the A319 puts you behind the door here, not in it.",
+      "Windows are A and F. Aisles are C and D. Middles are B and E. The note on this config says the front and the exit rows usually carry the higher fee. We do not print the dollar amount. It moves. If you will not pay, expect a leftover toward row 37 on a full flight. If you will pay for space, row 1 is the quick exit and the boarding noise, and rows 12 and 13 are the wing. A window just after row 13 is the ordinary seat: past the door, clear of the tail.",
+      "This is a U.S. airline, so an exit seat still follows 14 CFR 121.585, including a minimum age of 15. Recline locks and power outlets are not on this schematic, and I did not open a Spirit seat by seat map on 9 December 2026, so those two details stay off this note. Ask the live map."
+    ]
+  },
+  {
+    "slug": "frontier-a321neo",
+    "related": [
+      "low-cost-carrier-seat-fees",
+      "extra-legroom-upsells-explained",
+      "how-to-pick-an-exit-row",
+      "where-to-sit-on-an-airbus-a320"
+    ],
+    "paragraphs": [
+      "Frontier's A321neo drawing is about 230 seats, rows 1 to 39, six across, one cabin. The doors we marked are row 1 and rows 16 and 17. That is the whole difference from our Frontier A320neo drawing, where the overwing exits are rows 12 and 13. If you remember the smaller jet and buy row 12 on this one, you bought a standard seat in front of the wing, not the exit.",
+      "The lavatory and aft galley are at row 39 only. The quiet stretch, such as it is on a dense airplane, is after row 17 and well before the high thirties. A and F are windows. C and D are aisles. B and E are the middles. The config note says Stretch, the exit, and the front are bundle names you have to read on Frontier's screen. This page will not guess which bundle owns which row today.",
+      "Exit seats on Frontier are U.S. exit seats. If you cannot help open the door, skip 1, 16, and 17 even when the fee looks small. Recline and outlets are not drawn here. I did not open Frontier's live map on 9 December 2026, so I am not going to invent a locked seatback. The row in front of 16 is the one to check for that, on their map, not on ours."
+    ]
+  },
+  {
+    "slug": "frontier-a321",
+    "related": [
+      "low-cost-carrier-seat-fees",
+      "cabin-retrofits-and-seat-maps",
+      "how-to-pick-an-exit-row",
+      "unassigned-seats-versus-paid-selection"
+    ],
+    "paragraphs": [
+      "This Frontier A321 drawing currently uses the same skeleton as the A321neo next to it: about 230 seats, rows 1 to 39, exits at 1, 16, and 17, lavatory at 39. The config note is the part that should stop you treating them as one airplane. It says row numbering and Stretch inventory can differ by registration. Same picture, explicit warning that the older fuselage may not keep these numbers.",
+      "So use the markers as a shape, then make the live map the authority. If Stretch on your flight sits one row off from 16, believe the flight. Do not email us that the neo and the older jet must match because our two SVGs do. They match because we drew a typical dense cabin twice, and the note admits the older one moves.",
+      "Letters are still A and F at the wall, C and D on the aisle, B and E in the middle. The last rows are the galley. A bare fare that assigns you late will tend to land there. Power and recline are not in our data for this jet, and they are not stated here."
+    ]
+  },
+  {
+    "slug": "hawaiian-a330-200",
+    "related": [
+      "window-or-aisle-on-a-long-haul-flight",
+      "choosing-seats-for-couples",
+      "seats-to-avoid-near-a-lavatory",
+      "where-to-sit-on-a-787-overnight"
+    ],
+    "paragraphs": [
+      "Hawaiian's A330 200 drawing is about 278 seats, and the economy cross section is the useful part: AC, then DEFG, then HK. That is a pair, a block of four, and a pair. Two people who want to sit together without a stranger take A and C or H and K. The center four are where the bad middles live, E and F. Business in front is rows 1 to 5, drawn as pairs, and the note calls it a lie flat cabin whose density changes with the retrofit. Do not plan an economy letter inside those five rows.",
+      "Economy starts at row 16. Row 34 is missing, and a lavatory is marked at 34, with the next exit at 35. So the second door is the lavatory door. Row 16 is the other exit, at the start of economy, with a bulkhead marked after row 15. Take 16 only if you can do the exit job. Take a window pair in the low twenties if you want sleep on a Pacific sector. The aft lavatory and galley are at row 48.",
+      "Our Hawaiian 787 9 drawing puts a different bad exit at row 33. Do not reuse that number here. Recline locks and outlets are not on this schematic. The config note says subfleets differ. Confirm the aircraft name before you keep a screenshot of row 35."
+    ]
+  },
+  {
+    "slug": "british-airways-777-200",
+    "related": [
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "how-to-choose-an-economy-seat-on-a-777",
+      "how-to-verify-your-aircraft-type"
+    ],
+    "paragraphs": [
+      "British Airways' Club Suite factsheet, which I opened on 9 December 2026, says the suite is on all Boeing 777 types, with a door, a direct aisle, and PC or USB power at the seat. Our 777 200 drawing does not show that. Club World is rows 1 to 12 as simplified blocks, AE, FJ, and KL. Treat those letters as a sketch of a forward cabin, not as the suite map. If your booking still shows an older Club seat, the factsheet also says installation is not finished across the whole long haul fleet at Heathrow.",
+      "World Traveller Plus is rows 20 to 24, letters AC, DEF, HK. That is a pair, three, and a pair, not the economy seat. World Traveller starts at row 25 and runs to 48 as ABC, DEF, GHK, nine across. Exits are 25 and 35. A lavatory is marked at 34, so row 35 is the door next to the queue. Row 25 is the first economy row and the exit that is not that lavatory. The aft lavatory and galley are at 48.",
+      "For sleep in economy, a window, A or K, in the high twenties stays clear of row 35 and clear of the tail. The factsheet does not give economy pitch or a recline lock, so this note does not either. About 280 seats is the label on our drawing, not a figure I read on the 777 factsheet today."
+    ]
+  },
+  {
+    "slug": "british-airways-a350-1000",
+    "related": [
+      "airbus-a350-seat-guide",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "how-to-pick-an-exit-row"
+    ],
+    "paragraphs": [
+      "British Airways' A350 1000 factsheet, opened 9 December 2026, lists 18 aircraft and a capacity of 331 seats in three classes: Club World as Club Suite, World Traveller Plus, and World Traveller. That 331 matches the total on this drawing. The Club Suite factsheet, opened the same day, describes a 1 2 1 cabin with a door and power for a laptop or a phone. Our blocks in rows 1 to 12 are AE, FJ, KL. They are not a 1 2 1 map. Do not pick a business letter off this SVG.",
+      "World Traveller Plus is rows 20 to 26 as AC, DEFG, HK, so the middle of premium is four across, not the economy triple. Economy is rows 27 to 52, ABC, DEF, HJK. Exits are 27 and 40. A lavatory sits at 39, which makes row 40 the noisy door. Row 27 is the exit at the start of economy. The tail lavatory and galley are at 52.",
+      "A couple in economy cannot share a window pair. A and K are opposite walls. If you need two seats together without a middle, look at World Traveller Plus, A and C or H and K, and read the fare. I am not quoting a pitch. The factsheet did not print one."
+    ]
+  },
+  {
+    "slug": "british-airways-787-9",
+    "related": [
+      "boeing-787-dreamliner-seat-guide",
+      "where-to-sit-on-a-787-overnight",
+      "premium-economy-or-extra-legroom",
+      "how-to-verify-your-aircraft-type"
+    ],
+    "paragraphs": [
+      "This BA 787 9 drawing is the 215 seat version in our notes: 8 first, 38 Club, 39 World Traveller Plus, 130 economy. First is rows 1 and 2. Club is rows 5 to 13 plus a short row 14 with only A and K. The Club Suite factsheet I opened on 9 December 2026 says 787 9 installation is still in progress, unlike the A350 and the 777, which it lists as done. So this sketch can be the wrong business seat even when the type name matches. Open the booking map before you trust a door.",
+      "World Traveller is rows 25 to 38, nine across, ABC, DEG, HJK, plus a short last row 39. Exits are 25 and 26, both at the start of economy. The only lavatory marker is at row 39. There is no mid cabin toilet on this drawing, which is the opposite of our BA 777 200, where row 35 sits on a lavatory at 34. Here the door rows are the space, and the misery is the last row.",
+      "World Traveller Plus in front is rows 17 to 21 as AC, DEG, HK, plus a stub row 22. That is the separate cabin. An economy exit is not that product. Power in economy is not on the factsheet I read. The suite page mentions power for Club Suite, not for row 30."
+    ]
+  },
+  {
+    "slug": "lufthansa-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "premium-economy-or-extra-legroom",
+      "cabin-retrofits-and-seat-maps",
+      "seats-to-avoid-near-a-lavatory"
+    ],
+    "paragraphs": [
+      "The count stored on this Lufthansa A350 drawing is the Allegris split: 4 first, 38 business, 24 premium economy, 201 economy, 267 seats. I did not reopen a Lufthansa fleet page on 9 December 2026, so that split stays a figure from the drawing's note, not a fresh citation. The carrier record on this site already says Allegris is only on part of the A350 and 787 fleet, and the same route can change cabins by the day.",
+      "First is rows 1 and 2, letters A and K only. Business runs to a short row 14. Premium economy is rows 17 to 19 as AC, DEG, HK, plus a stub. Economy is rows 23 to 44, nine across, plus a short row 45. Exits are 23 and 34. A lavatory is marked at 33, so row 34 is the door you do not buy for quiet. Row 23 is the first economy row and the cleaner exit. The tail is row 45.",
+      "If your live map is not Allegris, these row numbers are a lesson in shape and a bad thing to type into the booking. Recline and wireless power are not marked. The airline map is where those icons live."
+    ]
+  },
+  {
+    "slug": "lufthansa-a330-300",
+    "related": [
+      "premium-economy-or-extra-legroom",
+      "window-or-aisle-on-a-long-haul-flight",
+      "how-to-pick-an-exit-row",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Lufthansa's A330 300 drawing is the 255 seat version in the note: 42 business, 28 premium economy, 185 economy. Business is rows 1 to 7 as AC, DG, HK. Premium economy is rows 10 to 13 as AC, DEG, HK. Economy is rows 16 to 33 as ABC, DEFG, HJK, which is three, four, three, plus a short row 34. That center four is the seat to refuse if you are alone. D and G are the aisles of that block. E and F are buried.",
+      "Both exits are 16 and 17, the first economy rows. There is no mid cabin lavatory. The lavatory and galley are at row 34. So the door here is space at the front of economy, not a toilet, which is the opposite of the A350 drawing where row 34 is the bad exit. On this A330, row 34 is the tail.",
+      "A window in the mid twenties is the sleep seat. An aisle in premium economy is a different cabin, not a longer version of row 20. I did not open Lufthansa's seat map on 9 December 2026. Pitch, recline, and outlets stay off this page."
+    ]
+  },
+  {
+    "slug": "lufthansa-a321",
+    "related": [
+      "where-to-sit-on-an-airbus-a320",
+      "extra-legroom-upsells-explained",
+      "how-to-pick-an-exit-row",
+      "cabin-retrofits-and-seat-maps"
+    ],
+    "paragraphs": [
+      "Lufthansa's short haul A321 drawing is about 200 seats. Business is rows 1 to 4, shown as pairs because the note says the real product is often a blocked middle in a six across frame, and the curtain moves. Economy starts at row 8, not row 5. Rows 5, 6, and 7 are absent. That gap is not spare legroom.",
+      "Exits are 8, 9, and 25. A lavatory is marked at row 25, so the third exit is the toilet row. Rows 8 and 9 are the forward doors, right where economy begins, behind a bulkhead at row 7. The other lavatory and the aft galley are at row 37. If you want out quickly and you can sit in an exit, 8 or 9. If you want quiet, a window after row 9 and well before 25. Do not buy 25 for the legroom and then complain about the queue.",
+      "Six across letters: A and F windows, C and D aisles, B and E middles. Seat counts vary across the subfleet, the note says. Recline at the row in front of 8 is a question for the live map. It is not labeled here."
+    ]
+  },
+  {
+    "slug": "air-france-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "cabin-retrofits-and-seat-maps"
+    ],
+    "paragraphs": [
+      "Air France's 777 300ER drawing is about 296 seats, and the economy letters disagree with the note. The note says many of these jets publish nine across, and that older interiors differed. The drawing itself is ABC, DEFG, HJK, which is ten across. Count the letters on the live map before you decide that F is a window. On this sketch F is inside the center four.",
+      "Business is rows 1 to 10 as pairs. Premium economy is rows 15 to 20 as AC, DEFG, HK, so premium has a window pair and a center four. Economy starts at 21. Exits are 21 and 35. A lavatory is at 34, so 35 is the door beside the queue. Another lavatory sits at 10, behind business, and the tail is at 48. Row 21 is the exit that is not that mid cabin line.",
+      "The carrier record on this site says long haul cabins are being refit in stages, so two flights on the same route can differ. I did not open Air France's seat map on 9 December 2026. No pitch, no recline lock, no outlet row."
+    ]
+  },
+  {
+    "slug": "air-france-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "premium-economy-or-extra-legroom",
+      "what-a-missing-row-on-a-seat-map-means",
+      "seats-to-avoid-near-a-lavatory"
+    ],
+    "paragraphs": [
+      "The seat split stored on this Air France A350 drawing is 48 business, 32 premium economy, 212 economy, 292 total. Business is rows 1 to 12 as A, DG, K, a simplified suite block, not a seat you should select from this page. Premium economy is rows 15 to 18 as AC, DEG, HK, plus a short row 19. Economy is rows 22 to 44, nine across, ABC, DEF, HJK, plus a short row 45.",
+      "The note also says this economy is often described as ten across. The letters we drew are nine. If the airline map shows four seats in the middle, you are not on this cross section. Exits are 22 and 33. A lavatory is at 32, so row 33 is the one to leave if sleep is the point. Row 22 is the first economy row and the other exit.",
+      "Rows 20 and 21 are not drawn. That gap is the cabin break, not two empty rows of pitch. I did not reopen Air France on 9 December 2026, so power and recline are not in this note."
+    ]
+  },
+  {
+    "slug": "air-france-a330-200",
+    "related": [
+      "window-or-aisle-on-a-long-haul-flight",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Air France's A330 200 drawing is the smaller long haul jet, about 224 seats. Business is rows 1 to 6 as pairs. Premium economy is rows 10 to 14, also pairs: AC, DG, HK. Economy does not keep those pairs. It is rows 20 to 38, nine across, ABC, DEF, HJK. If you bought premium for a window pair, do not expect the same letters once the cabin changes at row 20.",
+      "Exits are 20 and 30. The lavatory is marked at row 30 itself, and again at 38 with the galley. Row 30 is an exit and a toilet. Row 20 is the exit at the start of economy. A window in the low twenties is the gap between those two. There is a numbering hole from 15 to 19 between premium and economy. It is not a secret row of seats.",
+      "The note says premium cabin size is illustrative. If the live map grows or shrinks those five rows, follow it. No outlet map and no recline lock are stored here."
+    ]
+  },
+  {
+    "slug": "klm-787-10",
+    "related": [
+      "where-to-sit-on-a-787-overnight",
+      "premium-economy-or-extra-legroom",
+      "extra-legroom-upsells-explained",
+      "seats-to-avoid-near-a-lavatory"
+    ],
+    "paragraphs": [
+      "KLM's 787 10 drawing stores 38 business, 28 Premium Comfort, 39 Economy Comfort plus 213 economy, 318 seats. The catch is how the last two products are drawn. Economy and Economy Comfort share one block, rows 19 to 46, nine across. You cannot see which of those rows are the extra legroom fare. The name on the ticket has to match a shade on KLM's own map. Our picture only shows that they are the same seat shell.",
+      "Premium Comfort, the separate cabin, is rows 13 to 16 as AC, DEG, HK. Business is rows 1 to 9 plus a short row 10. Exits are 19 and 32. A lavatory is at 31, so row 32 is the door next to the queue. Row 19 is the exit at the front of the economy block. The tail lavatory and galley are at 46.",
+      "Sleep in a window around rows 22 to 28, or after 33 and before the last few. I did not open KLM's seat map on 9 December 2026. Economy Comfort pitch is not on this page."
+    ]
+  },
+  {
+    "slug": "klm-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "KLM's 777 300ER drawing is the dense one, about 408 seats. Economy is rows 21 to 54 as ABC, DEFG, HJK. Ten across. The center four is where a solo traveler gets stuck: E and F have no aisle and no wall. D and G are the aisles of that block. Windows are A and K.",
+      "Premium Comfort is rows 14 to 20 as AC, DEG, HK, a pair at each wall. Business is rows 1 to 10. Exits are 21 and 36. The lavatory at the second exit is on row 36 itself, and the tail lavatory is at 54. There is no separate mid cabin toilet ahead of that door. Row 21 is the exit that starts economy. Row 36 is the exit that is the lavatory.",
+      "The note says World Business Class changes with the retrofit. These business letters are a block sketch. Pick the suite on KLM's map. I did not check a KLM page on 9 December 2026 for pitch or power."
+    ]
+  },
+  {
+    "slug": "klm-a330-300",
+    "related": [
+      "choosing-seats-for-couples",
+      "extra-legroom-upsells-explained",
+      "seats-to-avoid-near-a-lavatory",
+      "what-a-missing-row-on-a-seat-map-means"
+    ],
+    "paragraphs": [
+      "KLM's A330 300 drawing has no separate premium cabin. Business is rows 1 to 5. From row 8 back, Economy and Economy Comfort are one block: AC, DEFG, HK, a pair, four, and a pair, through row 39, plus a short row 40. The stored count is 30 business, 40 Economy Comfort, and 222 economy, 292 seats. Comfort is a fare inside that block, not a wall you can see here.",
+      "The note mentions ten across cabins on some A330s. The letters on this drawing are not ten across. They are the pair and the center four. If your live map is nine or ten across, stop using A and C as a couple's pair.",
+      "Exits are 8 and 24. A lavatory is at 23, so row 24 is the bad door. Row 8 is the exit at the start of the economy block. The tail is row 40. A couple who wants the pair takes A and C or H and K in a row that is not 8, 24, or 40. I have no KLM recline or outlet fact to add."
+    ]
+  },
+  {
+    "slug": "virgin-atlantic-a350-1000",
+    "related": [
+      "premium-economy-or-extra-legroom",
+      "airbus-a350-seat-guide",
+      "window-or-aisle-on-a-long-haul-flight",
+      "seats-to-avoid-near-a-lavatory"
+    ],
+    "paragraphs": [
+      "Virgin Atlantic's A350 1000 drawing is about 335 seats. Upper Class is rows 1 to 11, shown as A, DG, K. The note says that is a schematic of a suite cabin, not the exact door layout. Premium is rows 20 to 28 as AC, DF, HK, so every seat in that cabin is a pair. Economy is rows 30 to 52, nine across, ABC, DEF, HJK. You lose the pair the moment you step back into economy.",
+      "Exits are 30 and 42. A lavatory is marked at row 42, and another at 52 with the galley. Row 42 is the exit to skip. Row 30 is the exit at the start of economy. A window in the low thirties is between them.",
+      "The carrier record on this site describes Economy Delight as an economy fare, not the Premium cabin. This drawing does not mark which economy rows are Delight. That shade is on Virgin's map. I did not open that map on 9 December 2026, so I am not repeating a pitch figure."
+    ]
+  },
+  {
+    "slug": "virgin-atlantic-787-9",
+    "related": [
+      "where-to-sit-on-a-787-overnight",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "boeing-787-dreamliner-seat-guide"
+    ],
+    "paragraphs": [
+      "Virgin's 787 9 drawing is about 264 seats, shorter than the A350 picture. Upper Class is only rows 1 to 8. Premium is rows 12 to 18, again pairs: AC, DF, HK. Economy starts earlier, at row 21, and runs to 42, nine across. The numbering jumps from 18 to 21. Those missing rows are the cabin break, not empty seats.",
+      "Exits are 21 and 32. The lavatory is on row 32, and the tail lavatory and galley are at 42. Same bad pattern as the A350, different numbers. Do not bring row 42 from the A350 over here and call it the exit. On this jet 42 is the back, and 32 is the door you do not want for sleep.",
+      "A window around rows 24 to 29 is the gap. Upper Class letters on this page are a sketch. The suite you book is the one Virgin draws for that registration. No power row and no recline lock are in our data."
+    ]
+  },
+  {
+    "slug": "virgin-atlantic-a330-300",
+    "related": [
+      "choosing-seats-for-couples",
+      "seats-to-avoid-near-a-lavatory",
+      "what-a-missing-row-on-a-seat-map-means",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Virgin's A330 300 drawing is not nine across. Economy is rows 23 to 45 as AC, DEFG, HK, with row 34 missing. That is a pair, a four, and a pair. Premium in front, rows 16 to 22, uses the same letters. Upper Class is rows 1 to 8 as A, CD, F. If you wanted the A350's nine across advice, you are on the wrong jet.",
+      "A lavatory is marked at the missing row 34, and the next exit is row 35. The other exit is row 23, the first economy row. So 35 is the door beside the gap where the toilet sits, and 23 is the door at the cabin break. The tail lavatory and galley are at 45. A couple takes A and C or H and K in the high twenties, not in 23, not in 35, not in the center four.",
+      "The note says the fleet mix changes. Confirm the type. This page does not say which rows are Economy Delight, and it does not mark outlets."
+    ]
+  },
+  {
+    "slug": "emirates-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "cabin-retrofits-and-seat-maps",
+      "seats-to-avoid-near-a-lavatory"
+    ],
+    "paragraphs": [
+      "Emirates' Boeing 777 page, opened 9 December 2026, lists 777 300ER capacity as 364, 358, or 354 seats in three classes, and 427 or 442 in two classes. It also says a refurbishment that started in November 2022 is adding Premium Economy, and that the aircraft can still be swapped. Our drawing is labeled about 324 seats in four classes: 6 first, 38 business, 24 premium economy, 256 economy. That total is not one of the numbers on the page I opened. Use Emirates' map for the count. Use this page for the shape of one four class sketch.",
+      "On that sketch, first is rows 1 and 2. Business runs to a short row 11. Premium economy is rows 14 to 16 as AC, DEG, HK, plus a stub. Economy is rows 20 to 44 as ABC, DEFG, HJK, ten across, plus a short row 45. Exits are 20 and 32. A lavatory is at 31, so row 32 is the door next to the queue. Row 20 is the first economy exit.",
+      "The same Emirates page says the refreshed 777 200LR business cabin is pairs, six seats a row, two inches wider. That sentence is about the 200LR, not this 300ER. I am not pasting it onto these rows. Economy pitch and recline locks were not in the specification table I read."
+    ]
+  },
+  {
+    "slug": "emirates-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "how-to-verify-your-aircraft-type"
+    ],
+    "paragraphs": [
+      "Emirates' A350 page, opened 9 December 2026, says business class is one two one, with no middle seat, a minibar, and a wireless charging plate at each seat. Premium economy gets a deeper recline and a raised leg rest. Economy gets a 13.3 inch screen. The page says the pitch is generous and does not print an inch. It also does not print a seat total. Our drawing's note stores 32 business, 28 premium economy, 238 economy, 298 seats. That number is not from the page I opened. Do not treat 298 as Emirates' current brochure.",
+      "Our business blocks, rows 1 to 5 as AC, DG, HK plus a short row 6, are not a one two one cabin. Ignore those letters for a business booking and use Emirates' map. Premium economy on the drawing is rows 9 to 12 as AC, DEG, HK. Economy is rows 15 to 40, nine across, ABC, DEF, HJK, plus a short row 41. The airline page describes economy in words, not in this letter map. If their live map is ten across, ours is the wrong cross section.",
+      "Exits on the drawing are 15 and 28. A lavatory is at 27, so row 28 is the noisy door. Row 15 is the exit at the start of economy. Wireless charging, from the page I read, is a business seat feature, not a promise about row 20."
+    ]
+  },
+  {
+    "slug": "qatar-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "seats-to-avoid-near-a-lavatory",
+      "cabin-retrofits-and-seat-maps",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Qatar's 777 300ER drawing stores a two cabin count: 42 business and 312 economy, 354 seats. There is no premium economy block on this picture. The carrier record says Qsuite, the business seat with a door, is on many 777s and not on every aircraft. Our business rows 1 to 10, plus a short row 11 with only A and K, are a simplified block. If the live map shows a door, this sketch will not tell you which suite faces the aisle.",
+      "Economy is rows 14 to 44 as ABC, DEFG, HJK, ten across, plus a short row 45 with A and H. The jump from 11 to 14 is the cabin break. Exits are 14 and 29. A lavatory is at 28, so row 29 is the exit to avoid for sleep. Row 14 is the exit at the front of economy, next to the bulkhead after row 11. The tail lavatory and galley are at 45.",
+      "A solo traveler refuses E and F, the center of the center four. Windows are A and K. I did not open Qatar's seat map on 9 December 2026, so I am not stating a recline row or a power port."
+    ]
+  },
+  {
+    "slug": "qatar-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "seats-to-avoid-near-a-lavatory",
+      "what-a-missing-row-on-a-seat-map-means",
+      "premium-economy-or-extra-legroom"
+    ],
+    "paragraphs": [
+      "Qatar's A350 900 drawing is nine across in economy, not the ten across of the 777 drawing. Economy is rows 16 to 42, ABC, DEF, HJK. Business is rows 1 to 8 as AC, DG, HK. The note says some frames have a premium economy cabin that this schematic does not draw. If your map shows a third cabin between row 8 and row 16, you are on that frame. Rows 9 to 15 are blank here. That blank is not a guarantee of empty floor.",
+      "A lavatory sits at row 8, behind business, and another at 29, and the tail at 42. Exits are 16 and 30. Row 30 is one row behind the lavatory at 29, so it is the door with the queue. Row 16 is the exit after the long gap. A window in the low twenties is the quiet band on this particular sketch.",
+      "Qsuite may or may not be the business seat. The carrier record says many A350s have it. These letters will not show the door. Check the booking. No pitch and no outlet row from a page I opened today."
+    ]
+  },
+  {
+    "slug": "qatar-787-8",
+    "related": [
+      "where-to-sit-on-a-787-overnight",
+      "seats-to-avoid-near-a-lavatory",
+      "boeing-787-dreamliner-seat-guide",
+      "how-to-verify-your-aircraft-type"
+    ],
+    "paragraphs": [
+      "Qatar's 787 8 drawing is the short widebody, about 254 seats. Business is only rows 1 to 6. Economy does not start until row 16. The rows in between are not drawn. Do not count on them as a premium cabin. The note says this schematic has no premium economy, and it says the business product may be Qsuite or an older seat. The blocks AC, DG, HK will not settle that.",
+      "Economy is rows 16 to 40, nine across. Exits are 16 and 28. A lavatory is at 27 and another at 6, behind business, and the tail at 40. Row 28 is the exit beside the mid lavatory. Row 16 is the exit at the start of economy. Because the cabin is short, the quiet band is only a handful of rows, roughly 18 to 25, before the 27 marker.",
+      "This is not the 777. F on this nine across map is a middle next to the aisle side of DEF, not a center seat in a four. Read the letters on the live map anyway. I have no Qatar 787 power or recline fact."
+    ]
+  },
+  {
+    "slug": "singapore-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "premium-economy-or-extra-legroom",
+      "what-a-missing-row-on-a-seat-map-means",
+      "window-or-aisle-on-a-long-haul-flight"
+    ],
+    "paragraphs": [
+      "Singapore's A350 900 drawing delays economy until row 31. Business is rows 1 to 8. Premium economy is rows 11 to 16 as AC, DF, HK, every seat a pair. Then nothing until economy at row 31 through 50, nine across, ABC, DEF, HJK. About 253 seats. The hole from 17 to 30 is the point of the [missing row guide](/guides/what-a-missing-row-on-a-seat-map-means/). It is not thirty inches of secret pitch.",
+      "Exits are 31 and 42. A lavatory is marked at 42, so the second exit is the toilet row. Row 31 is the exit that opens the economy cabin. The tail lavatory and galley are at 50. A couple who bought premium should stay in A and C or H and K up front. A couple in economy cannot recreate that pair. A and K are opposite walls.",
+      "The note says business and premium products differ by subfleet. These rows are one typical numbering plan. I did not open Singapore's seat map on 9 December 2026. Recline and power are not stated."
+    ]
+  },
+  {
+    "slug": "singapore-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "cabin-retrofits-and-seat-maps",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "The count stored on this Singapore 777 300ER drawing is 4 first, 48 business, 28 premium economy, 184 economy, 264 seats. The note says economy is often published as nine across, not ten. The letters we drew are ABC, DEFG, HJK, which is ten across. That contradiction matters more than any green seat. If the live map has no center four, do not sit in E because this page warned you about E.",
+      "First is a tiny cabin, row 1 as A, E, K and row 2 as A only. Business is rows 5 to 16. Premium economy is rows 19 to 22 as AC, DEF, HK. Economy starts at 25. Exits are 25 and 26, both at the front of economy. The only lavatory marker is at row 43, the tail. There is no mid cabin toilet on this drawing. That is the opposite of our BA 777 200, where the second exit sits on a lavatory.",
+      "If this really is ten across on your flight, refuse E and F. If it is nine across, relearn the letters on Singapore's map. I did not open that map on 9 December 2026."
+    ]
+  },
+  {
+    "slug": "singapore-a380",
+    "related": [
+      "what-a-missing-row-on-a-seat-map-means",
+      "window-or-aisle-on-a-long-haul-flight",
+      "overnight-long-haul-seat-strategy",
+      "premium-economy-or-extra-legroom"
+    ],
+    "paragraphs": [
+      "This Singapore A380 drawing says it is a lower deck sketch, about 471 seats, and that the upper deck is a different product. First is only rows 1 and 2, marked illustrative. Business is rows 11 to 24. Economy on the lower deck is rows 41 to 70 as ABC, DEFG, HJK. If your boarding pass is an upper deck suite, none of these row numbers apply. Close the page.",
+      "On the lower deck economy that is drawn, exits are 41 and 55. A lavatory is at 55, so that second exit is the queue. Row 41 is the exit at the start of this economy block, after a long gap from business. The tail lavatory and galley are at 70. Ten across means the center four, E and F, is the seat to give away. A window in the high forties sits between the two doors.",
+      "The note says upper deck arrangements vary by retrofit. I did not open Singapore's A380 map on 9 December 2026. This is orientation for the lower deck cross section, not a deck plan."
+    ]
+  },
+  {
+    "slug": "cathay-pacific-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Cathay's 777 300ER drawing is the high capacity one, about 396 seats. Economy is rows 30 to 54, ABC, DEFG, HJK. Ten across, and it starts late because premium economy occupies rows 15 to 22 as AC, DEG, HK. Business is rows 1 to 10. You can sit in row 20 and still be in the premium cabin, not in the ten across seats. Check the cabin name before you celebrate a low row number.",
+      "Exits are 30 and 42. The lavatory is on row 42, and the tail is at 54. Row 30 is the exit that begins economy. Row 42 is the exit that is the lavatory. A window in the low thirties is the gap. E and F in the center four are the seats that make a long Cathay flight feel longer.",
+      "The note says premium products differ across the subfleet. If your map has no premium cabin, this row plan is the wrong one. I did not open Cathay's seat map on 9 December 2026. No pitch, no outlet, no recline lock."
+    ]
+  },
+  {
+    "slug": "cathay-pacific-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "premium-economy-or-extra-legroom",
+      "window-or-aisle-on-a-long-haul-flight",
+      "seats-to-avoid-near-a-lavatory"
+    ],
+    "paragraphs": [
+      "Cathay's A350 900 drawing is about 280 seats, more than a hundred fewer than the 777 300ER drawing, and the economy cross section changes. Economy is rows 30 to 48, nine across, ABC, DEF, HJK. Premium economy is rows 11 to 18 as AC, DF, HK, pairs only. Business is rows 1 to 8. The 777's center four does not exist on this economy map. Do not refuse seat F here for the reason you refused it on the 777. Learn the letters again.",
+      "Exits are 30 and 40. A lavatory is at row 40, so the second exit is the toilet, and the tail lavatory and galley are at 48. Row 30 opens economy. The quiet windows are the low thirties, then a shorter run after 41 before the tail arrives quickly. This airplane does not have the long aft cabin the 777 drawing has.",
+      "Business and premium densities vary, the note says. I did not open Cathay on 9 December 2026. Recline and power are not on this schematic."
+    ]
+  },
+  {
+    "slug": "cathay-pacific-a330-300",
+    "related": [
+      "what-a-missing-row-on-a-seat-map-means",
+      "seats-to-avoid-near-a-lavatory",
+      "how-to-pick-an-exit-row",
+      "window-or-aisle-on-a-long-haul-flight"
+    ],
+    "paragraphs": [
+      "Cathay's A330 300 drawing has no premium economy cabin at all. The stored count is 28 business and 265 economy, 293 seats. Business is rows 1 to 7 as A, DG, K. Economy starts at row 10 and runs to 38, nine across, ABC, DEF, HJK, plus a short row 39. The note says some A330s are a pair and a four instead of nine across. If the live map shows four seats in the middle, this letter chart is the wrong retrofit.",
+      "Exits are 10 and 24. A lavatory is at 23, so row 24 is the door with the queue. Row 10 is the exit at the start of economy, right after the business bulkhead. The tail is row 39. Because economy begins so far forward, a quiet row 12 is still near the front door and the galley ahead of row 1. For sleep, move back to the high teens, stop before 23.",
+      "Business letters are a sketch. The note says that cabin's size varies widely. No outlet or recline fact from a page opened today."
+    ]
+  },
+  {
+    "slug": "qantas-787-9",
+    "related": [
+      "where-to-sit-on-a-787-overnight",
+      "premium-economy-or-extra-legroom",
+      "boeing-787-dreamliner-seat-guide",
+      "how-to-pick-an-exit-row"
+    ],
+    "paragraphs": [
+      "Qantas's 787 9 drawing stores 42 business, 28 premium economy, and 166 economy, 236 seats. Business is rows 1 to 10 plus a short row 11 with only A and K. Premium economy is rows 14 to 17 as AC, DEG, HK. Economy is rows 20 to 37, nine across, ABC, DEF, HJK, plus a short row 38. The business letters are a simplified suite block. The note says the real product depends on the seat Qantas fitted. Do not select a business letter from this page.",
+      "Both exits are 20 and 21, the first two economy rows. The only lavatory marker is at row 38, the tail. There is no mid cabin toilet, so the door rows are the space and the last row is the queue. That is a kinder map than the jets where the second exit sits on a lavatory. A window in the mid twenties is clear of both the door and the tail.",
+      "I did not open a Qantas seat map on 9 December 2026. Pitch, recline, and outlets are not in the stored note, so they are not in this one either."
+    ]
+  },
+  {
+    "slug": "qantas-a330-200",
+    "related": [
+      "choosing-seats-for-couples",
+      "seats-to-avoid-near-a-lavatory",
+      "what-a-missing-row-on-a-seat-map-means",
+      "window-or-aisle-on-a-long-haul-flight"
+    ],
+    "paragraphs": [
+      "Qantas's A330 200 drawing is not the 787. Economy is rows 23 to 48 as AC, DEFG, HK, with row 35 missing. A pair, a four, and a pair. Premium economy, rows 16 to 22, uses the same letters. You can sit in a window pair in premium or in economy. You cannot sit in a nine across middle, because this drawing does not have one. The 787 page is the wrong letter lesson.",
+      "A lavatory is marked at the missing row 35, and the exit after it is row 36. The other exit is row 23, where economy starts. Row 36 is the door next to the gap. Row 23 is the door at the front of economy. Business is rows 1 to 6, with a lavatory at row 6 behind it. The tail lavatory and galley are at 48.",
+      "A couple wants A and C or H and K in the high twenties, not E or F in the center four, and not row 36. The note says numbering is schematic and registrations differ. I have no fresh Qantas pitch or power citation from 9 December 2026."
+    ]
+  },
+  {
+    "slug": "ana-787-9",
+    "related": [
+      "where-to-sit-on-a-787-overnight",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "what-a-missing-row-on-a-seat-map-means"
+    ],
+    "paragraphs": [
+      "ANA's 787 9 drawing changes cross section by cabin, which is the detail people miss. Business is rows 1 to 7 as A, CD, F. Premium economy is rows 15 to 20 as AC, DEFG, HK, a pair and a four. Economy is rows 21 to 42 as ABC, DEF, GHK, nine across, and row 30 is missing. The premium seat is not a longer version of the economy seat. If you paid for premium and the map shows three seats at the window, you are looking at the wrong cabin or the wrong airplane.",
+      "Exits are 21 and 31. A lavatory is at the missing row 30, so row 31 is the door on that gap. Row 21 is the exit at the start of economy. Another lavatory sits at row 7, behind business, and the tail is at 42. Sleep in a window in the mid twenties, or after 32 and before the last rows.",
+      "The note says ANA flies more than one 787 cabin. This is one schematic. I did not open ANA's map on 9 December 2026. No recline lock and no outlet row."
+    ]
+  },
+  {
+    "slug": "ana-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "ANA's 777 300ER drawing is the low count one, about 212 seats, which the note contrasts with high density 777s that carry almost twice that. First is rows 1 and 2 as AD and FL. Business is rows 5 to 12 as A, CD, F. Premium economy is rows 20 to 25 as AC, DEFG, HK. Economy is only rows 26 to 42, nine across, ABC, DEF, GHK, with row 34 missing. Most of the airplane, on this sketch, is not economy.",
+      "Exits are 26 and 35. A lavatory is at the missing row 34, so 35 is the bad door. Row 26 is the exit that starts the short economy cabin. A lavatory also sits at row 12, behind business. The tail is row 42. Because economy is short, the calm part of it is only a few rows. A window at 28 or 29 is already the calm spot. There is not a long aft cabin to hide in.",
+      "First and business letters are simplified. The suite is on ANA's map. I did not open it on 9 December 2026, and I am not inventing pitch."
+    ]
+  },
+  {
+    "slug": "japan-airlines-a350-900",
+    "related": [
+      "airbus-a350-seat-guide",
+      "how-to-verify-your-aircraft-type",
+      "seats-to-avoid-near-a-lavatory",
+      "how-to-pick-an-exit-row"
+    ],
+    "paragraphs": [
+      "Japan Airlines' A350 900 drawing is the dense one, about 369 seats, and it has no premium economy cabin. Business is rows 1 to 6 as AC, DG, HK. Economy is rows 15 to 48, nine across, ABC, DEF, HJK, with row 28 missing. The note says this pattern is the one associated with higher capacity flying, and that an international A350 can be premium heavier. If your map shows a premium cabin and a much smaller economy, you are not on this drawing. Check the aircraft and the cabin list before you reuse row 29.",
+      "Exits are 15 and 29. A lavatory is at the missing row 28, so row 29 is the door next to that gap. Row 15 is the exit at the start of economy, after a blank from row 7 to row 14. Another lavatory is at row 6, behind business. The tail lavatory and galley are at 48.",
+      "Nine across windows are A and K. The center middle is E. I did not open a JAL seat map on 9 December 2026. The note's warning about a second interior is the fact to keep. Recline and power are not on the schematic."
+    ]
+  },
+  {
+    "slug": "japan-airlines-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Japan Airlines' 777 300ER drawing looks like the ANA 777 at first and then it doesn't. About 244 seats. First is rows 1 and 2. A lavatory is already marked at row 2, inside that first cabin's end, and another at row 12 behind business. ANA's drawing puts the forward lavatory at row 12 only. If you are comparing the two airlines' sketches, the JAL first cabin is the one with a toilet marker on row 2.",
+      "Business is rows 5 to 12 as A, CD, F. Premium economy is rows 20 to 25 as AC, DEFG, HK. Economy is rows 26 to 44, nine across, row 34 missing. Exits are 26 and 35. The lavatory at the missing row 34 makes row 35 the bad door. Row 26 starts economy. The tail is 44, two rows longer than the ANA economy cabin on our site.",
+      "Suite geometry is simplified, the note says, and products change with the retrofit. I did not open JAL on 9 December 2026. No inch and no outlet."
+    ]
+  },
+  {
+    "slug": "turkish-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "seats-to-avoid-near-a-lavatory",
+      "turkish-airlines-seat-selection-guide",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Turkish Airlines' 777 300ER drawing has no premium economy cabin. Business is rows 1 to 10 as AC, DG, HK. Economy begins at row 16 and runs to 50 as ABC, DEFG, HJK. Ten across, about 349 seats. The gap from 11 to 15 is a cabin break, not a hidden premium cabin. If your ticket says premium, this schematic is the wrong version.",
+      "Exits are 16 and 32. A lavatory is marked at 32, so the second exit is the toilet row, and the tail lavatory and galley are at 50. Row 16 is the exit at the start of economy. The long run from 17 to 31 is the part of this airplane that is actually quiet on the drawing. A window there, A or K, beats an aisle in the center four. E and F are the seats to leave for someone else.",
+      "There is a separate [Turkish seat selection guide](/guides/turkish-airlines-seat-selection-guide/) for how the airline sells the seat. This note is only the 777 shape. I did not open Turkish's map on 9 December 2026, so recline and power are not included."
+    ]
+  },
+  {
+    "slug": "turkish-a330-300",
+    "related": [
+      "choosing-seats-for-couples",
+      "turkish-airlines-seat-selection-guide",
+      "seats-to-avoid-near-a-lavatory",
+      "window-or-aisle-on-a-long-haul-flight"
+    ],
+    "paragraphs": [
+      "Turkish's A330 300 drawing is the pair cabin, not the ten across 777. Economy is rows 16 to 44 as AB, DEFG, JK. Two seats, four seats, two seats. About 289 seats. A and B are together at one wall. J and K are together at the other. The 777's windows are not a pair. If you are two people, this is the jet where the wall seats actually face the same direction without a stranger.",
+      "Business is rows 1 to 8. Exits are 16 and 30. The lavatory is on row 30, and the tail lavatory and galley are at 44. Row 16 is the exit that starts economy. Row 30 is the exit that is the lavatory. A couple in A and B around row 22 gets the pair, the gap after the front door, and distance from row 30.",
+      "The note says business products differ across the subfleet. These forward letters are a sketch. The [Turkish guide](/guides/turkish-airlines-seat-selection-guide/) covers selection rules. I have no 9 December 2026 reading of a Turkish seat map for pitch or outlets."
+    ]
+  },
+  {
+    "slug": "air-canada-787-9",
+    "related": [
+      "where-to-sit-on-a-787-overnight",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "boeing-787-dreamliner-seat-guide"
+    ],
+    "paragraphs": [
+      "Air Canada's 787 9 drawing is about 298 seats. Business is rows 1 to 9 as AC, DG, HK. Premium economy is rows 12 to 17 as AC, DEG, HK, so the wall seats are a pair and the center is three, not four. Economy is rows 18 to 45, nine across, ABC, DEF, HJK. Premium is not a longer pitch of that nine across seat. It is a different letter map. If the fare says premium and the seat map shows three at the window, look again.",
+      "Exits are 18 and 30. A lavatory is on row 30, and the tail lavatory is at 45. Row 18 is the exit at the first economy row. Row 30 is the exit that is the lavatory. The numbering skips 10 and 11 between business and premium. That skip is a cabin break.",
+      "A window in the low twenties is the sleep seat on this sketch. Our pitch table has an Air Canada width for the A220, not for this 787, so I am not borrowing 19 inches and calling it a Dreamliner fact. I did not open Air Canada's 787 map on 9 December 2026."
+    ]
+  },
+  {
+    "slug": "air-canada-777-300er",
+    "related": [
+      "how-to-choose-an-economy-seat-on-a-777",
+      "premium-economy-or-extra-legroom",
+      "seats-to-avoid-near-a-lavatory",
+      "overnight-long-haul-seat-strategy"
+    ],
+    "paragraphs": [
+      "Air Canada's 777 300ER drawing is the dense widebody, about 400 seats, and it does not share the 787's letters. Economy is rows 23 to 53 as ABC, DEFG, HJK. Ten across. Premium economy is rows 16 to 22 as AC, DEG, HK. Business is rows 1 to 10. On the 787 drawing, economy was nine across and started at row 18. Here economy starts at 23 and the middle of the airplane is four seats wide. Bringing a 787 window letter onto this map is how you sit in the center block.",
+      "Exits are 23 and 38. The lavatory is on row 38, and the tail lavatory and galley are at 53. Row 23 is the exit that opens economy. Row 38 is the exit that is the toilet. The long quiet stretch is rows 25 to 36, then again after 39 until the fifties get close to the galley. E and F are the center seats to refuse if the live map matches this ten across sketch.",
+      "The note says business and premium densities vary. I did not open Air Canada's seat map on 9 December 2026. No pitch, no recline lock, no power port."
+    ]
   }
 ]
