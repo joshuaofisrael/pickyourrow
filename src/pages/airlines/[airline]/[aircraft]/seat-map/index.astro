@@ -42,13 +42,51 @@ const highlightIds = tops.map((s) => s.seatId).join(', ') || 'none listed';
 const exitLabel = config.exitRows.length ? config.exitRows.join(', ') : 'none marked';
 const layout = layoutString(config);
 
+const lavAfter = [...new Set(config.facilities.filter((f) => f.type === 'lav').map((f) => f.afterRow))].sort(
+  (a, b) => a - b,
+);
+const lastDrawnRow = Math.max(...config.cabins.map((c) => c.endRow));
+const midLavs = lavAfter.filter((row) => row < lastDrawnRow - 1);
+const tailLavs = lavAfter.filter((row) => row >= lastDrawnRow - 1);
+
+function cabinAt(row: number) {
+  return config.cabins.find((c) => row >= c.startRow && row <= c.endRow);
+}
+function proseLabel(label: string) {
+  return softenProseDashes(label.replace(/[-–—]/g, ' '));
+}
+function andNumbers(nums: number[]) {
+  const parts = nums.map(String);
+  if (parts.length <= 1) return parts[0] ?? 'none';
+  if (parts.length === 2) return `${parts[0]} and ${parts[1]}`;
+  return `${parts.slice(0, -1).join(', ')}, and ${parts[parts.length - 1]}`;
+}
+function nearestExit(marker: number) {
+  if (!config.exitRows.length) return marker;
+  return config.exitRows.reduce((best, row) =>
+    Math.abs(row - marker) < Math.abs(best - marker) ? row : best,
+  );
+}
+const exitPlaces = config.exitRows.map((row) => {
+  const cabin = cabinAt(row);
+  return cabin ? `row ${row} (${proseLabel(cabin.label)})` : `row ${row}`;
+});
+const nearestMid = midLavs.length ? nearestExit(midLavs[0]) : null;
+const exitLavSentence = midLavs.length
+  ? `A lavatory marker sits after row ${andNumbers(midLavs)}. The exit closest to it on this drawing is row ${nearestMid}. That is the door to skip if you wanted space without a queue. ${
+      tailLavs.length ? `Another lavatory is marked after row ${andNumbers(tailLavs)}.` : ''
+    }`
+  : lavAfter.length
+    ? `Lavatory markers on this drawing are after row ${andNumbers(lavAfter)}, at the tail rather than beside a mid cabin door.`
+    : 'This drawing does not mark a lavatory.';
+
 /** Visible FAQ and FAQPage schema share this copy so the markup matches the page. */
 const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
   {
     question: `How do I read this ${airline.name} ${config.aircraftType} seat map?`,
     parts: [
       {
-        text: `Read rows from the nose toward the tail. Seat letters sit in blocks, and the gaps between blocks are aisles. On this ${airline.name} ${config.aircraftType} schematic the economy style layout is ${layout}. Cabins shown: ${cabinSummary}. About ${config.totalSeatsApprox} seats are drawn. Green seats (${highlightIds}) are sample editorial picks, not a held reservation. Match the row on your boarding pass to this drawing, then confirm the live map with the airline.`,
+        text: `About ${config.totalSeatsApprox} seats, economy layout ${layout}, cabins ${cabinSummary}. Exits: ${exitPlaces.join('; ') || 'none marked'}. ${exitLavSentence} Green seats (${highlightIds}) are sample picks, not a held seat. Use the cabin note below if there is one, then the airline's own map for this flight.`,
       },
     ],
   },
@@ -56,7 +94,7 @@ const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
     question: `Is this the official ${airline.name} seat map?`,
     parts: [
       {
-        text: `No. This is an original illustrative schematic, not the official ${airline.name} diagram. Pick Your Row is not affiliated with ${airline.name}. The drawing uses publicly known typical configuration facts so you can see cabin shape before you book. If the airline map and this page disagree, trust the airline. How scores differ from regulatory facts is explained in the `,
+        text: `No. Pick Your Row is not affiliated with ${airline.name}, and this drawing is not their diagram. If the two disagree, trust ${airline.name}. How a score differs from a regulation is on the `,
       },
       { text: 'methodology', href: '/methodology/' },
       { text: '.' },
@@ -76,24 +114,12 @@ const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
     question: 'Which seats are highlighted and why?',
     parts: [
       {
-        text: `Green seats on this schematic are sample editorial picks: ${highlightIds}. The highlight flags seats our heuristic ranks highly for space or position on this drawing, often an exit row, a bulkhead, a window, or an aisle. It is an opinion for planning, not an airline assignment. Full rationale is on the `,
+        text: `The green seats are ${highlightIds}. That highlight is our space and position heuristic for this drawing, not a seat ${airline.name} is holding. The shortlist is on the `,
       },
       {
         text: `best seats page for this ${airline.name} ${config.aircraftType}`,
         href: bestSeatsHref,
       },
-      { text: '.' },
-    ],
-  },
-  {
-    question: 'Where are the exit rows on this schematic?',
-    parts: [
-      {
-        text: `Exit rows drawn on this ${airline.name} ${config.aircraftType} seat map: ${exitLabel}. They show where extra space often sits on this typical layout. Carriers set their own exit seat rules. If you cannot assist in an evacuation, pick a different row. Context for those rules is in the `,
-      },
-      { text: 'methodology', href: '/methodology/' },
-      { text: ' and on the ' },
-      { text: 'best seats page', href: bestSeatsHref },
       { text: '.' },
     ],
   },
@@ -309,12 +335,17 @@ const compareLinks = [
       </>
     )}
 
-    <h2>Trust signals</h2>
-    <ul class="clean">
-      <li>Original SVG schematics only. Never scraped competitor maps.</li>
-      <li><a href="/methodology/">Methodology</a> explains editorial scores versus regulatory facts.</li>
-      <li><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/disclosure/">Affiliate disclosure</a></li>
-    </ul>
+    {review ? (
+      <p class="muted">
+        Scores are an opinion. The <a href="/methodology/">methodology</a> separates them from the rules. Corrections go through <a href="/contact/">contact</a>.
+      </p>
+    ) : (
+      <p class="muted">
+        This page has the drawing and the score tables, and not yet a separate cabin note.
+        <a href="/methodology/">Methodology</a> explains the scores.
+        <a href="/contact/">Contact</a> is where a wrong row gets checked.
+      </p>
+    )}
 
     <h2>Seat map FAQ</h2>
     <div class="prose faq-block">

@@ -1,6 +1,6 @@
 # Pick Your Row
 
-> Pick Your Row (pickyourrow.com) publishes original, illustrative airline seat maps and editorial best seat picks for 188 typical cabin configurations across 56 airlines and 33 aircraft types, plus 74 evergreen guides on choosing a seat. The maps are drawn from publicly known typical cabin facts, are not scraped from airlines or other seat map sites, and can differ from the aircraft on a given flight, so always confirm seats with the airline. Pick Your Row is not affiliated with, endorsed by, or sponsored by any airline.
+> Pick Your Row (pickyourrow.com) publishes original, illustrative airline seat maps and editorial best seat picks for 188 typical cabin configurations across 56 airlines and 33 aircraft types, plus 75 evergreen guides on choosing a seat. The maps are drawn from publicly known typical cabin facts, are not scraped from airlines or other seat map sites, and can differ from the aircraft on a given flight, so always confirm seats with the airline. Pick Your Row is not affiliated with, endorsed by, or sponsored by any airline.
 
 Ownership, governing law and legal contact details are on the Terms page: https://pickyourrow.com/terms/
 
@@ -18,6 +18,9 @@ Seat scores and picks are editorial opinions for planning, not guarantees and no
 
 ## Top guides
 
+- [Where to sit on a Boeing 737](https://pickyourrow.com/guides/where-to-sit-on-a-boeing-737/): How the 737 drawings differ on exits, lavatories, and which fee is not the exit row.
+- [Where to sit on an Airbus A320](https://pickyourrow.com/guides/where-to-sit-on-an-airbus-a320/): Exit rows and curtain cabins on the A320 drawings, airline by airline.
+- [How to choose a seat before you pay](https://pickyourrow.com/guides/how-to-choose-a-seat-before-you-pay/): Aircraft name, exit rules, lavatories, then the fee.
 - [How to read a seat map](https://pickyourrow.com/guides/how-to-read-a-seat-map/): Plain English guide to aisles, exit rows, bulkheads and cabin codes on a seat map.
 - [Seat map glossary](https://pickyourrow.com/guides/seat-map-glossary/): Definitions of exit row, bulkhead, pitch, layout and other cabin terms.
 - [Aisle vs window](https://pickyourrow.com/guides/aisle-vs-window/): How to choose between aisle and window seats for rest, access and views.
@@ -80,4 +83,5 @@ Seat scores and picks are editorial opinions for planning, not guarantees and no
 - [Privacy Policy](https://pickyourrow.com/privacy/): What personal data the site collects and how to contact the data controller.
 - [Disclaimer](https://pickyourrow.com/disclaimer/): Accuracy limits of illustrative seat maps and affiliate and advertising disclosure.
 - [Image policy](https://pickyourrow.com/image-policy/): How AI generated photographs and concept cabin renders are labelled on the site.
-- [Editorial policy](https://pickyourrow.com/methodology/): How schematics and editorial seat scores are sourced and labelled.
+- [Editorial policy](https://pickyourrow.com/editorial-policy/): What Pick Your Row will publish, how corrections work, and how scores stay independent of ads.
+- [Methodology and sources](https://pickyourrow.com/methodology/): How schematics and editorial seat scores are built, with the score weights and public citations.

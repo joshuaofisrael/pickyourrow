@@ -109,6 +109,7 @@ const STATIC_FILES = {
   '/guides/': 'src/pages/guides/index.astro',
   '/image-policy/': 'src/pages/image-policy/index.astro',
   '/methodology/': 'src/pages/methodology/index.astro',
+  '/editorial-policy/': 'src/pages/editorial-policy/index.astro',
   '/news/': 'src/pages/news/index.astro',
   '/privacy/': 'src/pages/privacy/index.astro',
   '/terms/': 'src/pages/terms/index.astro',

@@ -1,0 +1,139 @@
+---
+import Photo from '../../components/Photo.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const pagePath = '/editorial-policy/';
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pickyourrow.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Editorial policy', item: `https://pickyourrow.com${pagePath}` },
+  ],
+};
+---
+<BaseLayout
+  title="Editorial policy"
+  description="How Pick Your Row reports cabin facts, labels opinions, corrects errors, and keeps seat scores independent of advertising."
+  canonicalPath={pagePath}
+  jsonLd={jsonLd}
+>
+  <div class="wrap prose">
+    <nav class="breadcrumb"><a href="/">Home</a> / Editorial policy</nav>
+    <h1 class="page-title">Editorial policy</h1>
+    <p class="lede">
+      This is how Pick Your Row decides what to publish, how to label it, and how to fix it. The mechanics of the
+      drawings and the score weights live on the <a href="/methodology/">methodology</a> page. Who the site is for
+      is on <a href="/about/">About</a>.
+    </p>
+    <p class="muted">Last updated 9 December 2026.</p>
+    <Photo name="airport-gate" variant="banner" />
+
+    <h2>Facts, opinions, and guesses we will not print</h2>
+    <p>
+      A fact, on this site, is something a reader can open. An airline fleet page. A seat pitch figure copied from
+      that airline's page into our <a href="/data/seat-pitch-and-width/">pitch table</a>, with the URL and the day
+      we checked. A section of the Code of Federal Regulations. If we cannot point at it, we do not dress it up as
+      a measurement.
+    </p>
+    <p>
+      An opinion is a score, a "sit here if you want to sleep" suggestion, or a warning that a row next to a
+      lavatory is a poor default. Opinions are marked as editorial. They use the geometry of one illustrative
+      drawing. They are allowed to be wrong for your trip. A parent may want the noisy bulkhead because that is
+      where the bassinet fitting is. A tall passenger who cannot take an exit seat should ignore a high exit score.
+    </p>
+    <p>
+      A guess is a pitch we did not copy, a recline lock we did not see on the airline map, a "people say row 18
+      is the quiet one." Those stay out. You will sometimes read a sentence that stops and says the table has no
+      inch for this jet. That sentence is the policy working. Filling the gap with a round number would be easier
+      and it would be false.
+    </p>
+
+    <h2>How a page is built</h2>
+    <p>
+      Seat maps are drawn here. We do not trace another site's diagram and we do not present an airline PDF as if
+      we made it. The config note on each map says the layout varies by registration. That note is not boilerplate
+      we hide. It is the limit on every row number we print.
+    </p>
+    <p>
+      When a guide names a row, the row has to exist on one of our drawings or on a source we link. "United's 737
+      900 drawing marks a lavatory at row 27" is allowed, because that marker is on our United 737 900 schematic.
+      "Every 737 900 on earth has a lavatory at row 27" is not allowed. The first sentence is a description of a
+      document we published. The second is a fleet claim we have not earned.
+    </p>
+    <p>
+      Regulations are quoted by linking the section and saying what we used it for. Exit seat age, the duty to
+      help, and the point that a passenger can ask to be moved without giving a reason come from
+      <a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.585">14 CFR 121.585</a>,
+      which applies to U.S. part 121 operations. Other countries write their own rules. We do not paste the U.S.
+      rule onto a European low cost carrier and call it settled.
+    </p>
+
+    <h2>Independence</h2>
+    <p>
+      Seat scores are not for sale. An airline cannot pay to have a row painted green, and an advertiser cannot
+      pay to have a lavatory row left off the caution list. The site may show ads, as the
+      <a href="/disclosure/">disclosure</a> page explains. Ads do not choose the heuristic, the sources, or which
+      aircraft we draw next.
+    </p>
+    <p>
+      We do not accept free flights, seat upgrades, or cabin tours in exchange for coverage. If that ever changes,
+      this page will say so before the article runs, and the article will say so in the first screen. It has not
+      changed.
+    </p>
+    <p>
+      Airline names appear because you need them to match a ticket. A page that explains a British Airways A320
+      curtain is not a British Airways page, and it should not read like one. We do not use logos as if we were a
+      partner. The phrase we keep out of headlines is any line that would make a reader think the carrier wrote
+      the map.
+    </p>
+
+    <h2>Corrections</h2>
+    <p>
+      Send corrections through the <a href="/contact/">contact form</a>. Include the page address, the sentence
+      you think is wrong, and the public source that disagrees. A link to the airline's seat page or to a
+      regulation is ideal. A screenshot of a personal booking helps us see the mismatch, but do not send passport
+      numbers, ticket numbers, or payment details. We do not need them, and we do not want them in email.
+    </p>
+    <p>
+      If the source shows we drew the wrong exit row or copied a pitch wrong, we fix the page and we do not leave
+      the old figure sitting underneath as if both were current. If the source shows a different subfleet than the
+      one we drew, we say so on the page rather than pretending one schematic covers every tail number. If we
+      cannot verify the note, we reply when we can and we do not change the number to split the difference.
+    </p>
+    <p>
+      Small copy fixes are made when we see them. We do not publish a corrections box on every typo. A factual
+      change that a traveler might have used, a seat count or an eligibility rule, is worth a visible date change
+      on that guide.
+    </p>
+
+    <h2>What we will not publish</h2>
+    <p>
+      We do not publish rumor about a cabin retrofit until the airline or another source we would cite has
+      actually described it. We do not publish personal data about employees or passengers. We do not write
+      political endorsements. We do not tell you that a seat will prevent a medical problem, win a refund, or
+      satisfy a contract of carriage. Those are individual questions for the airline, a doctor, or a lawyer. Our
+      pages can point at the public rule. They cannot apply it to your body or your ticket.
+    </p>
+    <p>
+      Concept articles about cabin ideas that are not in service are allowed only when they are labeled as
+      concept, kept off the fleet maps, and written so a skimming reader cannot mistake them for a seat you can
+      book tomorrow.
+    </p>
+
+    <h2>Images</h2>
+    <p>
+      Photographs beside the guides are AI generated illustrations. They are not pictures of a named aircraft or
+      of real passengers. Captions say so, and the <a href="/image-policy/">image policy</a> is the longer note.
+      The seat map itself is the SVG, not the photograph. Do not use the photo to judge pitch or a window line.
+    </p>
+
+    <h2>Who is accountable</h2>
+    <p>
+      Pick Your Row publishes this policy and is responsible for the pages under it. Legal ownership is stated on
+      the <a href="/terms/">Terms</a> page, not repeated here. Questions about a specific sentence go to the
+      <a href="/contact/">contact form</a>. Questions about how a score was calculated go to
+      <a href="/guides/how-pickyourrow-scores-work/">how the scores work</a>.
+    </p>
+  </div>
+</BaseLayout>

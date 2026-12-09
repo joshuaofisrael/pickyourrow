@@ -139,7 +139,17 @@ if (faqs.length > 0) {
   <div class="wrap prose">
     <nav class="breadcrumb"><a href="/">Home</a> / <a href="/guides/">Guides</a> / {guide.title}</nav>
     <h1 class="page-title">{guide.title}</h1>
-    <Byline />
+    <Byline
+      date={published}
+      dateLabel={published
+        ? new Date(`${published}T12:00:00Z`).toLocaleDateString('en-GB', {
+            day: 'numeric',
+            month: 'long',
+            year: 'numeric',
+            timeZone: 'UTC',
+          })
+        : undefined}
+    />
     <p class="lede">{guide.description}</p>
     {heroImage && (
       <figure class="guide-hero">
@@ -151,19 +161,27 @@ if (faqs.length > 0) {
       </figure>
     )}
     {!heroImage && <Photo name={photoForText(guide.title + ' ' + guide.slug, guide.slug)} variant="banner" eager />}
-    {bodyFirst.map((p) => (
-      <p>
-        {linkParts(p).map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
-      </p>
-    ))}
+    {bodyFirst.map((p) =>
+      p.startsWith('## ') ? (
+        <h2>{p.slice(3)}</h2>
+      ) : (
+        <p>
+          {linkParts(p).map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
+        </p>
+      ),
+    )}
     {relatedItems.length > 0 && (
       <RelatedReads heading="Keep reading" items={relatedItems} />
     )}
-    {bodyRest.map((p) => (
-      <p>
-        {linkParts(p).map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
-      </p>
-    ))}
+    {bodyRest.map((p) =>
+      p.startsWith('## ') ? (
+        <h2>{p.slice(3)}</h2>
+      ) : (
+        <p>
+          {linkParts(p).map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
+        </p>
+      ),
+    )}
     {figures.map((f) => (
       <figure class="guide-figure">
         <img src={f.src} alt={f.alt} width="900" height="675" loading="lazy" />
