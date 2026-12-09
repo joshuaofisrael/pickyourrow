@@ -10,6 +10,8 @@ const unlisted = new Set([
   `${site}/guides/window-versus-aisle-tradeoffs/`,
   `${site}/guides/overnight-red-eye-seat-picks/`,
   `${site}/guides/bassinet-rows-and-family-seating/`,
+  `${site}/guides/premium-economy-tips/`,
+  `${site}/guides/tall-traveler-seat-strategy/`,
 ]);
 
 export default defineConfig({
@@ -20,6 +22,8 @@ export default defineConfig({
     '/guides/window-versus-aisle-tradeoffs/': '/guides/aisle-vs-window/',
     '/guides/overnight-red-eye-seat-picks/': '/guides/red-eye-seat-strategy/',
     '/guides/bassinet-rows-and-family-seating/': '/guides/bassinet-bulkhead-seats/',
+    '/guides/premium-economy-tips/': '/guides/premium-economy-or-extra-legroom/',
+    '/guides/tall-traveler-seat-strategy/': '/guides/best-seats-for-tall-travelers/',
   },
   integrations: [
     sitemap({

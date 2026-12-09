@@ -18,6 +18,23 @@ const jsonLd = breadcrumbItemList({
     <nav class="breadcrumb"><a href="/">Home</a> / News</nav>
     <h1 class="page-title">Airline cabin and seat news</h1>
     <p class="lede">Short news posts in our own words on cabin, seat and onboard product changes, each linked to the original sources and to our seat maps.</p>
+    <div class="prose">
+      <p>
+        News on this site is a cabin change we can tie to a source, plus what that change does to the seat you
+        pick. A new domestic first cabin matters if the live map grows a two by two block at the front. A service
+        refresh that does not move the suites matters because travelers still choose a row beside a galley, and
+        the new menu will not fix that. We link the airline's own announcement and we say the date we are
+        describing. We do not write a post from a rumor about a retrofit.
+      </p>
+      <p>
+        These posts stay short on purpose. The evergreen questions, exit rules, pitch, which letter is a middle
+        seat, live in the <a href="/guides/">guides</a>. If a news item and a seat map disagree about hardware,
+        the map's config note still applies: registrations vary, and the airline's current diagram wins. The
+        <a href="/editorial-policy/">editorial policy</a> is the rule for when a news sentence is allowed to state
+        a number at all. Product names below are the airlines' names, used so you can match a booking. We are not
+        those airlines.
+      </p>
+    </div>
     <Photo name="airport-gate" variant="banner" />
     <div class="grid cols-2">
       {posts.map((p) => (
@@ -28,6 +45,25 @@ const jsonLd = breadcrumbItemList({
           <p>{p.description}</p>
         </article>
       ))}
+    </div>
+    <h2>What these posts are for</h2>
+    <div class="prose">
+      <p>
+        Use a news post when the product changed and you need the date and the source. Use a guide when you
+        need a row. The JetBlue post is about a new domestic first cabin that is not on every airplane yet, so
+        the check is the live map, not the route name. The Delta post is about dining and bedding on Delta
+        One, not about a new seat, so the A350 and A330 drawings still describe the cabin you sit in. If a
+        third post shows up, it will follow the same split: what the airline announced, what that does to the
+        chair, and a link to the drawing.
+      </p>
+      <p>
+        We do not run a rumor column. A forum thread about a retrofit is not a post. When we do write one, the
+        sources are at the bottom, and the <a href="/editorial-policy/">editorial policy</a> is the reason a
+        number is allowed to appear. The evergreen seat questions stay in the
+        <a href="/guides/">guides</a>, including
+        <a href="/guides/how-to-verify-your-aircraft-type/">how to verify the aircraft</a> when a schedule
+        change swaps the jet out from under a news item.
+      </p>
     </div>
     <p><a href="/airlines/">All airline seat maps</a> · <a href="/guides/">Seat guides</a> · <a href="/methodology/">Methodology</a></p>
   </div>

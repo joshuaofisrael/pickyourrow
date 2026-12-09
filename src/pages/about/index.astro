@@ -1,4 +1,5 @@
 ---
+import Photo from '../../components/Photo.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 
 const jsonLd = {
@@ -12,36 +13,128 @@ const jsonLd = {
 ---
 <BaseLayout
   title="About Pick Your Row"
-  description="About Pick Your Row: original airline cabin schematics."
+  description="Who Pick Your Row is for, how the cabin guides are researched, and how often pages are updated. Independent seat maps. Not an airline."
+  canonicalPath="/about/"
   jsonLd={jsonLd}
 >
   <div class="wrap prose">
     <nav class="breadcrumb"><a href="/">Home</a> / About</nav>
     <h1 class="page-title">About Pick Your Row</h1>
-    <p>
-      <strong>Pick Your Row</strong> (pickyourrow.com) is an independent cabin guide. Ownership details are on the <a href="/terms/">Terms</a> page. We publish original SVG seat-map schematics and editorial
-      “best seat” notes so travelers can plan more confidently.
+    <p class="lede">
+      Pick Your Row is an independent cabin guide for people who have to choose a seat and would rather see the
+      cabin first. Ownership details are on the <a href="/terms/">Terms</a> page.
     </p>
-    <h2>What we are (and are not)</h2>
-    <ul class="clean">
-      <li>We draw our own schematics from publicly known typical configuration facts (seat counts, layout strings like 3-3-3, published exit-row notes).</li>
-      <li>We do not scrape or copy SeatGuru, AeroLOPA, airline PDFs/diagrams, or competitor HTML/JSON.</li>
-      <li>Airline names appear factually. We never imply affiliation, endorsement, or sponsorship.</li>
-      <li>Configs vary by registration. Every map says so.</li>
-    </ul>
-    <h2>Editorial scores</h2>
+    <Photo name="economy-cabin" variant="banner" eager />
+
+    <h2>Who this is for</h2>
     <p>
-      Best-seat scores are heuristic opinions (exit row, bulkhead, near lav = caution, and similar rules).
-      They are documented as editorial in the UI and are not airline recommendations. Regulatory exit-seat
-      rules and passenger-rights summaries are cited separately as facts.
+      You are looking at a seat map because something specific is at stake. Your knees hit the seat in front on a
+      two hour hop. You are flying overnight and do not want the lavatory line at your elbow. You have a child who
+      has to sit with you, or a connection that falls apart if you are stuck in the last row. Maybe you just want
+      to know whether the fee on the screen is buying an exit, a bulkhead, or a standard seat closer to the door.
     </p>
     <p>
-      Full detail: <a href="/methodology/">Methodology &amp; sources</a> ·
-      <a href="/guides/how-pickyourrow-scores-work/">How scores work</a> ·
-      <a href="/disclosure/">Affiliate disclosure</a> ·
-      <a href="/terms/">Terms of Use</a> ·
-      <a href="/privacy/">Privacy Policy</a> ·
-      <a href="/disclaimer/">Disclaimer</a>
+      That is the reader we write for. Not a person collecting airline trivia, and not someone who wants us to book
+      the ticket. We cannot change an assignment, move a crew, or tell an airline to hold row 16. We can show the
+      shape of a typical cabin, say which rows on that drawing are exits or next to a lavatory, and link the public
+      page where the rule or the airline figure actually lives.
+    </p>
+    <p>
+      If you already know the carrier, start at the <a href="/airlines/">airlines directory</a>. If you only know
+      the jet, start at the <a href="/aircraft/">aircraft index</a> and compare the airlines we have drawn. The
+      <a href="/guides/">guides</a> are the longer explanations: how to read the symbols, when an exit row is the
+      wrong purchase, how a 737 800 drawing differs from a 737 900 drawing even though both are called a 737.
+    </p>
+
+    <h2>What we publish</h2>
+    <p>
+      Every seat map is an original SVG schematic. We rebuild the cabin from publicly known layout facts: approximate
+      seat counts, the block pattern (three seats, an aisle, three seats, and so on), which rows are exits, and where
+      galleys and lavatories usually sit. We do not scrape SeatGuru, AeroLOPA, airline PDF diagrams, or another
+      site's HTML. Airline names are used so you can tell the drawings apart. We are not affiliated with any carrier,
+      and a page about Delta is not a Delta page.
+    </p>
+    <p>
+      The drawings are labeled illustrative because that is the honest status. A 737 900ER in one registration can
+      carry a different galley from the next tail number. A curtain that marks short haul business can move with the
+      loads. If our row numbers and the airline's live map disagree, trust the airline. The schematic is there so
+      you know what questions to ask the live map, not so you can argue with a gate agent.
+    </p>
+    <p>
+      Best seat scores are a separate thing from the drawing. They are a 1 to 10 editorial heuristic run on that
+      geometry. Exit rows and bulkheads pick up points for space. Middle seats and seats next to a lavatory or a
+      galley lose points. The exact weights are written up in
+      <a href="/guides/how-pickyourrow-scores-work/">how the scores work</a> and on the
+      <a href="/methodology/">methodology</a> page. A high score is not a promise, and it is not an airline
+      recommendation. If you cannot perform the exit tasks, the score does not matter. Crew can move you.
+    </p>
+
+    <h2>How the research works</h2>
+    <p>
+      A cabin page starts with the airline's own fleet or seat page when one is public, plus the regulatory pages
+      that actually govern the choice. For exit seats on U.S. part 121 flights, that is
+      <a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.585">14 CFR 121.585</a>.
+      We opened that section while writing the exit guides. It sets a minimum age of 15, and it tells the airline
+      not to seat someone who is caring for small children in a way that would stop them doing the exit job. We
+      link the section. We do not paraphrase it into a softer rule.
+    </p>
+    <p>
+      Pitch and width get the same treatment, and a stricter one. If an airline page prints an inch, and we have
+      copied that inch into the <a href="/data/seat-pitch-and-width/">seat pitch table</a> with the URL and the date
+      we checked, we will cite it. If the table has no row for that aircraft, the guide does not borrow a number
+      from a forum or from a different airline's jet. You will see that refusal in the text. It is deliberate.
+      A made up 31 inches is worse than a blank.
+    </p>
+    <p>
+      Guides that describe a product change, such as a new cabin on sale, cite the airline's newsroom or product
+      page and say the date. If a second publication reports a start date the airline page does not, we say who
+      reported it. We do not smooth those into one unsourced sentence.
+    </p>
+    <p>
+      Speculative cabin sketches, the ones about beds that do not exist, are labeled as concept writing. They are
+      not mixed into the fleet pages. If a sentence would be true only if a future cabin were certified, it stays
+      on that concept page.
+    </p>
+
+    <h2>Update policy</h2>
+    <p>
+      Fleet pages and guides are updated when we have a source that changes a fact a reader would use: a seat
+      count, an exit row on one of our drawings, a published pitch, a fare rule about whether you can choose a
+      seat, or a regulation we cite. A typo fix is an update. A new illustration is not a reason to pretend the
+      cabin changed.
+    </p>
+    <p>
+      The date on a guide is the date of that guide. We do not stamp the whole site with today's date because a
+      footer changed. Pages that carry a "last checked" line mean someone opened the linked source on that day.
+      If the source has moved on and we have not reopened it, we would rather leave the old check date than invent
+      a fresh one.
+    </p>
+    <p>
+      Corrections come through the <a href="/contact/">contact form</a>. The useful note includes the page URL,
+      the airline, the aircraft name as the app shows it, and a link to the airline or government page that
+      disagrees with us. "This looks wrong" is a start. A row number plus the source is something we can check.
+      We do not pay for corrections, and we do not promise a same day edit. What we will not do is silently change
+      a sourced figure because a comment disagreed with it.
+    </p>
+    <p>
+      The longer rules for corrections, independence, and what we refuse to publish are on the
+      <a href="/editorial-policy/">editorial policy</a>. How the drawings and the score weights are built is on
+      <a href="/methodology/">methodology</a>. Advertising is described on the
+      <a href="/disclosure/">disclosure</a> page. None of that changes the practical instruction: confirm the seat
+      on the airline's own map before you pay.
+    </p>
+
+    <h2>What we are not</h2>
+    <p>
+      We are not an airline, a travel agency, or a law firm. Nothing here is a booking, a safety briefing, or
+      personal advice about your body or your fare. Exit rules and family seating commitments are general
+      descriptions of public pages, linked so you can read them. Your ticket and the crew on the day are what
+      count.
+    </p>
+    <p>
+      See also the <a href="/privacy/">privacy policy</a>, the <a href="/disclaimer/">disclaimer</a>, and the
+      <a href="/image-policy/">image policy</a>. Photographs on the site are AI generated illustrations of a
+      typical cabin or aircraft, not a photo of your flight.
     </p>
   </div>
 </BaseLayout>

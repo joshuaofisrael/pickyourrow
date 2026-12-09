@@ -87,9 +87,9 @@ const jsonLd = [
     <h1 class="page-title">Methodology and sources</h1>
     <p class="byline">By the <a href="/about/">Pick Your Row editorial team</a></p>
     <p class="lede">
-      This page is our editorial and sourcing policy. It explains what Pick Your Row publishes, how editorial scores
-      work, which public authorities we cite, and what we deliberately do <em>not</em> scrape. It is meant to be
-      linkable and checkable. Photo credits live on the <a href="/image-policy/">Image policy</a> page.
+      This page is how the drawings and the scores are made. What we will publish, how corrections work, and how
+      ads stay out of the ranking is the <a href="/editorial-policy/">editorial policy</a>. Photo credits live on
+      the <a href="/image-policy/">Image policy</a> page.
     </p>
 
     <h2>Editorial vs facts</h2>
@@ -125,8 +125,16 @@ const jsonLd = [
       <li>Exit rows and bulkheads usually gain points for space (editorial).</li>
       <li>Window and aisle letters gain a small preference over middle seats (editorial).</li>
       <li>Seats next to lavatory or galley markers lose points for traffic and noise (editorial).</li>
-      <li>Rear-cabin rows lose a little for later deplaning / proximity to aft service areas on many types (editorial).</li>
+      <li>Rear cabin rows lose a little for later deplaning and for sitting in the last rows of that cabin (editorial).</li>
+      <li>The quiet tag is not a noise meter. The scorer adds it only on an exit or a bulkhead that is not also next to a lavatory, a galley, or in the last rows of the cabin.</li>
     </ul>
+    <p>
+      The numbers in the code, which the <a href="/guides/how-pickyourrow-scores-work/">scores guide</a> spells out,
+      start at 6. An exit adds 2. A bulkhead that is not an exit adds 1.5. A window adds 0.5 and an aisle adds 0.4.
+      A middle seat subtracts 1.2. A lavatory marker within one row subtracts 1.8, a galley subtracts 1, and the
+      last two rows of the cabin subtract 0.6. The result is rounded to one decimal and held between 1 and 10.
+      That is the whole trick. It does not know your height.
+    </p>
     <p>
       Exit-row <em>eligibility</em> is a separate fact problem. U.S. carriers operating under part 121 follow federal
       exit-seating rules; other jurisdictions and airline policies differ. If you cannot or should not assist in an

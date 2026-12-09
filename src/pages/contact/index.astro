@@ -1,17 +1,60 @@
 ---
+import Photo from '../../components/Photo.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 ---
 <BaseLayout
   title="Contact Us"
-  description="Contact Pick Your Row about cabin schematics, corrections, or partnerships."
+  description="Contact Pick Your Row about a cabin correction, a missing source, or a partnership. We cannot change your seat."
   canonicalPath="/contact/"
 >
   <div class="wrap prose">
     <nav class="breadcrumb"><a href="/">Home</a> / Contact</nav>
     <h1 class="page-title">Contact us</h1>
-    <p class="muted">
-      Questions, corrections, or partnership notes for <strong>Pick Your Row</strong>.
-      We are not an airline and cannot change seat assignments.
+    <p class="lede">
+      Write to Pick Your Row about a wrong row, a broken link, or a partnership. We are not an airline. The form
+      does not reach a carrier, and it cannot move you out of a middle seat.
+    </p>
+    <Photo name="airport-gate" variant="banner" />
+    <h2>Corrections we can use</h2>
+    <p>
+      The note that gets a page fixed includes four things: the address of our page, the airline, the aircraft
+      name as your app shows it, and a link to the public page that disagrees with us. "Row 16 is not the exit"
+      is useful when you also say which drawing you mean. A United 737 800 and a United 737 900 do not share a
+      lavatory layout on our site, so the aircraft name matters as much as the row.
+    </p>
+    <p>
+      If you are looking at a live booking, describe the mismatch. You do not need to send the ticket number, a
+      record locator, or anything from the payment page. We compare our schematic with the airline's public
+      material. We do not log into your reservation.
+    </p>
+    <h2>What we cannot do</h2>
+    <p>
+      We cannot assign a seat, refund a seat fee, add a bassinet, or tell a gate agent to honor a screenshot of
+      our map. Those requests belong with the airline on the ticket. If a crew moves you out of an exit row, that
+      is the carrier applying its rule, not a bug in our drawing. The
+      <a href="/editorial-policy/">editorial policy</a> explains what we change on the site after a correction,
+      and what we leave alone when we cannot verify it.
+    </p>
+    <p>
+      We also cannot give you a personal answer about whether your child, your injury, or your fare qualifies for
+      a particular seat. The exit seat rule we cite is
+      <a href="https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.585">14 CFR 121.585</a>
+      for U.S. part 121 flights. Read it, and ask the airline. A page on this site is general information about
+      cabins, not a decision about your trip.
+    </p>
+    <h2>Partnerships and press</h2>
+    <p>
+      If you want to talk about a partnership, say so in the first line and include the company site. We do not
+      sell changes to seat scores. Advertising on the site, described on the
+      <a href="/disclosure/">disclosure</a> page, does not include paid placement inside a cabin guide. Press
+      notes can use the same form. Please link the page you are asking about.
+    </p>
+    <p>
+      Before you write, the <a href="/about/">about</a> page covers how we research, and
+      <a href="/methodology/">methodology</a> covers how a score is built. Many notes that ask whether a map
+      is the airline's own diagram are answered there. It is not. It is our schematic. If you only wanted a
+      better row, start with <a href="/guides/how-to-choose-a-seat-before-you-pay/">how to choose a seat before you pay</a>
+      and the drawing for your airline. The form will not book it.
     </p>
 
     <form
@@ -45,6 +88,11 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
     </form>
     <p class="privacy-line">
       We use what you send only to reply to you. See our <a href="/privacy/">Privacy policy</a>. After you send, you will see a thank you page.
+    </p>
+    <p>
+      Related pages: <a href="/guides/how-to-verify-your-aircraft-type/">how to verify the aircraft</a>,
+      <a href="/airlines/">airlines directory</a>,
+      <a href="/image-policy/">image policy</a>.
     </p>
   </div>
 </BaseLayout>
