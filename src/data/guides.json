@@ -72,7 +72,8 @@
       "Use Pick Your Row as a geometry primer. Our pages are illustrative schematics labeled as such. Open the matching airline and type if we have it, then confirm exit rows and cabin breaks on the airline tool for your flight.",
       "When the map looks wrong, assume retrofit or a different subfleet. Contact the airline chat or desk rather than forcing a row that no longer exists. Keep a backup pair of seats in mind (window aisle pair mid cabin is a common fallback).",
       "Passenger rights summaries from DOT and EU sources cover delay and cancellation themes. They do not force a specific seat. Treat seating as operational. Treat rights pages as separate consumer facts.",
-      "Related reading on this site: Aircraft swap and seat reassignment, When to select your seats, and the airlines directory for carrier hubs."
+      "Related reading on this site: Aircraft swap and seat reassignment, When to select your seats, and the airlines directory for carrier hubs.",
+      "When the booking map is the only clue you have, the [seat finder](/tools/seat-finder/) compares last row, exits, columns, and lavatories with the typical drawings in this directory."
     ],
     "sources": [
       {
@@ -623,7 +624,8 @@
       "Lavatory and galley symbols are abstract markers, not a measured floor plan. Sitting beside them can mean foot traffic, bright light, smells, and cart noise. Our scores treat that as caution, not a ban. A traveler who needs the restroom often may still choose it on purpose. Someone hoping to sleep usually should not. Pair this page with [quiet seats versus convenient seats](/guides/quiet-vs-convenient/) when the map shows both a short walk and a busy service zone.",
       "A window letter marks the outer seat in a block. It does not promise a clear pane of glass. Over the wing, next to a door, or beside a structural panel, you can hold a window letter and still face a wall. [Window seats and window alignment](/guides/window-alignment/) explains how to think about views on a schematic that was never a pane by pane survey.",
       "Layouts vary by registration. Airlines retrofit cabins, swap aircraft, and keep more than one interior under the same type name. Confirm the aircraft on your booking, then confirm the live seat map on the day you fly. The [aircraft index](/aircraft/) groups the types we have drawn. If you already know the carrier, start from a hub such as [Delta seat maps](/airlines/delta/) and open the config that matches your ticket.",
-      "Scores on these maps are editorial opinions about space and location. They are not safety ratings, and they are not a promise that an upsell is worth the money. The [methodology](/methodology/) page separates those opinions from the regulatory facts we cite. Open the [best seats index](/best-seats/) for a shortlist, then verify the row with the airline before you pay."
+      "Scores on these maps are editorial opinions about space and location. They are not safety ratings, and they are not a promise that an upsell is worth the money. The [methodology](/methodology/) page separates those opinions from the regulatory facts we cite. Open the [best seats index](/best-seats/) for a shortlist, then verify the row with the airline before you pay.",
+      "If you can see the last row, exits, letters, and lavatories on a booking map, the [seat finder](/tools/seat-finder/) can match those clues to a typical drawing already published here."
     ],
     "faq": [
       {
@@ -1084,7 +1086,8 @@
       "Near-lav seats score lower in our editorial heuristic for noise and foot traffic, but for toddlers they can be convenient. Decide based on age: infants may need bassinets more than quiet; older kids may sleep better mid-cabin.",
       "Our maps mark bulkheads, exits, and lavatories so you can plan \u2014 they are original schematics, not airline manuals. Always confirm family seating and bassinet rules with the carrier for your exact flight.",
       "If the airline\u2019s seat map shows scattered seats, message the airline or check in early. Paid seat selection is often cheaper than hoping gate agents can reunite a family of four at the last minute.",
-      "Rules that shape where families sit are covered in [car seats on planes](/guides/car-seats-on-planes-faa-rules/) and [lap infant seating rules](/guides/lap-infant-seating-rules/)."
+      "Rules that shape where families sit are covered in [car seats on planes](/guides/car-seats-on-planes-faa-rules/) and [lap infant seating rules](/guides/lap-infant-seating-rules/).",
+      "After you know the cabin, the [seat finder](/tools/seat-finder/) can rank adjacent open seats you mark for a party of up to six. It does not hold those seats."
     ],
     "sources": [
       {
@@ -1313,7 +1316,8 @@
       "On 3-3 narrow-bodies, there is no perfect couple pair without a middle. Common tactics: window + middle (accept the middle), or aisle + aisle across the aisle so you face each other and both have aisle access.",
       "Avoid leaving a single empty middle between two window seats you do not own \u2014 another passenger will likely take it. If you must split, prefer aisle-aisle across rather than window-window with a gap.",
       "Paid seat selection is often cheaper than hoping random assignment keeps you together, especially on low-cost carriers. Decide before check-in closes.",
-      "Our schematics show letter blocks so you can see pair geometry at a glance. Scores are editorial opinions on original drawings \u2014 confirm the live map and fees with your airline."
+      "Our schematics show letter blocks so you can see pair geometry at a glance. Scores are editorial opinions on original drawings \u2014 confirm the live map and fees with your airline.",
+      "The [seat finder](/tools/seat-finder/) ranks adjacent pairs from seats you mark as open on a matching typical drawing."
     ],
     "sources": [
       {
@@ -1882,7 +1886,8 @@
       "If the map only offers fragments, take the best contiguous adult and child block first, then use the airline chat or airport desk to request a reseat. Screenshots of the broken assignment help agents understand the ask.",
       "Exit rows are usually a poor fit for groups with young children because of age and assistive duty rules. Bulkheads can help with bassinet needs but limit under seat bag space.",
       "Book on one reservation when you can. Separately ticketed travelers cannot always be linked for automatic adjacent seating even when flying the same flight.",
-      "Pick Your Row tags for aisle, window, bulkhead, and exit help you shortlist. Then lock seats early on busy school holiday banks when group inventory vanishes first."
+      "Pick Your Row tags for aisle, window, bulkhead, and exit help you shortlist. Then lock seats early on busy school holiday banks when group inventory vanishes first.",
+      "The [seat finder](/tools/seat-finder/) ranks adjacent groups of up to six from seats you mark as open. Confirm the live map before you pay."
     ],
     "sources": [
       {
@@ -3130,6 +3135,7 @@
       "Delta is marked no. Its children and infant travel page says Delta strives to seat family members together upon request, and that if you cannot get seats together on delta.com or in the Fly Delta app you should contact reservations. The Delta Main Basic page says you are not promised a seat next to companions, including family, and that a traveler with a young child who needs the next seat should contact Reservations. United is marked no as well, and its traveling with children page is still specific: children under 12 will not have to sit by themselves. The first adult on the reservation can sit next to up to two children in the party for free, if the seats are open. You select them after booking in My trips or under Seat preferences. The rest of the party may sit elsewhere. If an unscheduled aircraft change separates the children from an adult, United says you can switch to another flight with open seats in the same cabin for free. That is a seating practice. It is not the broader guarantee the dashboard is scoring. United's Basic Economy terms, on a different page, say customers traveling together, including families, will not be able to sit together, while the Seats section of that page describes the two children under 12 exception.",
       "Southwest and Allegiant are marked no. A Southwest customer service plan sentence that guarantees adjacent seats was not opened for this guide, so none is quoted. Southwest's assigned seating page does say a Basic fare gets a Standard seat assigned at check in, which answers a different question. Paying for Choice, or a higher bundle, is how you pick the seats yourself. Allegiant's own plan was not opened here either.",
       "When you book on a yes airline, put the child and the adult on one reservation. Either pick seats for everyone or skip seats for everyone. American, Alaska, Frontier, and JetBlue each say the choice has to cover the whole reservation. Do not move the seats later if you want to stay inside the conditions you just met. If the cabin cannot fit that many children beside the adults, the commitment does not create seats. An exit row is the wrong backup, because exit eligibility rules exclude young children and an adult whose attention is on a small child. Read [exit row tips](/guides/exit-row-tips/) and [choosing seats with kids](/guides/choosing-seats-with-kids/) for the cabin geometry, and [lap infant seating rules](/guides/lap-infant-seating-rules/) if the child is under two and does not have a ticket.",
+      "After you know the airline rule, the [seat finder](/tools/seat-finder/) can rank adjacent seats you still see open on a typical drawing. A ranking is not a reservation.",
       "Ages do not match across the pages. The dashboard column says 13 or under. American's plan says 14 and under. JetBlue's plan says under 13. United's children page says under 12, and only for up to two children next to the first adult. Use the airline's own age when you are dealing with that airline. Pick Your Row is not affiliated with these carriers, and a seat map on this site is an illustration, not the reservation."
     ],
     "faq": [
@@ -4025,7 +4031,8 @@
       "What to do when the airline map and our drawing disagree on a gap. Prefer the airline. Our pages are illustrative schematics from typical layouts, and the config note on each one says registrations vary. Use our gap as a lesson in how to read the live chart. If the live chart jumps, do not click around hoping the missing row loads. If the live chart shows a partial row, open the letters and count them before you pay. If the live chart numbers straight through a place we left blank, their interior filled that space. Your seat is whatever they drew.",
       "Gaps do not create bassinet fittings, power outlets, or extra pitch. A bulkhead is sometimes near a gap because the wall is why the numbers jumped. The fitting is still an airline question, covered in the [bassinet guide](/guides/bassinet-bulkhead-seats/) and the [infant guide](/guides/best-seats-for-families-with-infants/). Pitch is a published cabin figure or it is unknown. A skipped number is not three extra inches. Tall travelers should use exits and named extra legroom cabins, in the [tall traveler guide](/guides/best-seats-for-tall-travelers/), not the air between row 22 and row 25.",
       "A short checklist when a number is absent. One, is the number missing for the whole cabin or only a few letters? Whole cabin means a skip. A few letters means a partial row or a lettering scheme. Two, is there a lavatory, galley, exit, or bulkhead marker next to the gap? The marker is the facility. The gap is the numbering. Three, does a different cabin start on the other side? Then you have changed products, and the fare name may change with it. Four, does our drawing and the airline drawing show the same skip? If not, follow the airline. Five, do not pay for a row number you cannot see.",
-      "Reading a seat map is mostly this kind of negative skill. You learn what the blank is not. Once the blanks are boring, the real choices are the ones in the other guides: the exit you are allowed to sit in, the lavatory you should leave, the window or aisle that matches the flight length, and the cabin whose shape matches the fare. We are not affiliated with Hawaiian, Alaska, Delta, JetBlue, or any other carrier. The missing row is a numbering fact. The seat you board is the one the airline still shows on the day you fly."
+      "Reading a seat map is mostly this kind of negative skill. You learn what the blank is not. Once the blanks are boring, the real choices are the ones in the other guides: the exit you are allowed to sit in, the lavatory you should leave, the window or aisle that matches the flight length, and the cabin whose shape matches the fare. We are not affiliated with Hawaiian, Alaska, Delta, JetBlue, or any other carrier. The missing row is a numbering fact. The seat you board is the one the airline still shows on the day you fly.",
+      "If the live chart and a typical drawing disagree, trust the live chart. The [seat finder](/tools/seat-finder/) only matches drawings already in this directory."
     ],
     "faq": [
       {

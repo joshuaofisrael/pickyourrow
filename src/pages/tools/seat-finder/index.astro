@@ -1,0 +1,258 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Byline from '../../../components/Byline.astro';
+import { airlines, aircraftConfigs } from '../../../data';
+import { aircraftTypeSlug } from '../../../lib/relatedSeatMaps';
+import {
+  PILOT_AIRCRAFT_TYPES,
+  isPilotConfig,
+  toFinderPayload,
+} from '../../../lib/seatFinder';
+import { PUBLISHER } from '../../../lib/schema';
+
+const pagePath = '/tools/seat-finder/';
+const title = 'Seat finder: match a booking map and rank open seats';
+const description =
+  'Match last row, exits, columns, and lavatories to a typical cabin drawing, then rank open seats for 1 to 6 travelers. Planning only.';
+
+if (description.length > 160) {
+  throw new Error(`Meta description is ${description.length} characters`);
+}
+
+const airlineName = new Map(airlines.map((airline) => [airline.slug, airline.name]));
+const pilotConfigs = aircraftConfigs.filter(isPilotConfig);
+const payload = {
+  configs: pilotConfigs.map((config) => toFinderPayload(config, airlineName.get(config.airlineSlug) ?? config.airlineSlug)),
+  airlines: [...new Set(pilotConfigs.map((config) => config.airlineSlug))]
+    .map((slug) => ({ slug, name: airlineName.get(slug) ?? slug }))
+    .sort((a, b) => a.name.localeCompare(b.name)),
+  types: [...PILOT_AIRCRAFT_TYPES],
+};
+
+const typeLinks = PILOT_AIRCRAFT_TYPES.map((label) => ({
+  label,
+  href: `/aircraft/${aircraftTypeSlug(label)}/`,
+  count: pilotConfigs.filter((config) => config.aircraftType === label).length,
+}));
+
+const faqs = [
+  {
+    question: 'Where should a family of four sit on a given airline aircraft?',
+    answer:
+      'Match the booking map clues first, then mark the seats that still look open. For four travelers the finder ranks adjacent groups, including two and two across an aisle, for sleep, a quick exit, or a window. Confirm the live map with the airline before you pay.',
+  },
+  {
+    question: 'Which configuration does this seat belong to?',
+    answer:
+      'Enter the last row, exit rows, column layout, letters, and lavatory rows you can see. The finder compares those clues with typical drawings already published here and lists every close match when the clues stay ambiguous.',
+  },
+  {
+    question: 'Does a match mean those seats are free?',
+    answer:
+      'No. A match only means a typical schematic in this directory looks like the clues you typed. Seat inventory changes, aircraft swap, and this tool never holds or sells a seat.',
+  },
+  {
+    question: 'Which cabins does this pilot cover?',
+    answer:
+      'The ten aircraft types with the most drawings in this directory: 777-300ER, 787-9, A320, A321, 737-800, A350-900, A321neo, A320neo, A330-300, and 787-8. Other types stay on the aircraft index until they are added cleanly.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    applicationCategory: 'TravelApplication',
+    operatingSystem: 'Any',
+    publisher: PUBLISHER,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pickyourrow.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Seat finder', item: `https://pickyourrow.com${pagePath}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose finder-page">
+    <nav class="breadcrumb"><a href="/">Home</a> / Seat finder</nav>
+    <h1 class="page-title">Seat finder</h1>
+    <Byline date="2026-12-23" dateLabel="23 December 2026" />
+    <p class="lede">
+      Read the booking map in front of you. Enter the last row, exit rows, columns, and lavatories you can see.
+      The finder matches those clues to typical drawings already published here, then ranks adjacent seats you mark as open.
+    </p>
+    <p class="note info">
+      A match is a planning sketch. It does not mean a seat exists on your flight or can be reserved.
+      If this drawing and the airline map disagree, use the airline map. Pick Your Row is not affiliated with any carrier.
+    </p>
+
+    <h2>1. Match the cabin</h2>
+    <p>
+      This pilot covers {pilotConfigs.length} verified configs on the ten aircraft types drawn most often in the directory.
+      Leave a field blank if the booking map does not show it.
+    </p>
+    <ul class="clean finder-types">
+      {typeLinks.map((item) => (
+        <li>
+          <a href={item.href}>{item.label}</a>
+          {' '}
+          ({item.count} configs)
+        </li>
+      ))}
+    </ul>
+
+    <form id="clue-form" class="finder-form">
+      <label>
+        Last row
+        <input id="clue-last-row" name="last" type="number" min="1" max="80" inputmode="numeric" placeholder="31" />
+      </label>
+      <label>
+        Drawn row count
+        <input id="clue-row-count" name="rows" type="number" min="1" max="80" inputmode="numeric" placeholder="31" />
+      </label>
+      <label>
+        Exit rows
+        <input id="clue-exits" name="exits" type="text" placeholder="12, 13" autocomplete="off" />
+      </label>
+      <label>
+        Main cabin columns
+        <input id="clue-layout" name="layout" type="text" placeholder="3-3 or 3-3-3" autocomplete="off" />
+      </label>
+      <label>
+        Seat letters
+        <input id="clue-letters" name="letters" type="text" placeholder="ABCDEF" autocomplete="off" />
+      </label>
+      <label>
+        Lavatory rows
+        <input id="clue-lavs" name="lavs" type="text" placeholder="31" autocomplete="off" />
+      </label>
+      <label>
+        Airline, if known
+        <select id="clue-airline" name="airline">
+          <option value="">Any airline in this pilot</option>
+          {payload.airlines.map((airline) => (
+            <option value={airline.slug}>{airline.name}</option>
+          ))}
+        </select>
+      </label>
+      <label>
+        Aircraft type, if known
+        <select id="clue-type" name="type">
+          <option value="">Any pilot type</option>
+          {payload.types.map((type) => (
+            <option value={type}>{type}</option>
+          ))}
+        </select>
+      </label>
+      <div class="btn-row">
+        <button class="btn" type="submit">Match drawings</button>
+      </div>
+    </form>
+    <p id="match-status" class="muted">Enter the clues you can see on the booking map, then match.</p>
+    <div id="match-list" class="grid cols-2 finder-matches"></div>
+
+    <h2 id="map-panel">2. Mark open seats and rank a group</h2>
+    <p>
+      Choose a matching drawing. Tap seats that look open on the airline map. Set the party size from 1 to 6,
+      then rank adjacent groups for sleep, a quick exit, or a window.
+    </p>
+    <div class="finder-controls">
+      <label>
+        Travelers
+        <select id="party-size">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+          <option value="4" selected>4</option>
+          <option value="5">5</option>
+          <option value="6">6</option>
+        </select>
+      </label>
+      <fieldset>
+        <legend>Rank for</legend>
+        <label><input type="radio" name="goal" value="sleep" checked /> Sleep</label>
+        <label><input type="radio" name="goal" value="exit" /> Quick exit</label>
+        <label><input type="radio" name="goal" value="window" /> Window</label>
+      </fieldset>
+    </div>
+    <div id="finder-map" class="map-frame finder-map">
+      <p class="muted">Choose a matching drawing to mark seats that look open on your booking map.</p>
+    </div>
+    <p class="legend">
+      <span><i class="swatch" style="background:#ca8a04"></i>Marked open</span>
+      <span><i class="swatch" style="background:#16a34a"></i>Selected group</span>
+      <span><i class="swatch" style="background:#0ea5e9"></i>Exit row</span>
+    </p>
+    <p id="cluster-status" class="muted">Match a drawing first.</p>
+    <div id="cluster-list" class="grid cols-2"></div>
+
+    <h2>3. Export or share the seat bank</h2>
+    <p>
+      Copy a link that restores the clues, marked seats, and selected group. The link is a planning note, not a hold.
+    </p>
+    <textarea id="export-box" class="finder-export" rows="7" readonly placeholder="Select a ranked group to build a seat bank."></textarea>
+    <div class="btn-row">
+      <button type="button" class="btn" id="copy-bank">Copy seat bank</button>
+      <button type="button" class="btn secondary" id="copy-link">Copy share link</button>
+    </div>
+    <p id="share-status" class="muted" aria-live="polite"></p>
+
+    <h2>How to read the clues</h2>
+    <p>
+      Count the last numbered row, not the seat total. Exit rows are the ones with a door or overwing mark.
+      Columns are the blocks between aisles, such as 3-3 on a single aisle jet or 3-3-3 on many wide bodies.
+      Lavatory rows are the numbers printed beside a WC mark. Letters can skip, so copy them from the map.
+      The <a href="/guides/how-to-read-a-seat-map/">seat map reading guide</a> walks through the same marks.
+    </p>
+    <p>
+      Family and group geometry is covered in
+      <a href="/guides/choosing-seats-with-kids/">choosing seats with kids</a>,
+      <a href="/guides/group-travel-seat-strategy/">group travel seat strategy</a>, and
+      <a href="/guides/choosing-seats-for-couples/">choosing seats for couples</a>.
+      Sleep, exit, and window tradeoffs sit in the
+      <a href="/guides/red-eye-seat-strategy/">red eye guide</a> and
+      <a href="/guides/aisle-vs-window/">aisle versus window</a>.
+    </p>
+
+    <h2>FAQ</h2>
+    <div class="faq-block">
+      {faqs.map((item) => (
+        <div>
+          <h3>{item.question}</h3>
+          <p>{item.answer}</p>
+        </div>
+      ))}
+    </div>
+
+    <p class="btn-row">
+      <a class="btn" href="/aircraft/">Aircraft index</a>
+      <a class="btn secondary" href="/guides/how-to-verify-your-aircraft-type/">Verify the aircraft</a>
+      <a class="btn secondary" href="/methodology/">Methodology</a>
+    </p>
+  </div>
+
+  <script id="seat-finder-data" type="application/json" set:html={JSON.stringify(payload)} />
+  <script>
+    import { startSeatFinder } from '../../../scripts/seatFinderClient';
+    startSeatFinder();
+  </script>
+  <noscript>
+    <p class="wrap note">This finder needs JavaScript to match clues and rank seats. The airline seat maps and guides still work without it.</p>
+  </noscript>
+</BaseLayout>

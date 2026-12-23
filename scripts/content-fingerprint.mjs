@@ -113,6 +113,7 @@ const STATIC_FILES = {
   '/privacy/': 'src/pages/privacy/index.astro',
   '/terms/': 'src/pages/terms/index.astro',
   '/data/seat-pitch-and-width/': 'src/pages/data/seat-pitch-and-width/index.astro',
+  '/tools/seat-finder/': 'src/pages/tools/seat-finder/index.astro',
 };
 
 /** @returns {Record<string, string>} url to content hash */
