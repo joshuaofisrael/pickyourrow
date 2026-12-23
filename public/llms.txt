@@ -15,6 +15,7 @@ Seat scores and picks are editorial opinions for planning, not guarantees and no
 - [Guides](https://pickyourrow.com/guides/): Index of evergreen seat selection guides with cited sources.
 - [Methodology and sources](https://pickyourrow.com/methodology/): How the schematics and editorial seat scores are made, with citations to FAA, DOT, EU, IATA, ICAO and other public sources.
 - [Seat pitch and width table](https://pickyourrow.com/data/seat-pitch-and-width/): Pitch and width copied from airline pages, with a source link on every row and a CSV download.
+- [Seat finder](https://pickyourrow.com/tools/seat-finder/): Match booking map clues to a typical drawing, then rank open seats for 1 to 6 travelers. Planning only.
 
 ## Top guides
 
