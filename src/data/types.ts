@@ -18,6 +18,15 @@ export interface Airline {
   };
   /** Optional cited authoritative public sources (official airline pages, regulators). */
   sources?: { label: string; url: string; note?: string }[];
+  /**
+   * Optional "how seat numbers work" explainer rendered near the top of the hub,
+   * built around one example aircraft config already drawn for this airline.
+   * Paragraphs are arrays of text/href parts, same shape as the hub's FAQ parts.
+   */
+  seatNumberingNote?: {
+    exampleAircraftSlug: string;
+    paragraphs: { text: string; href?: string }[][];
+  };
 }
 
 export interface SeatBlock {

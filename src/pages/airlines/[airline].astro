@@ -490,6 +490,7 @@ const helpfulGuideSlugs = [
   'how-pickyourrow-scores-work',
   ...(airline.slug === 'southwest' ? ['southwest-assigned-seating-guide'] : []),
   ...(airline.slug === 'ryanair' ? ['ryanair-737-8200-seats'] : []),
+  ...(airline.slug === 'easyjet' ? ['easyjet-seat-selection-guide'] : []),
 ];
 const helpfulGuides = guides.filter((g) => helpfulGuideSlugs.includes(g.slug));
 const relatedReadItems = helpfulGuides.slice(0, 4).map((g) => ({
@@ -498,6 +499,15 @@ const relatedReadItems = helpfulGuides.slice(0, 4).map((g) => ({
   description: g.description,
   photo: photoForText(g.title, g.slug),
 }));
+const seatNumbering = airline.seatNumberingNote;
+const seatNumberingConfig = seatNumbering
+  ? configs.find((c) => c.slug === seatNumbering.exampleAircraftSlug)
+  : undefined;
+if (seatNumbering && seatNumberingConfig) {
+  for (const paragraph of seatNumbering.paragraphs) {
+    assertNoDash('Seat numbering note', paragraph.map((part) => part.text).join(''));
+  }
+}
 const peerAirlines = airlines
   .filter((a) => a.slug !== airline.slug)
   .sort((a, b) => {
@@ -560,9 +570,22 @@ const peerAirlines = airlines
     <p class="answer-block">
       {answerParts.map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
     </p>
+    {seatNumbering && seatNumberingConfig && (
+      <section aria-labelledby="seat-numbering">
+        <h2 id="seat-numbering">How {airline.name} seat numbers work</h2>
+        {seatNumbering.paragraphs.map((paragraph) => (
+          <p>
+            {paragraph.map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
+          </p>
+        ))}
+      </section>
+    )}
     <nav class="hub-links" aria-label="Related hubs">
       {configs.length > 0 && (
         <a href={`/best-seats/${airline.slug}/`}>Best seats on {airline.name}</a>
+      )}
+      {airline.slug === 'easyjet' && (
+        <a href="/guides/easyjet-seat-selection-guide/">easyJet seat selection guide</a>
       )}
       <a href="/airlines/">Airlines directory</a>
       <a href="/best-seats/">All best seats</a>

@@ -33,7 +33,29 @@
         "url": "https://www.ecfr.gov/current/title-14/chapter-I/subchapter-G/part-121/subpart-T/section-121.585",
         "note": "U.S. federal rule on who may sit in an exit row on U.S. airlines."
       }
-    ]
+    ],
+    "seatNumberingNote": {
+      "exampleAircraftSlug": "delta-a321",
+      "paragraphs": [
+        [
+          {
+            "text": "A Delta seat code is a row number plus a letter. The number counts rows from the front of the cabin, and the letter marks where that seat sits across the row, so a gap in the row numbers is almost always a galley, a lavatory or a bulkhead rather than a missing seat. Delta's own Airbus A321 200 aircraft page lists real seat codes such as 14C and 25D in its accessibility notes, which is the airline's own evidence for how it labels seats: a row number, then a letter for the position across the aisle."
+          }
+        ],
+        [
+          {
+            "text": "Our drawing of the Delta Airbus A321, linked below, puts Delta First in rows 1 to 4, Delta Comfort in rows 10 to 18, and Delta Main in rows 19 to 40. In the 3 and 3 Main Cabin layout, A and F are the window seats, C and D are the aisle seats, and B and E sit in the middle. First uses a narrower 2 and 2 layout, lettered A, C, D and F, which is why you won't see a B or an E up front. These ranges are an illustrative schematic, not Delta's official chart, so match the aircraft on your boarding pass, then open the "
+          },
+          {
+            "text": "Delta Airbus A321 seat map",
+            "href": "/airlines/delta/a321/seat-map/"
+          },
+          {
+            "text": " for the full row by row drawing. The fleet table below repeats this comparison for every Delta aircraft on this hub."
+          }
+        ]
+      ]
+    }
   },
   {
     "slug": "united",
