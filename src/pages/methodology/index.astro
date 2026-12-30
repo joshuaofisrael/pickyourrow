@@ -1,8 +1,18 @@
 ---
 import { PUBLISHER } from '../../lib/schema';
 import BaseLayout from '../../layouts/BaseLayout.astro';
+import { airlines, aircraftConfigs } from '../../data';
+import { aircraftUrlParam } from '../../lib/resolve';
 
 const pagePath = '/methodology/';
+
+/** Every config with recorded configSources shows up here automatically. */
+const configChecks = aircraftConfigs
+  .filter((c) => c.configSources && c.configSources.length > 0)
+  .map((config) => ({
+    config,
+    airline: airlines.find((a) => a.slug === config.airlineSlug)!,
+  }));
 const sources = [
   {
     label: 'U.S. eCFR 14 CFR § 121.585 Exit seating',
@@ -149,6 +159,33 @@ const jsonLd = [
         </li>
       ))}
     </ol>
+
+    {configChecks.length > 0 && (
+      <>
+        <h2>Configuration sources checked, by seat map</h2>
+        <p>
+          When we deepen a seat map with an airline's own seat count or cabin breakdown, we record the exact
+          page and the date we checked it here, not just on the seat map itself.
+        </p>
+        <ul class="clean">
+          {configChecks.map(({ config, airline }) => (
+            <li>
+              <a href={`/airlines/${airline.slug}/${aircraftUrlParam(config)}/seat-map/`}>
+                {airline.name} {config.aircraftType} seat map
+              </a>
+              <ul class="clean">
+                {config.configSources!.map((s) => (
+                  <li>
+                    <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+                    {s.note ? `. ${s.note}` : ''} Checked {s.checked}.
+                  </li>
+                ))}
+              </ul>
+            </li>
+          ))}
+        </ul>
+      </>
+    )}
 
     <h2>What this site is for</h2>
     <p>

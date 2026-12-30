@@ -915,7 +915,15 @@
       "cabins": "First on some Boeing 777s, Business, Premium Economy and Economy, with layouts changing as the fleet is refurbished",
       "seatTip": "Air India is refitting older aircraft and adding new ones, so check the exact aircraft and seat map close to departure because the cabin can change.",
       "source": "https://www.airindia.com/"
-    }
+    },
+    "seatSelectionNote": "Air India's own seat selection page says reservations are free for First and Business travellers on select routes, while Economy seat selection is a paid Preferred option on select routes (not on codeshare flights). Paid Preferred seats cover window, aisle and middle positions in the front and middle cabin zones and can be bought up to four hours before departure, while seats toward the rear stay free on a first come, first served basis. Emergency exit row seats follow India's DGCA eligibility rules, including a minimum age of 15 and the ability to assist in an evacuation.",
+    "sources": [
+      {
+        "label": "Air India: Choose your seat (Preferred Seating)",
+        "url": "https://www.airindia.com/in/en/manage/select-upgrade-seat/select-preferred-seat.html",
+        "note": "Official Air India page on preferred seat selection, zone based pricing, free rear seats, and DGCA exit row eligibility rules."
+      }
+    ]
   },
   {
     "slug": "thai-airways",

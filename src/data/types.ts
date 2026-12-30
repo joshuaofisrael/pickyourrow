@@ -18,6 +18,11 @@ export interface Airline {
   };
   /** Optional cited authoritative public sources (official airline pages, regulators). */
   sources?: { label: string; url: string; note?: string }[];
+  /**
+   * Optional citable answer explaining how seat selection actually works on this
+   * carrier's own site (fare tiers, timing, cost). Kept short and self-contained.
+   */
+  seatSelectionNote?: string;
 }
 
 export interface SeatBlock {
@@ -61,6 +66,19 @@ export interface AircraftConfig {
   facilities: FacilityMarker[];
   /** Extra editorial notes */
   notes: string[];
+  /**
+   * Optional 2 to 4 sentence self-contained answer naming the official source,
+   * for the exact question the seat-map page targets. Shown near the top.
+   */
+  citableAnswer?: string;
+  /** Optional config-level sources checked for the facts in citableAnswer/configComparison. */
+  configSources?: { label: string; url: string; note?: string; checked: string }[];
+  /** Optional real HTML comparison table built from configSources figures. */
+  configComparison?: {
+    caption: string;
+    columns: string[];
+    rows: { label: string; values: string[] }[];
+  };
 }
 
 export type ScoreTag =
