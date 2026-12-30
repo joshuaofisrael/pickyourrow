@@ -115,9 +115,23 @@ const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
 ];
 
 const pagePath = `/airlines/${airline.slug}/${acParam}/seat-map/`;
-const pageTitle = leafTitle(airline, config);
-const pageDescription = leafDescription(airline, config);
-const heading = leafHeading(airline, config);
+/**
+ * Deepened pass (30 Dec 2026): a few leaf pages get a CTR title and H1 that name
+ * the config question directly, matched to the content added below. Kept local
+ * to this page so it does not collide with other title/meta overrides.
+ */
+const DEEPENED_META: Record<string, { title: string; description: string; heading: string }> = {
+  'air-france-a350-900': {
+    title: 'Air France A350 900 Seat Map by Cabin and Configuration',
+    description:
+      'Air France flies two Airbus A350 900 cabins, 292 seats or 324 seats, with different Business, Premium Economy and Economy counts. See which one matches your flight.',
+    heading: 'Air France A350-900 seat map by cabin and configuration',
+  },
+};
+const deepenedMeta = DEEPENED_META[config.slug];
+const pageTitle = deepenedMeta?.title ?? leafTitle(airline, config);
+const pageDescription = deepenedMeta?.description ?? leafDescription(airline, config);
+const heading = deepenedMeta?.heading ?? leafHeading(airline, config);
 const documentTitle = `${pageTitle} · Pick Your Row`;
 const jsonLd = [
   {
@@ -225,6 +239,44 @@ const compareLinks = [
       Exit rows {config.exitRows.join(', ') || 'none marked'}. Cabins: {cabinSummary}.
     </p>
     <p class="note">{softenProseDashes(config.configNote)}</p>
+
+    {config.citableAnswer && (
+      <section class="prose" aria-labelledby="config-answer">
+        <h2 id="config-answer">What {airline.name} publishes for this {config.aircraftType}</h2>
+        <p>{softenProseDashes(config.citableAnswer)}</p>
+        {config.configComparison && (
+          <div class="table-scroll">
+            <table class="seats">
+              <caption>{config.configComparison.caption}</caption>
+              <thead>
+                <tr>
+                  {config.configComparison.columns.map((col) => <th scope="col">{col}</th>)}
+                </tr>
+              </thead>
+              <tbody>
+                {config.configComparison.rows.map((row) => (
+                  <tr>
+                    <th scope="row">{row.label}</th>
+                    {row.values.map((value) => <td>{value}</td>)}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+        {config.configSources && config.configSources.length > 0 && (
+          <p class="muted">
+            Sources: {config.configSources.map((s, i) => (
+              <>
+                <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+                {i < config.configSources!.length - 1 ? '; ' : '. '}
+              </>
+            ))}
+            Also recorded on <a href="/methodology/">Methodology and sources</a>.
+          </p>
+        )}
+      </section>
+    )}
 
     <div class="sticky-best-cta" aria-label="Quick actions">
       <a class="btn" href={bestSeatsHref}>Editorial best seats</a>
