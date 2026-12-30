@@ -124,8 +124,8 @@ const moreAdvice = guides
   }));
 ---
 <BaseLayout
-  title={`Best seats on ${airline.name} ${config.aircraftType} (editorial)`}
-  description={`Editorial best seat picks for a typical ${airline.name} ${config.aircraftType}. Top examples: ${topFive}. Heuristic scores, not airline official. Confirm before you fly.`}
+  title={config.slug === 'delta-a330-300' ? 'Best seats on the Delta Airbus A330-300' : `Best seats on ${airline.name} ${config.aircraftType} (editorial)`}
+  description={config.slug === 'delta-a330-300' ? 'Best seats on the Delta Airbus A330-300. Delta lists 282 seats. See the editorial shortlist, then confirm the live seat map with Delta.' : `Editorial best seat picks for a typical ${airline.name} ${config.aircraftType}. Top examples: ${topFive}. Heuristic scores, not airline official. Confirm before you fly.`}
   canonicalPath={seatMapHref}
   jsonLd={jsonLd}
 >
@@ -136,11 +136,12 @@ const moreAdvice = guides
       <a href={`/best-seats/${airline.slug}/`}>{airline.name}</a> /
       {config.aircraftType}
     </nav>
-    <h1 class="page-title">Best seats on {airline.name} {config.aircraftType}</h1>
+    <h1 class="page-title">{config.slug === 'delta-a330-300' ? 'Best seats on the Delta Airbus A330-300' : `Best seats on ${airline.name} ${config.aircraftType}`}</h1>
     <Byline />
     <p class="lede">
-      Editorial heuristic scores from 1 to 10. Higher usually means more space or a quieter location on this schematic.
-      Not airline advice and not a guarantee.
+      {config.slug === 'delta-a330-300'
+        ? 'Delta lists 282 seats on the Airbus A330-300. The shortlist below is editorial, scored on this illustrative drawing. Open the Delta A330-300 seat map for the cabin chart, then confirm the live map with Delta.'
+        : 'Editorial heuristic scores from 1 to 10. Higher usually means more space or a quieter location on this schematic. Not airline advice and not a guarantee.'}
     </p>
     <nav class="hub-links" aria-label="Matching seat map">
       <a href={seatMapHref}>{seatMapLabel}</a>

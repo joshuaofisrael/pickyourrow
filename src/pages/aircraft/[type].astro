@@ -246,6 +246,14 @@ const jsonLd = [
     <Photo name={photoForAircraft(heading)} variant="banner" />
     <p class="lede">
       {intro}
+      {entry.typeSlug === '737-max-7' && (
+        <>
+          {' '}
+          Southwest figures are from the <a href="https://support.southwest.com/helpcenter/article/airplane-specifications" rel="noopener noreferrer">Southwest airplane seat specifications</a>.
+          Open the <a href="/airlines/southwest/737-max-7/seat-map/">Southwest Boeing 737 MAX 7 seat map</a>
+          or the <a href="/airlines/southwest/">Southwest Airlines seat map</a>.
+        </>
+      )}
       Confirm the aircraft and the live seat map with your carrier before you pay for a row.
       See <a href="/methodology/">Methodology</a>, plus
       <a href="/guides/exit-row-tips/">exit row tips</a>,

@@ -62,14 +62,26 @@ function rankBetter(left: number[], right: number[]): boolean {
 export function typeHubTitle(entry: TypeHubEntry): string {
   const count = entry.configs.length;
   const { min, max } = seatBounds(entry);
+  if (entry.typeSlug === '737-max-7') {
+    return 'Boeing 737 MAX 7 seat map: Southwest, 150 seats';
+  }
+
   const short = shortAircraftType(entry.label);
   const mapWord = count === 1 ? 'seat map' : 'seat maps';
   const layouts = count === 1 ? '1 airline layout' : `${count} airline layouts`;
   const seats = min === max ? `${min} seats` : `${min} to ${max} seats`;
+  const withMaker = `${entry.label} ${mapWord}`;
   const withAnd = `${short} ${mapWord} and seating plan`;
   const withComma = `${short} ${mapWord}, seating plan`;
   const mapOnly = `${short} ${mapWord}`;
-  const lead = withAnd.length <= TITLE_LIMIT ? withAnd : withComma.length <= TITLE_LIMIT ? withComma : mapOnly;
+  const lead =
+    withMaker.length <= TITLE_LIMIT
+      ? withMaker
+      : withAnd.length <= TITLE_LIMIT
+        ? withAnd
+        : withComma.length <= TITLE_LIMIT
+          ? withComma
+          : mapOnly;
 
   for (const hook of [`${layouts}, ${seats}`, layouts, seats]) {
     const candidate = `${lead}, ${hook}`;
@@ -79,6 +91,9 @@ export function typeHubTitle(entry: TypeHubEntry): string {
 }
 
 export function typeHubDescription(entry: TypeHubEntry): string {
+  if (entry.typeSlug === '737-max-7') {
+    return 'Boeing 737 MAX 7 seat map for the Southwest layout. Southwest lists 150 seats. Open the seating chart, then confirm the live map on your booking.';
+  }
   const count = entry.configs.length;
   const mapWord = count === 1 ? 'seat map' : 'seat maps';
   const layoutWord = count === 1 ? '1 airline layout' : `${count} airline layouts`;
@@ -140,11 +155,15 @@ export function typeHubDescription(entry: TypeHubEntry): string {
 }
 
 export function typeHubHeading(entry: TypeHubEntry): string {
+  if (entry.typeSlug === '737-max-7') return 'Boeing 737 MAX 7 seat map and seating plan';
   const mapWord = entry.configs.length === 1 ? 'seat map' : 'seat maps';
   return `${entry.label} ${mapWord} and seating plan`;
 }
 
 export function typeHubIntro(entry: TypeHubEntry): string {
+  if (entry.typeSlug === '737-max-7') {
+    return 'Southwest lists 150 seats on the Boeing 737 MAX 7, in one cabin with three seats on each side of the aisle. Seat 7A has no window. Open the Southwest seat map below. The drawing on this site is illustrative, so confirm the live map with Southwest.';
+  }
   const count = entry.configs.length;
   const seats = seatPhrase(entry);
   if (count === 1) {
@@ -166,6 +185,9 @@ export function typeHubAnalysis(entry: TypeHubEntry, airlines: Airline[]): strin
     return { name, seats: config.totalSeatsApprox };
   });
   const { min, max } = seatBounds(entry);
+  if (entry.typeSlug === '737-max-7') {
+    return 'Southwest Airlines is the only Boeing 737 MAX 7 layout drawn here. Southwest lists that aircraft at 150 seats. The table still shows the older planning figure stored on the drawing.';
+  }
   if (rows.length === 1) {
     return `${rows[0].name} is the only ${entry.label} layout drawn here, with about ${min} seats.`;
   }

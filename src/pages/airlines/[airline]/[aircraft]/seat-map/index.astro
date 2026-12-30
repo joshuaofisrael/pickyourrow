@@ -7,7 +7,7 @@ import Byline from '../../../../../components/Byline.astro';
 import RelatedReads from '../../../../../components/RelatedReads.astro';
 import CompareBox from '../../../../../components/CompareBox.astro';
 import { airlines, aircraftConfigs, layoutString } from '../../../../../data';
-import { assertLeafMeta, leafDescription, leafHeading, leafTitle, softenProseDashes } from '../../../../../lib/leafMeta';
+import { assertLeafMeta, leafDescription, leafHeading, leafLede, leafSource, leafTitle, softenProseDashes } from '../../../../../lib/leafMeta';
 import { peerSeatMaps, siblingSeatMaps, typeHubAnchor, typeHubPath } from '../../../../../lib/relatedSeatMaps';
 import { resolveAirlineAircraft, aircraftUrlParam } from '../../../../../lib/resolve';
 import { topSeats, cautionSeats } from '../../../../../lib/scoring';
@@ -118,6 +118,8 @@ const pagePath = `/airlines/${airline.slug}/${acParam}/seat-map/`;
 const pageTitle = leafTitle(airline, config);
 const pageDescription = leafDescription(airline, config);
 const heading = leafHeading(airline, config);
+const opening = leafLede(config);
+const officialSource = leafSource(config);
 const documentTitle = `${pageTitle} · Pick Your Row`;
 const jsonLd = [
   {
@@ -221,9 +223,20 @@ const compareLinks = [
     <h1 class="page-title">{heading}</h1>
     <Byline />
     <p class="lede">
-      Typical layout. About {config.totalSeatsApprox} seats. Economy style layout {layoutString(config)}.
-      Exit rows {config.exitRows.join(', ') || 'none marked'}. Cabins: {cabinSummary}.
+      {opening ?? (
+        <>
+          Typical layout. About {config.totalSeatsApprox} seats. Economy style layout {layoutString(config)}.
+          Exit rows {config.exitRows.join(', ') || 'none marked'}. Cabins: {cabinSummary}.
+        </>
+      )}
     </p>
+    {officialSource && (
+      <p class="note">
+        Seat count and cabin figures above come from the <a href={officialSource.url} rel="noopener noreferrer">{officialSource.label}</a>.
+        Also open the <a href={typeHubHref}>{config.aircraftType} seat maps</a>
+        and the <a href={`/airlines/${airline.slug}/`}>{airline.name} seat maps</a>.
+      </p>
+    )}
     <p class="note">{softenProseDashes(config.configNote)}</p>
 
     <div class="sticky-best-cta" aria-label="Quick actions">
