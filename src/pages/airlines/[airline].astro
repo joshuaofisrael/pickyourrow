@@ -10,6 +10,7 @@ import type { AircraftConfig } from '../../data/types';
 import { assertIndefiniteArticleSamples, indefiniteArticle } from '../../lib/englishArticle';
 import { aircraftUrlParam } from '../../lib/resolve';
 import { breadcrumbItemList } from '../../lib/schema';
+import { airlineHubCopy } from '../../lib/airlineHubMeta';
 import { exitRowPhrase } from '../../lib/typeHubMeta';
 import guides from '../../data/guides.json';
 import news from '../../data/news.json';
@@ -386,13 +387,11 @@ const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
   },
 ];
 
-const pageTitle = `${airline.name} ${seatMapLabel}: best seats and seating plan 2026`;
-const pageDescription =
-  configCount === 0
-    ? `No illustrative ${airline.name} seat map is published here yet. Confirm any seat with ${airline.name}.`
-    : configCount === 1
-      ? `Illustrative ${airline.name} seat map for 1 aircraft. Best seats, exit rows and seats to avoid. Drawn cabin: ${seatPhrase}. Match your ticket, then confirm with ${airline.name}.`
-      : `Illustrative ${airline.name} seat maps for ${configCount} aircraft. Best seats, exit rows and seats to avoid. Drawn cabins: ${seatPhrase}. Match your ticket, then confirm with ${airline.name}.`;
+const hubCopy = airlineHubCopy(airline, configs);
+const pageTitle = hubCopy.title;
+const pageDescription = hubCopy.description;
+const pageHeading = hubCopy.heading;
+const pageIntro = hubCopy.intro;
 
 const allowedLabels = [airline.name, airline.iata, ...configs.map((config) => config.aircraftType)]
   .filter((label) => label.length > 0)
@@ -410,6 +409,7 @@ for (const item of faqs) {
   assertNoDash('FAQ prose', `${item.question} ${item.parts.map((part) => part.text).join('')}`);
 }
 assertNoDash('Airline lede', airline.blurb);
+assertNoDash('Airline intro', pageIntro);
 for (const src of airline.sources ?? []) assertNoDash('Airline sources', `${src.label} ${src.note ?? ''}`);
 const airlineNews = news.filter((n) => n.airlineSlug === airline.slug).sort((x, y) => y.datePublished.localeCompare(x.datePublished)).slice(0, 3);
 const glance = airline.glance;
@@ -419,7 +419,7 @@ if (glance) {
 }
 assertNoDash('Page title', pageTitle);
 assertNoDash('Meta description', pageDescription);
-assertNoDash('H1', `${airline.name} ${seatMapLabel} (${airline.iata})`);
+assertNoDash('H1', pageHeading);
 assertNoDash('Answer', answerParts.map((part) => part.text).join(''));
 if (configCount > 0) {
   assertNoDash('Fleet intro', fleetIntroParts.map((part) => part.text).join(''));
@@ -515,9 +515,10 @@ const peerAirlines = airlines
 >
   <div class="wrap">
     <nav class="breadcrumb"><a href="/">Home</a> / <a href="/airlines/">Airlines</a> / {airline.name}</nav>
-    <h1 class="page-title">{airline.name} {seatMapLabel} <span class="muted">({airline.iata})</span></h1>
+    <h1 class="page-title">{pageHeading}</h1>
     <Byline />
-    <p class="lede">{airline.blurb}</p>
+    <p class="lede">{pageIntro}</p>
+    <p class="muted">{airline.blurb}</p>
     <Photo name={pickPhoto(airline.slug, 'cabin')} variant="banner" />
     <p class="note">
       Pick Your Row is not affiliated with, endorsed by, or sponsored by {airline.name}. Maps are original schematics.
