@@ -62,10 +62,18 @@ for (const file of files) {
   if (!documentTitle) failures.push(`${file}: missing document title`);
   if (!description) failures.push(`${file}: missing meta description`);
   if (!h1) failures.push(`${file}: missing h1`);
-  if (documentTitle && !documentTitle.includes('seat map')) {
+  const isMax7Compare =
+    file.includes('/aircraft/737-max-7/') &&
+    /seating layout/i.test(documentTitle) &&
+    /compared by airline/i.test(documentTitle);
+  if (documentTitle && !isMax7Compare && !documentTitle.includes('seat map')) {
     failures.push(`${file}: title does not mention a seat map: ${documentTitle}`);
   }
-  if (h1 && (!h1.includes('seat map') || !h1.includes('seating plan'))) {
+  if (isMax7Compare) {
+    if (!/seating layout/i.test(h1) || !/compared by airline/i.test(h1)) {
+      failures.push(`${file}: MAX 7 h1 must keep the seating layout comparison phrasing: ${h1}`);
+    }
+  } else if (h1 && (!h1.includes('seat map') || !h1.includes('seating plan'))) {
     failures.push(`${file}: h1 is missing seat map or seating plan: ${h1}`);
   }
   if (!decoded.includes('type-compare')) failures.push(`${file}: missing comparison table`);

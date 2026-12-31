@@ -10,6 +10,7 @@ import type { AircraftConfig } from '../../data/types';
 import { assertIndefiniteArticleSamples, indefiniteArticle } from '../../lib/englishArticle';
 import { aircraftUrlParam } from '../../lib/resolve';
 import { breadcrumbItemList } from '../../lib/schema';
+import { airlineHubCopy } from '../../lib/airlineHubMeta';
 import { exitRowPhrase } from '../../lib/typeHubMeta';
 import guides from '../../data/guides.json';
 import news from '../../data/news.json';
@@ -386,13 +387,11 @@ const faqs: { question: string; parts: { text: string; href?: string }[] }[] = [
   },
 ];
 
-const pageTitle = `${airline.name} ${seatMapLabel}: best seats and seating plan 2026`;
-const pageDescription =
-  configCount === 0
-    ? `No illustrative ${airline.name} seat map is published here yet. Confirm any seat with ${airline.name}.`
-    : configCount === 1
-      ? `Illustrative ${airline.name} seat map for 1 aircraft. Best seats, exit rows and seats to avoid. Drawn cabin: ${seatPhrase}. Match your ticket, then confirm with ${airline.name}.`
-      : `Illustrative ${airline.name} seat maps for ${configCount} aircraft. Best seats, exit rows and seats to avoid. Drawn cabins: ${seatPhrase}. Match your ticket, then confirm with ${airline.name}.`;
+const hubCopy = airlineHubCopy(airline, configs);
+const pageTitle = hubCopy.title;
+const pageDescription = hubCopy.description;
+const pageHeading = hubCopy.heading;
+const pageIntro = hubCopy.intro;
 
 const allowedLabels = [airline.name, airline.iata, ...configs.map((config) => config.aircraftType)]
   .filter((label) => label.length > 0)
@@ -410,6 +409,7 @@ for (const item of faqs) {
   assertNoDash('FAQ prose', `${item.question} ${item.parts.map((part) => part.text).join('')}`);
 }
 assertNoDash('Airline lede', airline.blurb);
+assertNoDash('Airline intro', pageIntro);
 for (const src of airline.sources ?? []) assertNoDash('Airline sources', `${src.label} ${src.note ?? ''}`);
 const airlineNews = news.filter((n) => n.airlineSlug === airline.slug).sort((x, y) => y.datePublished.localeCompare(x.datePublished)).slice(0, 3);
 const glance = airline.glance;
@@ -419,7 +419,7 @@ if (glance) {
 }
 assertNoDash('Page title', pageTitle);
 assertNoDash('Meta description', pageDescription);
-assertNoDash('H1', `${airline.name} ${seatMapLabel} (${airline.iata})`);
+assertNoDash('H1', pageHeading);
 assertNoDash('Answer', answerParts.map((part) => part.text).join(''));
 if (configCount > 0) {
   assertNoDash('Fleet intro', fleetIntroParts.map((part) => part.text).join(''));
@@ -515,9 +515,10 @@ const peerAirlines = airlines
 >
   <div class="wrap">
     <nav class="breadcrumb"><a href="/">Home</a> / <a href="/airlines/">Airlines</a> / {airline.name}</nav>
-    <h1 class="page-title">{airline.name} {seatMapLabel} <span class="muted">({airline.iata})</span></h1>
+    <h1 class="page-title">{pageHeading}</h1>
     <Byline />
-    <p class="lede">{airline.blurb}</p>
+    <p class="lede">{pageIntro}</p>
+    <p class="muted">{airline.blurb}</p>
     <Photo name={pickPhoto(airline.slug, 'cabin')} variant="banner" />
     <p class="note">
       Pick Your Row is not affiliated with, endorsed by, or sponsored by {airline.name}. Maps are original schematics.
@@ -540,6 +541,12 @@ const peerAirlines = airlines
         </p>
       </section>
     )}
+    {airline.seatSelectionNote && (
+      <section class="prose" aria-labelledby="seat-selection-works">
+        <h2 id="seat-selection-works">How seat selection works on {airline.name}</h2>
+        <p>{airline.seatSelectionNote}</p>
+      </section>
+    )}
     {airline.sources && airline.sources.length > 0 && (
       <section aria-labelledby="hub-sources" class="hub-sources">
         <h2 id="hub-sources">Sources and references</h2>
@@ -556,6 +563,21 @@ const peerAirlines = airlines
           ))}
         </ol>
       </section>
+    )}
+    {airline.slug === 'air-france' && (
+      <p class="note">
+        Air France flies two different Airbus A350-900 cabins with different seat counts.
+        See the <a href="/airlines/air-france/a350-900/seat-map/">Air France A350-900 seat map by cabin and configuration</a>{' '}
+        for the 292 seat and 324 seat breakdown and official sources, rather than this fleet wide overview.
+        The pattern is explained in <a href="/guides/same-aircraft-different-seat-counts/">why the same aircraft can have different seat counts</a>.
+      </p>
+    )}
+    {airline.slug === 'southwest' && (
+      <p class="note">
+        Southwest lists the Boeing 737 MAX 7 at 150 seats. Use the
+        <a href="/aircraft/737-max-7/">Boeing 737 MAX 7 seating layout compared by airline</a> page for the type comparison,
+        and the <a href="/airlines/southwest/737-max-7/seat-map/">Southwest 737 MAX 7 seat map</a> for the row drawing.
+      </p>
     )}
     <p class="answer-block">
       {answerParts.map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
