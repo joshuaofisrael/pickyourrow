@@ -1,0 +1,492 @@
+[
+  {
+    "slug": "atl",
+    "name": "Hartsfield Jackson Atlanta International Airport",
+    "iata": "ATL",
+    "city": "Atlanta",
+    "country": "United States",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "Delta Sky Club locations by concourse at ATL, plus Centurion Lounge notes, from Delta Sky Club location and access pages.",
+    "lounges": [
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse A, center, level 2",
+        "access": [
+          {
+            "rule": "Delta Sky Club membership with same day Delta or eligible partner boarding pass"
+          },
+          {
+            "rule": "Delta One or SkyTeam premium cabin ticket meeting Delta access rules"
+          },
+          {
+            "rule": "Delta SkyMiles Reserve card members with visit allotment or unlocked unlimited access, on a same day Delta marketed or operated flight"
+          }
+        ],
+        "notes": "3 hour access window before scheduled departure. Basic or light style tickets are excluded for members under the published access table.",
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse A, near gate A17",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse B, near gate B18",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "notes": "Delta notes renovations underway with the club remaining open.",
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse C, near gate C37",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse D Centerpoint, near gate D18",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse E, across from gate E15",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse F, mezzanine level",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "Delta Sky Club",
+        "location": "Concourse T, near gate T6",
+        "access": [
+          {
+            "rule": "Same Delta Sky Club access rules as other ATL Sky Clubs"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "The Centurion Lounge",
+        "location": "Concourse E, next to gate 11",
+        "access": [
+          {
+            "rule": "American Express Delta SkyMiles Reserve Card or American Express Platinum Card members under Amex lounge rules"
+          },
+          {
+            "rule": "Delta Reserve card members must be flying on a same day Delta marketed or Delta operated flight"
+          }
+        ],
+        "notes": "Operated by a partner. Access may be limited.",
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Delta Sky Club locations",
+        "url": "https://www.delta.com/us/en/delta-sky-club/locations",
+        "note": "ATL club list and hours."
+      },
+      {
+        "label": "Delta Sky Club access",
+        "url": "https://www.delta.com/us/en/delta-sky-club/access",
+        "note": "Membership, cabin, and card access rules."
+      }
+    ]
+  },
+  {
+    "slug": "ord",
+    "name": "Chicago O'Hare International Airport",
+    "iata": "ORD",
+    "city": "Chicago",
+    "country": "United States",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "United Club and Polaris lounge access themes at O'Hare from United Club pages.",
+    "lounges": [
+      {
+        "name": "United Club and United Polaris lounge",
+        "location": "O'Hare terminals used by United (see United Club locations for the current club list)",
+        "access": [
+          {
+            "rule": "United Club membership with a same day United or United Express boarding pass"
+          },
+          {
+            "rule": "United Polaris business customers for Polaris lounge access under United Polaris rules"
+          },
+          {
+            "rule": "Eligible MileagePlus Premier and Star Alliance Gold access as published for United Club"
+          }
+        ],
+        "notes": "Polaris lounge access is limited to qualifying Polaris itineraries. Confirm on united.com lounge pages.",
+        "sourceUrl": "https://www.united.com/en/us/fly/travel/airport/united-club.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "United Club",
+        "url": "https://www.united.com/en/us/fly/travel/airport/united-club.html"
+      },
+      {
+        "label": "United Polaris lounge",
+        "url": "https://www.united.com/en/us/fly/travel/airport/polaris-lounge.html"
+      }
+    ]
+  },
+  {
+    "slug": "dfw",
+    "name": "Dallas Fort Worth International Airport",
+    "iata": "DFW",
+    "city": "Dallas Fort Worth",
+    "country": "United States",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "American Airlines Admirals Club and Flagship Lounge access at DFW from American lounge pages.",
+    "lounges": [
+      {
+        "name": "Admirals Club and Flagship Lounge",
+        "location": "DFW terminals used by American Airlines (see American lounge locations for the current list)",
+        "access": [
+          {
+            "rule": "Admirals Club membership with a same day American Airlines boarding pass"
+          },
+          {
+            "rule": "Flagship Business or Flagship First customers for Flagship Lounge access under American Flagship rules"
+          },
+          {
+            "rule": "Eligible AAdvantage status and oneworld Emerald or Sapphire access as published"
+          }
+        ],
+        "notes": "Flagship Lounges have stricter cabin rules than Admirals Club. Confirm on aa.com.",
+        "sourceUrl": "https://www.aa.com/i18n/travel-info/airports/admirals-club.jsp"
+      }
+    ],
+    "sources": [
+      {
+        "label": "American Airlines Admirals Club",
+        "url": "https://www.aa.com/i18n/travel-info/airports/admirals-club.jsp"
+      },
+      {
+        "label": "American Airlines Flagship Lounges",
+        "url": "https://www.aa.com/i18n/travel-info/experience/flagship/flagship-lounges.jsp"
+      }
+    ]
+  },
+  {
+    "slug": "jfk",
+    "name": "John F. Kennedy International Airport",
+    "iata": "JFK",
+    "city": "New York",
+    "country": "United States",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "Airline lounges at JFK for carriers covered on Pick Your Row, with access pointed to each airline official lounge page.",
+    "lounges": [
+      {
+        "name": "Delta Sky Club",
+        "location": "JFK Terminal 4 (see Delta locations table for the gate area)",
+        "access": [
+          {
+            "rule": "Delta Sky Club access rules on delta.com (membership, Delta One, Reserve card visits, SkyTeam premium cabin)"
+          }
+        ],
+        "sourceUrl": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "name": "British Airways lounges",
+        "location": "Terminal used by British Airways at JFK",
+        "access": [
+          {
+            "rule": "British Airways lounge access by cabin and British Airways Club status on the BA lounges page"
+          }
+        ],
+        "sourceUrl": "https://www.britishairways.com/content/information/airport-information/lounges"
+      },
+      {
+        "name": "JetBlue lounge products",
+        "location": "JetBlue terminals at JFK",
+        "access": [
+          {
+            "rule": "JetBlue Mint customers and Mosaic members under JetBlue lounge or partner lounge rules published on jetblue.com"
+          }
+        ],
+        "notes": "Confirm the current JetBlue lounge product name and partner lounge list on jetblue.com before travel.",
+        "sourceUrl": "https://www.jetblue.com/travel/lounges"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Delta Sky Club locations",
+        "url": "https://www.delta.com/us/en/delta-sky-club/locations"
+      },
+      {
+        "label": "British Airways lounges",
+        "url": "https://www.britishairways.com/content/information/airport-information/lounges"
+      },
+      {
+        "label": "JetBlue lounges",
+        "url": "https://www.jetblue.com/travel/lounges"
+      }
+    ]
+  },
+  {
+    "slug": "lhr",
+    "name": "London Heathrow Airport",
+    "iata": "LHR",
+    "city": "London",
+    "country": "United Kingdom",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "British Airways Galleries and First lounges at Heathrow from British Airways lounge information.",
+    "lounges": [
+      {
+        "name": "British Airways Galleries and First lounges",
+        "location": "Heathrow terminals used by British Airways (see BA lounge finder for the current terminal map)",
+        "access": [
+          {
+            "rule": "Customers travelling in British Airways First or Club Business on a qualifying same day BA flight"
+          },
+          {
+            "rule": "British Airways Club Gold and higher, and oneworld Emerald, on qualifying fares per BA lounge rules"
+          },
+          {
+            "rule": "Eligible credit card or lounge membership products accepted under the current BA lounge terms"
+          }
+        ],
+        "notes": "Exact lounge name and terminal vary by departure terminal. Confirm on the BA lounges page for your flight.",
+        "sourceUrl": "https://www.britishairways.com/content/information/airport-information/lounges"
+      }
+    ],
+    "sources": [
+      {
+        "label": "British Airways lounges",
+        "url": "https://www.britishairways.com/content/information/airport-information/lounges"
+      },
+      {
+        "label": "Heathrow airport guides",
+        "url": "https://www.heathrow.com/at-the-airport",
+        "note": "Airport terminal context."
+      }
+    ]
+  },
+  {
+    "slug": "dxb",
+    "name": "Dubai International Airport",
+    "iata": "DXB",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "Emirates lounge access at Dubai from Emirates lounge pages, by cabin and Skywards tier.",
+    "lounges": [
+      {
+        "name": "Emirates lounges at Dubai",
+        "location": "Dubai International terminals used by Emirates (see Emirates lounge page for Terminal 3 locations)",
+        "access": [
+          {
+            "rule": "Emirates First Class customers on a qualifying same day Emirates flight"
+          },
+          {
+            "rule": "Emirates Business Class customers on a qualifying same day Emirates flight"
+          },
+          {
+            "rule": "Eligible Emirates Skywards Gold and Platinum members under published lounge access rules"
+          }
+        ],
+        "notes": "Companion and paid access rules are set on the Emirates lounge access page. Confirm for your ticket.",
+        "sourceUrl": "https://www.emirates.com/english/experience/emirates-lounge/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Emirates lounges",
+        "url": "https://www.emirates.com/english/experience/emirates-lounge/"
+      },
+      {
+        "label": "Dubai Airports",
+        "url": "https://www.dubaiairports.ae/",
+        "note": "Airport operator context."
+      }
+    ]
+  },
+  {
+    "slug": "sin",
+    "name": "Singapore Changi Airport",
+    "iata": "SIN",
+    "city": "Singapore",
+    "country": "Singapore",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "Singapore Airlines lounge access at Changi from Singapore Airlines lounge pages.",
+    "lounges": [
+      {
+        "name": "Singapore Airlines lounges at Changi",
+        "location": "Changi Airport terminals used by Singapore Airlines (see SIA lounge page for lounge names by cabin)",
+        "access": [
+          {
+            "rule": "Suites and First Class customers on qualifying Singapore Airlines flights"
+          },
+          {
+            "rule": "Business Class customers on qualifying Singapore Airlines flights"
+          },
+          {
+            "rule": "KrisFlyer Elite Gold, PPS Club, and Star Alliance Gold members under published lounge access rules"
+          }
+        ],
+        "notes": "Lounge name depends on cabin and status. Confirm on the Singapore Airlines lounges page.",
+        "sourceUrl": "https://www.singaporeair.com/en_UK/us/flying-withus/lounge/"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Singapore Airlines lounges",
+        "url": "https://www.singaporeair.com/en_UK/us/flying-withus/lounge/"
+      },
+      {
+        "label": "Changi Airport",
+        "url": "https://www.changiairport.com/",
+        "note": "Airport operator context."
+      }
+    ]
+  },
+  {
+    "slug": "fra",
+    "name": "Frankfurt Airport",
+    "iata": "FRA",
+    "city": "Frankfurt",
+    "country": "Germany",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "Lufthansa Senator and Business lounges at Frankfurt from Lufthansa lounge pages.",
+    "lounges": [
+      {
+        "name": "Lufthansa lounges at Frankfurt",
+        "location": "Frankfurt Airport terminals used by Lufthansa (see Lufthansa lounge finder)",
+        "access": [
+          {
+            "rule": "Lufthansa First and Business Class customers on qualifying flights"
+          },
+          {
+            "rule": "Miles and More Senator, HON Circle, and Star Alliance Gold members under Lufthansa lounge rules"
+          }
+        ],
+        "notes": "Lounge type (Business, Senator, First) depends on cabin and status.",
+        "sourceUrl": "https://www.lufthansa.com/us/en/lounge-types-overview"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lufthansa lounges overview",
+        "url": "https://www.lufthansa.com/us/en/lounge-types-overview"
+      },
+      {
+        "label": "Frankfurt Airport",
+        "url": "https://www.frankfurt-airport.com/",
+        "note": "Airport operator context."
+      }
+    ]
+  },
+  {
+    "slug": "cdg",
+    "name": "Paris Charles de Gaulle Airport",
+    "iata": "CDG",
+    "city": "Paris",
+    "country": "France",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "Air France lounges at Charles de Gaulle from Air France lounge pages.",
+    "lounges": [
+      {
+        "name": "Air France lounges at CDG",
+        "location": "Terminals used by Air France at CDG (see Air France lounges page)",
+        "access": [
+          {
+            "rule": "La Premiere and Business cabin customers on qualifying Air France flights"
+          },
+          {
+            "rule": "Flying Blue Gold and higher, and SkyTeam Elite Plus, under published Air France lounge rules"
+          }
+        ],
+        "sourceUrl": "https://wwws.airfrance.us/information/preparation/salons"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air France lounges",
+        "url": "https://wwws.airfrance.us/information/preparation/salons"
+      },
+      {
+        "label": "Paris Aeroport",
+        "url": "https://www.parisaeroport.fr/en",
+        "note": "Airport operator context."
+      }
+    ]
+  },
+  {
+    "slug": "ams",
+    "name": "Amsterdam Airport Schiphol",
+    "iata": "AMS",
+    "city": "Amsterdam",
+    "country": "Netherlands",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "summary": "KLM lounges at Schiphol from KLM lounge pages.",
+    "lounges": [
+      {
+        "name": "KLM Crown Lounge",
+        "location": "Schiphol lounges used by KLM (see KLM lounges page)",
+        "access": [
+          {
+            "rule": "KLM Business Class customers on qualifying flights"
+          },
+          {
+            "rule": "Flying Blue Gold and higher, and SkyTeam Elite Plus, under KLM lounge rules"
+          }
+        ],
+        "sourceUrl": "https://www.klm.com/information/during-your-trip/klm-lounges"
+      }
+    ],
+    "sources": [
+      {
+        "label": "KLM lounges",
+        "url": "https://www.klm.com/information/during-your-trip/klm-lounges"
+      },
+      {
+        "label": "Schiphol",
+        "url": "https://www.schiphol.nl/en/",
+        "note": "Airport operator context."
+      }
+    ]
+  }
+]

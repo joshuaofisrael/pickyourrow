@@ -1,0 +1,76 @@
+---
+import Byline from '../../components/Byline.astro';
+import CompareBox from '../../components/CompareBox.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import operators from '../../data/train-operators.json';
+import trains from '../../data/trains.json';
+import { breadcrumbItemList, PUBLISHER } from '../../lib/schema';
+
+const pagePath = '/trains/';
+const title = 'Train seat maps';
+const description =
+  'Original schematic seat maps for Amtrak, Eurostar, TGV INOUI, and Deutsche Bahn ICE coaches, separate from airline cabins.';
+const published = '2026-12-31';
+
+const cards = operators.map((op) => ({
+  ...op,
+  count: trains.filter((t) => t.operatorSlug === op.slug).length,
+}));
+
+const jsonLd = [
+  ...breadcrumbItemList({
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Trains', path: pagePath },
+    ],
+    listName: 'Train operators',
+    items: cards.map((op) => ({
+      name: `${op.name} seat maps`,
+      path: `/trains/${op.slug}/`,
+    })),
+  }),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: published,
+    dateModified: published,
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb"><a href="/">Home</a> / Trains</nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date={published} dateLabel="31 December 2026" />
+    <p class="lede">{description}</p>
+    <p class="note info">
+      This train section is separate from airline seat maps. Drawings are original illustrative coach schematics from official operator seat plans and fact sheets.
+      Coach numbers and seat letters can differ on the live booking map. Always confirm with the operator.
+    </p>
+    <div class="grid cols-2" style="margin-top:1rem">
+      {cards.map((op) => (
+        <article class="card">
+          <span class="badge">{op.region}</span>
+          <h3><a class="stretched" href={`/trains/${op.slug}/`}>{op.name}</a></h3>
+          <p>{op.blurb}</p>
+          <p class="muted" style="margin-top:0.45rem">{op.count} coach schematic{op.count === 1 ? '' : 's'}</p>
+        </article>
+      ))}
+    </div>
+    <CompareBox
+      heading="Airline tools"
+      intro="Flying instead? Use the airline baggage and lounge guides next to cabin drawings."
+      links={[
+        { href: '/airlines/', label: 'Airline seat maps' },
+        { href: '/baggage/', label: 'Baggage finder' },
+        { href: '/lounges/', label: 'Airport lounges' },
+        { href: '/methodology/', label: 'Methodology' },
+      ]}
+    />
+  </div>
+</BaseLayout>

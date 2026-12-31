@@ -1,0 +1,103 @@
+---
+import Byline from '../../../components/Byline.astro';
+import CompareBox from '../../../components/CompareBox.astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import operators from '../../../data/train-operators.json';
+import trains from '../../../data/trains.json';
+import { PUBLISHER } from '../../../lib/schema';
+
+export function getStaticPaths() {
+  return operators.map((op) => ({ params: { operator: op.slug } }));
+}
+
+const { operator: slug } = Astro.params;
+const operator = operators.find((op) => op.slug === slug)!;
+const configs = trains.filter((t) => t.operatorSlug === slug);
+const pagePath = `/trains/${operator.slug}/`;
+const title = `${operator.name} seat maps`;
+const description = `Original illustrative ${operator.name} coach seat maps drawn from official seating plans and fact sheets.`;
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: '2026-12-31',
+    dateModified: '2026-12-31',
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pickyourrow.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Trains', item: 'https://pickyourrow.com/trains/' },
+      { '@type': 'ListItem', position: 3, name: operator.name, item: `https://pickyourrow.com${pagePath}` },
+    ],
+  },
+];
+
+function trainUrlParam(config: (typeof configs)[number]): string {
+  return config.slug.replace(new RegExp(`^${config.operatorSlug}-`), '');
+}
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb">
+      <a href="/">Home</a> / <a href="/trains/">Trains</a> / {operator.name}
+    </nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date="2026-12-31" dateLabel="31 December 2026" />
+    <p class="lede">{operator.blurb}</p>
+    <p class="note info">
+      Not affiliated with {operator.name}. Layouts vary by trainset. Confirm seats on the operator booking map.
+    </p>
+
+    <h2>Coach schematics</h2>
+    <div class="grid cols-2" style="margin-top:1rem">
+      {configs.map((c) => {
+        const param = trainUrlParam(c);
+        return (
+          <article class="card">
+            <span class="badge">{c.aircraftFamily}</span>
+            <h3>
+              <a href={`/trains/${operator.slug}/${param}/seat-map/`}>{c.trainType}</a>
+            </h3>
+            <p>About {c.totalSeatsApprox} seats · {c.configNote}</p>
+            <p class="btn-row" style="margin-bottom:0">
+              <a class="btn" href={`/trains/${operator.slug}/${param}/seat-map/`}>Seat map</a>
+            </p>
+          </article>
+        );
+      })}
+    </div>
+
+    {operator.sources && operator.sources.length > 0 && (
+      <>
+        <h2>Sources and references</h2>
+        <ol class="sources">
+          {operator.sources.map((s) => (
+            <li>
+              <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+              {s.note ? `. ${s.note}` : ''}
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+
+    <CompareBox
+      heading="More trains"
+      intro="Browse other operators, or switch to airline cabins."
+      links={[
+        { href: '/trains/', label: 'All train operators' },
+        { href: '/airlines/', label: 'Airline seat maps' },
+        { href: '/baggage/', label: 'Baggage finder' },
+        { href: '/lounges/', label: 'Airport lounges' },
+      ]}
+    />
+  </div>
+</BaseLayout>

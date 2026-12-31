@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "amtrak",
+    "name": "Amtrak",
+    "region": "United States",
+    "blurb": "Amtrak Northeast Corridor trains including NextGen Acela. Seat maps below are original illustrative coach schematics drawn from Amtrak published layout facts.",
+    "sources": [
+      {
+        "label": "Amtrak Acela",
+        "url": "https://www.amtrak.com/acela-train"
+      },
+      {
+        "label": "Amtrak NextGen Acela",
+        "url": "https://www.amtrak.com/nextgen-acela"
+      },
+      {
+        "label": "Amtrak NextGen Acela fleet fact sheet PDF",
+        "url": "https://media.amtrak.com/wp-content/uploads/2025/08/Amtrak-NextGen-Acela-Fleet-Fact-Sheet.pdf"
+      },
+      {
+        "label": "Amtrak FY26-31 service and asset line plans PDF",
+        "url": "https://www.amtrak.com/content/dam/projects/dotcom/english/public/documents/corporate/businessplanning/Amtrak-Service-Asset-Line-Plans-FY26-31.pdf",
+        "note": "States NextGen Acela trainsets have 42 first class and 336 business class seats."
+      },
+      {
+        "label": "Amtrak seating accommodations",
+        "url": "https://www.amtrak.com/onboard-the-train-seating-accommodations"
+      },
+      {
+        "label": "Amtrak seat selection",
+        "url": "https://www.amtrak.com/reserved-seating"
+      }
+    ]
+  },
+  {
+    "slug": "eurostar",
+    "name": "Eurostar",
+    "region": "United Kingdom and Europe",
+    "blurb": "Eurostar e320 and e300 Channel Tunnel trains. Coach schematics below follow official Eurostar seating plan PDFs hosted for agents.",
+    "sources": [
+      {
+        "label": "Eurostar for Agents seating maps",
+        "url": "https://eurostarforagents.com/door-to-door/plan-a-trip/seating-maps/"
+      },
+      {
+        "label": "Eurostar e320 seating plan",
+        "url": "https://static.b-europe.com/-/media/MediaRepository/Files/Carriers/Eurostar/Seatmap/2025/Eurostar-e320_Seating-map"
+      },
+      {
+        "label": "Eurostar e300 seating plan",
+        "url": "https://static.b-europe.com/-/media/MediaRepository/Files/Carriers/Eurostar/Seatmap/2025/e300_Seating-map-EN"
+      },
+      {
+        "label": "Eurostar latest seat maps overview",
+        "url": "https://static.b-europe.com/-/media/MediaRepository/Files/Carriers/Eurostar/Seatmap/Seatmap_Eurostar_New"
+      }
+    ]
+  },
+  {
+    "slug": "sncf-tgv-inoui",
+    "name": "SNCF TGV INOUI",
+    "region": "France and Europe",
+    "blurb": "French high speed TGV INOUI trains. Illustrative coach drawings use SNCF published class layouts (rows of 4 in second class, rows of 3 in first class).",
+    "sources": [
+      {
+        "label": "SNCF Connect TGV INOUI",
+        "url": "https://www.sncf-connect.com/en-en/tgv-inoui"
+      },
+      {
+        "label": "SNCF Voyageurs prepare your trip",
+        "url": "https://www.sncf-voyageurs.com/en/travel-with-us/in-france/tgv-inoui/prepare-your-trip/"
+      },
+      {
+        "label": "SNCF Connect seat placement help",
+        "url": "https://www.sncf-connect.com/aide/le-placement-bord-des-trains"
+      }
+    ]
+  },
+  {
+    "slug": "deutsche-bahn-ice",
+    "name": "Deutsche Bahn ICE",
+    "region": "Germany and Europe",
+    "blurb": "Deutsche Bahn Intercity Express trains. Coach drawings follow DB published Großraum layouts: 4 seats per row in 2nd class and 3 seats per row in 1st class.",
+    "sources": [
+      {
+        "label": "DB ICE seat information",
+        "url": "https://www.bahn.de/service/zug/ice-sitzplaetze"
+      },
+      {
+        "label": "ICE seat map PDF (English)",
+        "url": "https://static.b-europe.com/-/media/MediaRepository/Files/Carriers/ICE/Seatmap/ICE_seatmap_PDF_EN"
+      },
+      {
+        "label": "ICE 3neo BR 408 fact sheet PDF",
+        "url": "https://assets.static-bahn.de/dam/jcr:bfde5b45-af8d-4324-b2e8-11c359cbfef5/Steckbrief%20ICE%203neo%20BR%20408%20-%20Stand%2015.01.23%20DW.pdf"
+      }
+    ]
+  }
+]

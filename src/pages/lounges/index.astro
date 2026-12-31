@@ -1,0 +1,70 @@
+---
+import Byline from '../../components/Byline.astro';
+import CompareBox from '../../components/CompareBox.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import lounges from '../../data/lounges.json';
+import { breadcrumbItemList, PUBLISHER } from '../../lib/schema';
+
+const pagePath = '/lounges/';
+const title = 'Airport lounge guide';
+const description =
+  'Airport lounges at major hubs with access rules from airline and airport pages, each with a source link and last checked date.';
+const published = '2026-12-31';
+
+const jsonLd = [
+  ...breadcrumbItemList({
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Lounges', path: pagePath },
+    ],
+    listName: 'Airport lounge guides',
+    items: lounges.map((a) => ({
+      name: `${a.iata} lounges`,
+      path: `/lounges/${a.slug}/`,
+    })),
+  }),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: published,
+    dateModified: published,
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb"><a href="/">Home</a> / Lounges</nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date={published} dateLabel="31 December 2026" />
+    <p class="lede">{description}</p>
+    <p>
+      This section is separate from seat maps. Each airport page lists lounges we could verify on official lounge or airport pages on 31 December 2026.
+      Access rules change with cabin, status, and card products. Confirm at the door and on the linked source.
+    </p>
+    <div class="grid cols-2" style="margin-top:1rem">
+      {lounges.map((a) => (
+        <article class="card">
+          <span class="badge">{a.iata}</span>
+          <h3><a class="stretched" href={`/lounges/${a.slug}/`}>{a.name}</a></h3>
+          <p>{a.summary}</p>
+          <p class="muted" style="margin-top:0.45rem">{a.lounges.length} lounge entr{a.lounges.length === 1 ? 'y' : 'ies'} · checked {a.lastCheckedLabel}</p>
+        </article>
+      ))}
+    </div>
+    <CompareBox
+      heading="Related"
+      intro="Lounges sit next to cabin choice. Open baggage or a seat map when you plan the same trip."
+      links={[
+        { href: '/baggage/', label: 'Baggage allowance finder' },
+        { href: '/airlines/', label: 'Airline seat maps' },
+        { href: '/trains/', label: 'Train seat maps' },
+        { href: '/methodology/', label: 'Methodology' },
+      ]}
+    />
+  </div>
+</BaseLayout>
