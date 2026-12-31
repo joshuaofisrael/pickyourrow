@@ -1,0 +1,454 @@
+[
+  {
+    "slug": "amtrak-nextgen-acela-first",
+    "operatorSlug": "amtrak",
+    "trainType": "NextGen Acela First Class car",
+    "aircraftType": "NextGen Acela First Class car",
+    "aircraftFamily": "Acela",
+    "name": "Amtrak NextGen Acela First Class car (typical)",
+    "configNote": "Illustrative schematic of a NextGen Acela First Class car. Amtrak publishes 42 First Class seats per NextGen Acela trainset in Car 1, with 1 by 2 seating, solo seats, and conference tables. Exact seat letters and table placements vary; confirm on the Amtrak seat map when you book.",
+    "totalSeatsApprox": 42,
+    "cabins": [
+      {
+        "id": "first",
+        "cabinClass": "first",
+        "label": "Acela First Class",
+        "startRow": 1,
+        "endRow": 14,
+        "layout": [
+          {
+            "letters": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "letters": [
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "galley",
+        "side": "both",
+        "note": "First Class galley and at seat service area"
+      },
+      {
+        "afterRow": 7,
+        "type": "lav",
+        "side": "both",
+        "note": "Restroom in First Class car"
+      }
+    ],
+    "notes": [
+      "Amtrak FY26-31 plans state each NextGen Acela trainset has 42 first class seats.",
+      "Amtrak describes First Class as one by two seating with single seats, double seats, and conference tables.",
+      "NextGen Acela brochure places First Class in Car 1 of the nine car train."
+    ]
+  },
+  {
+    "slug": "amtrak-nextgen-acela-business",
+    "operatorSlug": "amtrak",
+    "trainType": "NextGen Acela Business Class car",
+    "aircraftType": "NextGen Acela Business Class car",
+    "aircraftFamily": "Acela",
+    "name": "Amtrak NextGen Acela Business Class car (typical)",
+    "configNote": "Illustrative schematic of a typical NextGen Acela Business Class coach with 2 by 2 seating. Amtrak publishes 336 Business Class seats across the Business and Quiet cars on a 386 seat NextGen trainset. This drawing is one coach shape, not a full train. Confirm car number and seat on Amtrak.com.",
+    "totalSeatsApprox": 48,
+    "cabins": [
+      {
+        "id": "business",
+        "cabinClass": "business",
+        "label": "Acela Business Class",
+        "startRow": 1,
+        "endRow": 12,
+        "layout": [
+          {
+            "letters": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "bulkhead",
+        "side": "both"
+      },
+      {
+        "afterRow": 6,
+        "type": "lav",
+        "side": "both",
+        "note": "Restroom in coach"
+      }
+    ],
+    "notes": [
+      "Amtrak describes Acela Business Class as 2x2 seating with tabletop seating.",
+      "NextGen Acela brochure lists Business cars, Quiet Car in Car 9, and Cafe Acela in Car 6.",
+      "About 48 seats shown here as a typical Business coach size based on 336 Business seats across the seven non cafe passenger cars that are not First Class."
+    ]
+  },
+  {
+    "slug": "eurostar-e320-standard",
+    "operatorSlug": "eurostar",
+    "trainType": "Eurostar e320 Standard coach",
+    "aircraftType": "Eurostar e320 Standard coach",
+    "aircraftFamily": "Eurostar e320",
+    "name": "Eurostar e320 Standard coach (typical)",
+    "configNote": "Illustrative schematic of a Eurostar e320 Standard coach with 76 seats in a 2 by 2 layout, matching the official e320 seating plan label for coaches such as Coach 4. Eurostar uses its own seat numbers on the PDF maps; letters here are for the Pick Your Row drawing only.",
+    "totalSeatsApprox": 76,
+    "cabins": [
+      {
+        "id": "standard",
+        "cabinClass": "economy",
+        "label": "Standard",
+        "startRow": 1,
+        "endRow": 19,
+        "layout": [
+          {
+            "letters": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "lav",
+        "side": "both"
+      },
+      {
+        "afterRow": 19,
+        "type": "bulkhead",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "Official e320 seating plan labels Coach 4, 5, 6, and 7 as Standard with 76 seats.",
+      "Eurostar publishes 894 seats in 16 coaches on the e320 overview.",
+      "Bar coaches have fewer seats (for example Coach 8 with 32 seats on the official plan)."
+    ]
+  },
+  {
+    "slug": "eurostar-e320-premier",
+    "operatorSlug": "eurostar",
+    "trainType": "Eurostar e320 Premier coach",
+    "aircraftType": "Eurostar e320 Premier coach",
+    "aircraftFamily": "Eurostar e320",
+    "name": "Eurostar e320 Business Premier / Standard Premier coach (typical)",
+    "configNote": "Illustrative schematic of an e320 premier coach. Official Coach 1 is labelled Business premier / Standard premier with 40 seats. Layout is drawn as 2 by 1 to match the lower density premier coaches on the official plan. Confirm exact seat numbers on the Eurostar map when you book.",
+    "totalSeatsApprox": 39,
+    "cabins": [
+      {
+        "id": "premier",
+        "cabinClass": "business",
+        "label": "Business Premier / Standard Premier",
+        "startRow": 1,
+        "endRow": 13,
+        "layout": [
+          {
+            "letters": [
+              "A"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "galley",
+        "side": "both"
+      },
+      {
+        "afterRow": 7,
+        "type": "lav",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "Official e320 plan: Coach 1 has 40 premier seats; Coach 2 has 36; Coach 3 has 32 plus wheelchair spaces.",
+      "Premier coaches sit at both ends of the e320."
+    ]
+  },
+  {
+    "slug": "eurostar-e300-standard",
+    "operatorSlug": "eurostar",
+    "trainType": "Eurostar e300 Standard coach",
+    "aircraftType": "Eurostar e300 Standard coach",
+    "aircraftFamily": "Eurostar e300",
+    "name": "Eurostar e300 Standard coach (typical)",
+    "configNote": "Illustrative schematic of a Eurostar e300 Standard coach. Official 2025 e300 seating plans label several Standard coaches at 52 or 56 seats. This drawing uses a 2 by 2 layout with about 56 seats for a typical mid train Standard coach.",
+    "totalSeatsApprox": 56,
+    "cabins": [
+      {
+        "id": "standard",
+        "cabinClass": "economy",
+        "label": "Standard",
+        "startRow": 1,
+        "endRow": 14,
+        "layout": [
+          {
+            "letters": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "lav",
+        "side": "right"
+      },
+      {
+        "afterRow": 14,
+        "type": "bulkhead",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "Official e300 seating plan lists Standard coaches with 52 or 56 seats depending on coach number.",
+      "Eurostar for Agents notes Plus and Premier coaches sit in the middle of the e300, unlike the e320 end placement."
+    ]
+  },
+  {
+    "slug": "tgv-inoui-second",
+    "operatorSlug": "sncf-tgv-inoui",
+    "trainType": "TGV INOUI 2nd class coach",
+    "aircraftType": "TGV INOUI 2nd class coach",
+    "aircraftFamily": "TGV INOUI",
+    "name": "TGV INOUI 2nd class coach (typical)",
+    "configNote": "Illustrative schematic of a TGV INOUI second class coach. SNCF describes second class as rows of 4 seats, arranged side by side (Duo) or face to face (Club quatre). Exact seat counts vary by trainset. Confirm your seat number on SNCF Connect.",
+    "totalSeatsApprox": 60,
+    "cabins": [
+      {
+        "id": "second",
+        "cabinClass": "economy",
+        "label": "2nd class",
+        "startRow": 1,
+        "endRow": 15,
+        "layout": [
+          {
+            "letters": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "bulkhead",
+        "side": "both"
+      },
+      {
+        "afterRow": 8,
+        "type": "lav",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "SNCF Connect states first class uses rows of 3 seats and second class uses rows of 4.",
+      "Seat numbering on TGV INOUI now uses a three digit code that includes the coach number."
+    ]
+  },
+  {
+    "slug": "tgv-inoui-first",
+    "operatorSlug": "sncf-tgv-inoui",
+    "trainType": "TGV INOUI 1st class coach",
+    "aircraftType": "TGV INOUI 1st class coach",
+    "aircraftFamily": "TGV INOUI",
+    "name": "TGV INOUI 1st class coach (typical)",
+    "configNote": "Illustrative schematic of a TGV INOUI first class coach with rows of 3 (2 by 1). SNCF lets first class travellers pick seats from a map (solo, duo, or face to face). Exact counts vary by trainset.",
+    "totalSeatsApprox": 39,
+    "cabins": [
+      {
+        "id": "first",
+        "cabinClass": "first",
+        "label": "1st class",
+        "startRow": 1,
+        "endRow": 13,
+        "layout": [
+          {
+            "letters": [
+              "A"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "galley",
+        "side": "both"
+      },
+      {
+        "afterRow": 7,
+        "type": "lav",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "SNCF marketing copy highlights rows of 3 in first class versus rows of 4 in second class.",
+      "Buffet car is typically coach 4 or 14 on TGV INOUI."
+    ]
+  },
+  {
+    "slug": "ice-second-class",
+    "operatorSlug": "deutsche-bahn-ice",
+    "trainType": "ICE 2nd class open coach",
+    "aircraftType": "ICE 2nd class open coach",
+    "aircraftFamily": "ICE",
+    "name": "Deutsche Bahn ICE 2nd class open coach (typical)",
+    "configNote": "Illustrative schematic of an ICE 2nd class Großraum coach with 4 seats per row. Official ICE seat map PDFs list open coaches such as Coach 22 with 72 seats and Coach 23 with 74 seats. This drawing shows a typical open coach block; confirm seat numbers on bahn.de.",
+    "totalSeatsApprox": 72,
+    "cabins": [
+      {
+        "id": "second",
+        "cabinClass": "economy",
+        "label": "2nd class",
+        "startRow": 1,
+        "endRow": 18,
+        "layout": [
+          {
+            "letters": [
+              "A",
+              "B"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "lav",
+        "side": "both"
+      },
+      {
+        "afterRow": 18,
+        "type": "bulkhead",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "DB states 2nd class Großraum seating uses 4 places per row.",
+      "ICE 3neo fact sheet lists 340 second class seats on a 439 seat trainset."
+    ]
+  },
+  {
+    "slug": "ice-first-class",
+    "operatorSlug": "deutsche-bahn-ice",
+    "trainType": "ICE 1st class open coach",
+    "aircraftType": "ICE 1st class open coach",
+    "aircraftFamily": "ICE",
+    "name": "Deutsche Bahn ICE 1st class open coach (typical)",
+    "configNote": "Illustrative schematic of an ICE 1st class Großraum coach with 3 seats per row (2 by 1). Official maps show first class coaches with open seating and some compartment cars. Confirm on the DB seat map for your train.",
+    "totalSeatsApprox": 36,
+    "cabins": [
+      {
+        "id": "first",
+        "cabinClass": "first",
+        "label": "1st class",
+        "startRow": 1,
+        "endRow": 12,
+        "layout": [
+          {
+            "letters": [
+              "A"
+            ]
+          },
+          {
+            "letters": [
+              "C",
+              "D"
+            ]
+          }
+        ]
+      }
+    ],
+    "exitRows": [],
+    "facilities": [
+      {
+        "afterRow": 0,
+        "type": "galley",
+        "side": "both"
+      },
+      {
+        "afterRow": 6,
+        "type": "lav",
+        "side": "both"
+      }
+    ],
+    "notes": [
+      "DB states 1st class Großraum seating uses 3 places per row.",
+      "ICE 3neo fact sheet lists 99 first class seats on a 439 seat trainset."
+    ]
+  }
+]

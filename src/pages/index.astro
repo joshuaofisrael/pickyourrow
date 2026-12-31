@@ -7,6 +7,10 @@ import { airlines, aircraftConfigs, layoutString, getAircraftByAirline } from '.
 import { aircraftUrlParam } from '../lib/resolve';
 import guides from '../data/guides.json';
 import news from '../data/news.json';
+import baggage from '../data/baggage.json';
+import lounges from '../data/lounges.json';
+import trains from '../data/trains.json';
+import trainOperators from '../data/train-operators.json';
 
 const featured = [
   ...aircraftConfigs.slice(-6),
@@ -17,7 +21,8 @@ const airlineCards = airlines.map((a) => ({
   count: getAircraftByAirline(a.slug).length,
 }));
 const latestNews = [...news].sort((a, b) => b.datePublished.localeCompare(a.datePublished)).slice(0, 3);
-const inventoryLine = `${airlines.length} airlines, ${aircraftConfigs.length} aircraft configs, ${guides.length} guides`;
+
+const inventoryLine = `${airlines.length} airlines, ${aircraftConfigs.length} aircraft configs, ${guides.length} guides, ${baggage.length} baggage pages, ${lounges.length} lounge hubs, ${trains.length} train coach maps`;
 
 const featuredGuideSlugs = [
   'best-seats-on-a-737-max-for-sleep',
@@ -78,6 +83,9 @@ const jsonLd = [
     </p>
     <div class="btn-row">
       <a class="btn" href="/airlines/">Browse airlines</a>
+      <a class="btn secondary" href="/baggage/">Baggage finder</a>
+      <a class="btn secondary" href="/lounges/">Lounge guide</a>
+      <a class="btn secondary" href="/trains/">Train seat maps</a>
       <a class="btn secondary" href="/methodology/">Methodology and sources</a>
       <a class="btn secondary" href="/guides/">Seat selection guides</a>
       <a class="btn secondary" href="/rss.xml">RSS</a>
@@ -216,6 +224,18 @@ const jsonLd = [
       <article class="card">
         <h3><a href="/aircraft/">Aircraft index</a></h3>
         <p>Jump by type (737, A320, widebodies) across airlines.</p>
+      </article>
+      <article class="card">
+        <h3><a href="/baggage/">Baggage allowance finder</a></h3>
+        <p>Carry on and checked limits by fare class for {baggage.length} airlines, each with a source link.</p>
+      </article>
+      <article class="card">
+        <h3><a href="/lounges/">Airport lounge guide</a></h3>
+        <p>Lounge locations and access rules at {lounges.length} major hubs, from official pages.</p>
+      </article>
+      <article class="card">
+        <h3><a href="/trains/">Train seat maps</a></h3>
+        <p>Separate section: {trains.length} coach drawings across {trainOperators.length} operators (Amtrak, Eurostar, TGV, ICE).</p>
       </article>
       <article class="card">
         <h3><a href="/guides/">Guides index</a></h3>

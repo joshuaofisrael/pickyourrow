@@ -1,0 +1,100 @@
+---
+import Byline from '../../components/Byline.astro';
+import CompareBox from '../../components/CompareBox.astro';
+import RelatedReads from '../../components/RelatedReads.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { airlines } from '../../data';
+import baggage from '../../data/baggage.json';
+import guides from '../../data/guides.json';
+import { breadcrumbItemList, PUBLISHER } from '../../lib/schema';
+import { photoForText } from '../../lib/photos';
+
+const pagePath = '/baggage/';
+const title = 'Airline baggage allowance finder';
+const description =
+  'Carry on and checked baggage limits by airline and fare class, copied from each carrier official baggage page, with a source link and last checked date.';
+const published = '2026-12-31';
+
+const bySlug = new Map(baggage.map((b) => [b.airlineSlug, b]));
+const cards = airlines
+  .map((a) => {
+    const entry = bySlug.get(a.slug);
+    if (!entry) return null;
+    return { airline: a, entry };
+  })
+  .filter(Boolean);
+
+const relatedSlugs = ['seat-selection-checklist-before-you-fly', 'how-to-verify-your-aircraft-type', 'unassigned-seats-versus-paid-selection'];
+const relatedItems = relatedSlugs.flatMap((slug) => {
+  const guide = guides.find((g) => g.slug === slug);
+  if (!guide) return [];
+  return [{ href: `/guides/${guide.slug}/`, title: guide.title, description: guide.description, photo: photoForText(guide.title, guide.slug) }];
+});
+
+const jsonLd = [
+  ...breadcrumbItemList({
+    crumbs: [
+      { name: 'Home', path: '/' },
+      { name: 'Baggage', path: pagePath },
+    ],
+    listName: 'Airline baggage allowance pages',
+    items: cards.map((c) => ({
+      name: `${c!.airline.name} baggage allowance`,
+      path: `/baggage/${c!.airline.slug}/`,
+    })),
+  }),
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: published,
+    dateModified: published,
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb"><a href="/">Home</a> / Baggage</nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date={published} dateLabel="31 December 2026" />
+    <p class="lede">{description}</p>
+    <p>
+      Each airline page lists carry on and checked rules we could read on that airline official baggage pages on 31 December 2026.
+      Fees and piece counts change by route, ticket date, and status. If a number is not on the linked page, it is not on ours.
+      Confirm the allowance printed on your ticket before you pack.
+    </p>
+    <p class="note info">
+      Pick Your Row is not affiliated with any airline. Seat maps stay on the airline hubs; this section is only baggage.
+    </p>
+
+    <h2>Airlines with baggage pages</h2>
+    <p class="muted">{cards.length} carriers from the seat map directory, each with a source link and last checked date.</p>
+    <div class="grid cols-3" style="margin-top:1rem">
+      {cards.map((c) => (
+        <article class="card">
+          <span class="badge">{c!.airline.iata}</span>
+          <h3><a class="stretched" href={`/baggage/${c!.airline.slug}/`}>{c!.airline.name}</a></h3>
+          <p>{c!.entry.scope}</p>
+          <p class="muted" style="margin-top:0.45rem">Checked {c!.entry.lastCheckedLabel}</p>
+        </article>
+      ))}
+    </div>
+
+    <CompareBox
+      heading="Also useful"
+      intro="Baggage rules sit next to cabin layout. Open a seat map when you already know the bag fee."
+      links={[
+        { href: '/airlines/', label: 'Airline seat maps' },
+        { href: '/lounges/', label: 'Airport lounge guide' },
+        { href: '/trains/', label: 'Train seat maps' },
+        { href: '/data/seat-pitch-and-width/', label: 'Seat pitch and width' },
+        { href: '/methodology/', label: 'Methodology and sources' },
+      ]}
+    />
+    {relatedItems.length > 0 && <RelatedReads heading="Related guides" items={relatedItems} />}
+  </div>
+</BaseLayout>

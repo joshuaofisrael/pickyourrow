@@ -1,0 +1,222 @@
+---
+import Byline from '../../components/Byline.astro';
+import CompareBox from '../../components/CompareBox.astro';
+import RelatedReads from '../../components/RelatedReads.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { airlines, getAircraftByAirline } from '../../data';
+import baggage from '../../data/baggage.json';
+import guides from '../../data/guides.json';
+import { PUBLISHER } from '../../lib/schema';
+import { photoForText } from '../../lib/photos';
+import { aircraftUrlParam } from '../../lib/resolve';
+
+export function getStaticPaths() {
+  return baggage.map((b) => ({ params: { airline: b.airlineSlug } }));
+}
+
+const { airline: slug } = Astro.params;
+const entry = baggage.find((b) => b.airlineSlug === slug)!;
+const airline = airlines.find((a) => a.slug === slug);
+if (!airline) throw new Error(`Unknown airline for baggage page: ${slug}`);
+
+const configs = getAircraftByAirline(airline.slug);
+const example = configs[0];
+const exampleMap = example ? `/airlines/${airline.slug}/${aircraftUrlParam(example)}/seat-map/` : `/airlines/${airline.slug}/`;
+
+const pagePath = `/baggage/${airline.slug}/`;
+const title = `${airline.name} baggage allowance`;
+const descriptionBase = `${airline.name} carry on and checked bag limits by fare, from official pages checked ${entry.lastCheckedLabel}.`;
+const description =
+  descriptionBase.length <= 155
+    ? descriptionBase
+    : `${airline.name} baggage limits by fare from official pages checked ${entry.lastCheckedLabel}.`.slice(0, 155);
+
+function assertNoEmDash(label: string, text: string) {
+  if (/[–—]/.test(text)) throw new Error(`${label} contains an em or en dash`);
+}
+assertNoEmDash('title', title);
+assertNoEmDash('description', description);
+
+const relatedSlugs = ['seat-selection-checklist-before-you-fly', 'how-to-verify-your-aircraft-type'];
+const relatedItems = relatedSlugs.flatMap((s) => {
+  const guide = guides.find((g) => g.slug === s);
+  if (!guide) return [];
+  return [{ href: `/guides/${guide.slug}/`, title: guide.title, description: guide.description, photo: photoForText(guide.title, guide.slug) }];
+});
+
+const faqs = [
+  {
+    question: `Where do these ${airline.name} baggage numbers come from?`,
+    answer: `Each row is copied from the ${airline.name} pages linked in Sources, opened on ${entry.lastCheckedLabel}. We do not invent fees or piece counts.`,
+  },
+  {
+    question: 'Will this match my ticket?',
+    answer:
+      'Not always. Route, ticket date, status, and partner flights can change the allowance. Confirm the baggage line on your booking and on the airline site before you pack.',
+  },
+];
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: entry.lastChecked,
+    dateModified: entry.lastChecked,
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pickyourrow.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Baggage', item: 'https://pickyourrow.com/baggage/' },
+      { '@type': 'ListItem', position: 3, name: airline.name, item: `https://pickyourrow.com${pagePath}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb">
+      <a href="/">Home</a> / <a href="/baggage/">Baggage</a> / {airline.name}
+    </nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date={entry.lastChecked} dateLabel={entry.lastCheckedLabel} />
+    <p class="lede">{entry.scope}</p>
+    <p>
+      Open the matching <a href={`/airlines/${airline.slug}/`}>{airline.name} seat maps</a> when you already know the bag fee.
+      {example ? (
+        <>
+          {' '}Example cabin drawing: <a href={exampleMap}>{example.aircraftType} seat map</a>.
+        </>
+      ) : null}
+    </p>
+
+    <h2>Carry on</h2>
+    <div class="table-scroll">
+      <table class="fleet hub-fleet">
+        <caption>{airline.name} carry on rules, checked {entry.lastCheckedLabel}</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fare or cabin</th>
+            <th scope="col">Allowance</th>
+            <th scope="col">Size</th>
+            <th scope="col">Weight</th>
+            <th scope="col">Fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          {entry.carryOn.map((row) => (
+            <tr>
+              <td>{row.fareOrCabin}</td>
+              <td>
+                {row.allowance}
+                {row.notes ? <span class="muted"> {row.notes}</span> : null}
+              </td>
+              <td>{row.size ?? 'See source'}</td>
+              <td>{row.weight ?? 'See source'}</td>
+              <td>{row.fee ?? 'Included or see source'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Checked bags</h2>
+    <div class="table-scroll">
+      <table class="fleet hub-fleet">
+        <caption>{airline.name} checked bag rules, checked {entry.lastCheckedLabel}</caption>
+        <thead>
+          <tr>
+            <th scope="col">Fare or cabin</th>
+            <th scope="col">Allowance</th>
+            <th scope="col">Size</th>
+            <th scope="col">Weight</th>
+            <th scope="col">Fee</th>
+          </tr>
+        </thead>
+        <tbody>
+          {entry.checked.map((row) => (
+            <tr>
+              <td>{row.fareOrCabin}</td>
+              <td>
+                {row.allowance}
+                {row.notes ? <span class="muted"> {row.notes}</span> : null}
+              </td>
+              <td>{row.size ?? 'See source'}</td>
+              <td>{row.weight ?? 'See source'}</td>
+              <td>{row.fee ?? 'Included or see source'}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+
+    {entry.notes.length > 0 && (
+      <>
+        <h2>Notes</h2>
+        <ul>
+          {entry.notes.map((note) => (
+            <li>{note}</li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <aside class="cite-box" aria-label="Cite this page">
+      <h2>Cite this</h2>
+      <p>
+        Pick Your Row editorial team, {airline.name} baggage allowance, pickyourrow.com, checked {entry.lastCheckedLabel}.
+        Quote the airline page named in Sources for the row you use.
+      </p>
+    </aside>
+
+    <h2>FAQ</h2>
+    <div class="faq-block">
+      {faqs.map((item) => (
+        <div>
+          <h3>{item.question}</h3>
+          <p>{item.answer}</p>
+        </div>
+      ))}
+    </div>
+
+    <h2>Sources and references</h2>
+    <p class="muted">
+      Official {airline.name} pages opened {entry.lastCheckedLabel}. See also <a href="/methodology/">Methodology and sources</a>.
+    </p>
+    <ol class="sources">
+      {entry.sources.map((s) => (
+        <li>
+          <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+          {s.note ? `. ${s.note}` : '.'} Checked {entry.lastCheckedLabel}.
+        </li>
+      ))}
+    </ol>
+
+    <CompareBox
+      heading="Next steps"
+      intro="Match the bag fee to a cabin drawing, or compare another carrier."
+      links={[
+        { href: `/airlines/${airline.slug}/`, label: `${airline.name} seat maps` },
+        { href: '/baggage/', label: 'All baggage pages' },
+        { href: '/lounges/', label: 'Airport lounges' },
+        { href: '/best-seats/', label: 'Best seats directory' },
+      ]}
+    />
+    {relatedItems.length > 0 && <RelatedReads heading="Related guides" items={relatedItems} />}
+  </div>
+</BaseLayout>

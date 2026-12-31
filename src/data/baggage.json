@@ -1,0 +1,3125 @@
+[
+  {
+    "airlineSlug": "delta",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Carry on size and domestic checked bag fees for Delta Comfort and Delta Main, copied from Delta baggage pages.",
+    "notes": [
+      "Fees shown for Delta Comfort and Delta Main on domestic flights without Medallion status or eligible SkyMiles American Express Card benefits.",
+      "Delta One and Delta First checked bags follow a 70 lb limit per piece on the excess baggage page; Delta Main, Comfort, and Premium Select follow 50 lb.",
+      "Partner itineraries and embargoes can change the allowance. Confirm on your ticket."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 carry on bag and 1 personal item free",
+        "size": "Carry on max 22 x 14 x 9 in (56 x 35 x 23 cm), or 45 linear in (114 cm)",
+        "notes": "Delta Connection flights with 50 seats or fewer: personal item only in cabin; larger bags may be gate checked free."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Delta Comfort and Delta Main (domestic, no Medallion or eligible card)",
+        "allowance": "Standard checked bags under 50 lbs and 62 linear in",
+        "fee": "First bag $45 USD each way; second bag $55 USD each way"
+      },
+      {
+        "fareOrCabin": "Delta One and Delta First",
+        "allowance": "Higher free weight per piece when bags are included",
+        "weight": "70 lb (32 kg) per piece",
+        "notes": "Piece count depends on route and status. Use Delta baggage overview for your trip."
+      },
+      {
+        "fareOrCabin": "Overweight or oversized (within U.S.)",
+        "allowance": "Extra fees for size or weight beyond standard",
+        "fee": "Overweight 51 to 70 lbs: $100; oversized 63 to 80 in: $200; third bag: $200",
+        "notes": "Bags 100 lbs or more, or larger than 80 in, are not permitted."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Delta baggage overview",
+        "url": "https://www.delta.com/us/en/baggage/overview",
+        "note": "Common domestic fees and cabin weight notes."
+      },
+      {
+        "label": "Delta carry on baggage",
+        "url": "https://www.delta.com/us/en/baggage/carry-on-baggage",
+        "note": "Carry on size and personal item rules."
+      },
+      {
+        "label": "Delta excess and overweight baggage",
+        "url": "https://www.delta.com/us/en/baggage/checked-baggage/excess-overweight-baggage",
+        "note": "Domestic excess fees."
+      }
+    ]
+  },
+  {
+    "airlineSlug": "united",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Carry on size and checked bag weight by cabin for United and United Express, from United baggage pages.",
+    "notes": [
+      "Basic Economy on most trips includes only a personal item; a carry on must be checked for a fee unless an exception applies.",
+      "Checked bag fees depend on route and ticket date. United publishes fee changes for tickets on or after 3 April 2026 and later route specific dates. Use the United baggage fee calculator for your price.",
+      "MileagePlus Premier members and some card members get free checked bags. See United exceptions tables."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Most fares (not Basic Economy)",
+        "allowance": "1 carry on and 1 personal item free",
+        "size": "Carry on 9 x 14 x 22 in (23 x 35 x 56 cm); personal item 9 x 10 x 17 in (22 x 25 x 43 cm)"
+      },
+      {
+        "fareOrCabin": "Basic Economy (most trips)",
+        "allowance": "1 personal item only",
+        "fee": "For tickets purchased on or after 3 April 2026, bag fees start at $45 if prepaid, $50 in the lobby, and $75 at the gate when a carry on must be checked",
+        "notes": "Exceptions for Premier status, qualifying MileagePlus cards, Star Alliance Gold, and long haul Basic Economy routes that allow a free carry on."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "United Economy and Premium Economy",
+        "allowance": "Weight limit 50 lb (23 kg) per bag",
+        "size": "Max 62 total in, or about 30 x 20 x 12 in"
+      },
+      {
+        "fareOrCabin": "United Business, United First, United Polaris",
+        "allowance": "Weight limit 70 lb (32 kg) per bag",
+        "notes": "These cabins include free checked bags when United baggage rules apply."
+      },
+      {
+        "fareOrCabin": "MileagePlus Premier (Economy within U.S., Canada, Mexico, Caribbean, Central America)",
+        "allowance": "Free bags by status",
+        "weight": "70 lb (32 kg) each",
+        "notes": "Silver 1 bag; Gold 2 bags; Platinum and 1K 3 bags. Different counts apply on longer international Economy trips."
+      }
+    ],
+    "sources": [
+      {
+        "label": "United carry on bags",
+        "url": "https://www.united.com/en/us/fly/baggage/carry-on-bags.html"
+      },
+      {
+        "label": "United checked bags",
+        "url": "https://www.united.com/en/us/fly/baggage/checked-bags.html"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "american",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Carry on size and U.S. region checked bag fees for American Airlines, from American baggage pages updated through May 2026.",
+    "notes": [
+      "Checked fees below are for travel within or between the U.S., Puerto Rico, U.S. Virgin Islands, Canada, Caribbean (except Cuba and Haiti), Mexico, Central America (except Panama), and Guyana.",
+      "Airport paid fees are non refundable. Paying online saves $5 on the first and second bag in this region.",
+      "AAdvantage status, eligible cards, and premium cabins can waive bags. Confirm on aa.com for your ticket date."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 personal item and 1 carry on",
+        "size": "Personal item max 18 x 14 x 8 in (45 x 35 x 20 cm); carry on max 22 x 14 x 9 in (56 x 36 x 23 cm)",
+        "notes": "American Eagle regional flights may require valet gate checking of carry ons larger than a personal item."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Main Cabin (tickets on or after 9 April 2026, listed region)",
+        "allowance": "Standard bag up to 50 lb / 62 in",
+        "fee": "First bag $50 ($45 online); second bag $60 ($55 online); third bag $200",
+        "weight": "50 lb / 23 kg; First and Business free bags up to 70 lb / 32 kg"
+      },
+      {
+        "fareOrCabin": "Basic Economy (tickets on or after 18 May 2026, listed region)",
+        "allowance": "Same size and weight as Main Cabin",
+        "fee": "First bag $55 ($50 online); second bag $65 ($60 online)"
+      },
+      {
+        "fareOrCabin": "Premium Economy, Business, First",
+        "allowance": "First two checked bags free on many itineraries",
+        "notes": "Flagship First and Flagship Business Plus can include three free bags. See American free checked bags table."
+      }
+    ],
+    "sources": [
+      {
+        "label": "American carry on bags",
+        "url": "https://www.aa.com/i18n/travel-info/baggage/carry-on-baggage.jsp"
+      },
+      {
+        "label": "American checked bag policy",
+        "url": "https://www.aa.com/i18n/travel-info/baggage/checked-baggage-policy.jsp"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "british-airways",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Hand bag, cabin bag, and checked bag allowances by British Airways cabin, from the British Airways baggage essentials page.",
+    "notes": [
+      "Partner airlines on the itinerary can change the allowance. Use Manage My Booking or the BA baggage calculator for your trip.",
+      "Premium Economy checked bags are usually two at 23 kg; some routes list one. Confirm in Manage My Booking."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "1 hand bag and 1 cabin bag",
+        "size": "Hand bag max 40 x 30 x 15 cm; cabin bag max 56 x 45 x 25 cm including wheels and handles",
+        "notes": "Hand bag is guaranteed in the cabin. Cabin bag may need to go in the hold on busy flights."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Basic",
+        "allowance": "No checked baggage included",
+        "fee": "Checked bags cost extra"
+      },
+      {
+        "fareOrCabin": "Economy with checked bag",
+        "allowance": "1 checked bag",
+        "size": "Up to 90 x 75 x 43 cm",
+        "weight": "Up to 23 kg (50 lb)"
+      },
+      {
+        "fareOrCabin": "Premium Economy",
+        "allowance": "Usually 2 checked bags",
+        "weight": "Up to 23 kg each",
+        "notes": "Limited routes show a 1 bag limit."
+      },
+      {
+        "fareOrCabin": "Business (Club)",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "First",
+        "allowance": "3 checked bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "British Airways baggage essentials",
+        "url": "https://www.britishairways.com/content/en/information/baggage-essentials"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "easyjet",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "easyJet free small cabin bag and paid large cabin bag sizes from the easyJet cabin bags help page.",
+    "notes": [
+      "Inclusive Plus fares and easyJet Plus membership include a large cabin bag subject to space.",
+      "Large cabin bag at the boarding gate costs \u00a360 if not prepaid."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All customers",
+        "allowance": "1 small under seat cabin bag free",
+        "size": "Max 45 x 36 x 20 cm including handles and wheels",
+        "weight": "Up to 15 kg"
+      },
+      {
+        "fareOrCabin": "Paid large cabin bag, Inclusive Plus, or easyJet Plus",
+        "allowance": "Small bag plus 1 large cabin bag",
+        "fee": "Cheaper online than at the gate (\u00a360 at the gate)",
+        "size": "Large bag max 56 x 45 x 25 cm including handles and wheels",
+        "weight": "Up to 15 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Hold luggage",
+        "allowance": "Optional paid hold bags",
+        "fee": "Add hold luggage in Manage booking; prices vary by route and date",
+        "notes": "See easyJet hold luggage help for size options."
+      }
+    ],
+    "sources": [
+      {
+        "label": "easyJet cabin bags",
+        "url": "https://www.easyjet.com/en/help/baggage/cabin-bags"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "southwest",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Carry on size and U.S. Mainland checked bag fees by Southwest fare, from Southwest support and optional charges pages.",
+    "notes": [
+      "Fees are one way for U.S. Mainland travel unless noted.",
+      "Rapid Rewards status and credit cards can waive the first or second bag. See Southwest optional travel charges."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 carry on and 1 personal item free",
+        "size": "Carry on max 24 x 16 x 10 in including wheels and handles"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Basic, Choice, Choice Preferred",
+        "allowance": "Standard bag up to 50 lb and 62 linear in",
+        "fee": "First bag $45; second bag $55"
+      },
+      {
+        "fareOrCabin": "Choice Extra",
+        "allowance": "Two free checked bags within standard size and weight",
+        "fee": "Free"
+      },
+      {
+        "fareOrCabin": "Extra bags and oversize",
+        "allowance": "Fees beyond the first two",
+        "fee": "Third or later bag $150; oversized 63 to 80 in $200 plus standard fee; overweight 51 to 70 lb $100 plus standard fee"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Southwest carryon and personal item policy",
+        "url": "https://support.southwest.com/helpcenter/article/carryon-baggage-policy"
+      },
+      {
+        "label": "Southwest checked bag policy",
+        "url": "https://support.southwest.com/helpcenter/article/checked-baggage-policy"
+      },
+      {
+        "label": "Southwest optional travel charges",
+        "url": "https://www.southwest.com/html/customer-service/travel-fees.html"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "jetblue",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "JetBlue carry on size and prepaid checked bag fees within the U.S., Latin America, Caribbean, and Canada from JetBlue baggage pages.",
+    "notes": [
+      "Peak season pricing applies on published peak dates.",
+      "Save up to $15 per bag when paying more than 24 hours before departure.",
+      "BlueFirst and Mint include checked bags; Main style fares do not."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 carry on and 1 personal item",
+        "size": "Carry on max 22 x 14 x 9 in; personal item max 17 x 13 x 8 in",
+        "notes": "No published weight limit if you can lift the bag."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Main / EvenMore style fares (off peak, prepaid)",
+        "allowance": "Standard bag up to 50 lb and 62 in",
+        "fee": "First bag $50; second bag $70"
+      },
+      {
+        "fareOrCabin": "Main / EvenMore style fares (peak, prepaid)",
+        "allowance": "Standard bag up to 50 lb and 62 in",
+        "fee": "First bag $55; second bag $75"
+      },
+      {
+        "fareOrCabin": "BlueFirst Base / Mint Base",
+        "allowance": "1 free checked bag up to 70 lb",
+        "fee": "Second bag charged at the published peak or off peak rate"
+      },
+      {
+        "fareOrCabin": "BlueFirst / Mint (and Flex versions)",
+        "allowance": "2 free checked bags up to 70 lb each",
+        "fee": "Free"
+      },
+      {
+        "fareOrCabin": "Third or later bag",
+        "allowance": "Extra piece",
+        "fee": "$200"
+      }
+    ],
+    "sources": [
+      {
+        "label": "JetBlue carry on bags",
+        "url": "https://www.jetblue.com/help/carry-on-bags"
+      },
+      {
+        "label": "JetBlue baggage information",
+        "url": "https://www.jetblue.com/at-the-airport/baggage-information"
+      },
+      {
+        "label": "JetBlue optional services and fees",
+        "url": "https://www.jetblue.com/legal/fees"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "alaska",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Carry on size and North America checked bag fees for Alaska Airlines tickets on or after 10 April 2026, from Alaska baggage pages that also cover Hawaiian Airlines operated flights when Alaska or Hawaiian rules apply.",
+    "notes": [
+      "Alaska Air Group publishes shared baggage pages for Alaska and Hawaiian. Partner flights can use another airline's rules.",
+      "First Class, Atmos elite tiers, eligible cards, Club 49, and military have free bag exceptions on the same page."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 carry on and 1 personal item free",
+        "size": "Carry on max 22 x 14 x 9 in or 45 linear in including wheels and handle"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Main and Saver, North America (tickets on or after 10 April 2026)",
+        "allowance": "Up to 50 lb and 62 linear in",
+        "fee": "First bag $45 USD; second bag $55 USD; third bag $200 USD"
+      },
+      {
+        "fareOrCabin": "Intra Hawaii",
+        "allowance": "Up to 50 lb and 62 linear in",
+        "fee": "First bag $30 USD; second bag $40 USD"
+      },
+      {
+        "fareOrCabin": "First Class",
+        "allowance": "Two free bags up to 70 lb",
+        "fee": "Free for first two; third $200"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alaska carry on luggage",
+        "url": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage"
+      },
+      {
+        "label": "Alaska checked bags",
+        "url": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "lufthansa",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Lufthansa carry on and free checked baggage by fare on short, medium, and long haul, from Lufthansa carry on and free baggage pages.",
+    "notes": [
+      "Flights departing the USA: TSA limits passengers to one carry on and one personal item through security regardless of cabin.",
+      "Checked bag max size 158 cm (length + width + height)."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Basic (short and medium haul)",
+        "allowance": "1 personal item only",
+        "size": "Personal item max 40 x 30 x 15 cm"
+      },
+      {
+        "fareOrCabin": "Economy Light, Comfort, Comfort Green, Flex (short and medium haul)",
+        "allowance": "1 personal item and 1 carry on",
+        "size": "Carry on max 55 x 40 x 23 cm",
+        "weight": "Carry on up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Business (short and medium haul Comfort, Comfort Green, Flex)",
+        "allowance": "1 personal item and 2 carry on bags",
+        "size": "Each carry on max 55 x 40 x 23 cm",
+        "weight": "Up to 8 kg each"
+      },
+      {
+        "fareOrCabin": "Long haul Economy and Premium Economy",
+        "allowance": "1 personal item and 1 carry on",
+        "size": "Carry on max 55 x 40 x 23 cm",
+        "weight": "Up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Long haul Business and First",
+        "allowance": "1 personal item and 2 carry on bags",
+        "size": "Each carry on max 55 x 40 x 23 cm",
+        "weight": "Up to 8 kg each"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Light (short and medium haul)",
+        "allowance": "No free checked bag",
+        "fee": "Extra bags can be added for a fee"
+      },
+      {
+        "fareOrCabin": "Economy Comfort, Comfort Green, Flex (short and medium haul)",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Business Comfort and Comfort Green (short and medium haul)",
+        "allowance": "1 checked bag",
+        "weight": "Up to 32 kg"
+      },
+      {
+        "fareOrCabin": "Business Flex (short and medium haul)",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "Long haul Economy Class",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Long haul Premium Economy Class",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Long haul Business Class",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "Long haul First Class",
+        "allowance": "3 checked bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lufthansa carry on baggage",
+        "url": "https://www.lufthansa.com/us/en/carry-on-baggage"
+      },
+      {
+        "label": "Lufthansa free baggage rules",
+        "url": "https://www.lufthansa.com/us/en/prepare-for-your-trip/baggage/free-baggage"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "air-france",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Air France cabin baggage by cabin and long haul checked piece notes from Air France baggage pages and the AF KLM fare options sheet.",
+    "notes": [
+      "Economy Basic (short and medium haul) includes only the small bag unless you buy hand baggage or hold Flying Blue Gold or higher.",
+      "Departing the USA: TSA limits cabin bags to 1 hand baggage and 1 small bag."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "0 to 1 hand baggage plus 1 small bag depending on fare",
+        "size": "Hand baggage max 55 x 35 x 25 cm; small bag max 40 x 30 x 15 cm",
+        "weight": "Combined max 12 kg"
+      },
+      {
+        "fareOrCabin": "Premium",
+        "allowance": "2 hand baggage items plus 1 small bag",
+        "weight": "Combined max 12 kg"
+      },
+      {
+        "fareOrCabin": "Business and La Premiere",
+        "allowance": "2 hand baggage items plus 1 small bag",
+        "weight": "Combined max 18 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Basic short and medium haul",
+        "allowance": "No free checked bag",
+        "fee": "0 PC"
+      },
+      {
+        "fareOrCabin": "Economy Light short and medium haul",
+        "allowance": "No free checked bag",
+        "fee": "0 PC"
+      },
+      {
+        "fareOrCabin": "Economy Standard or Flex short and medium haul",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Business long haul Light",
+        "allowance": "1 checked bag",
+        "weight": "Up to 32 kg"
+      },
+      {
+        "fareOrCabin": "Business long haul Standard or Flex",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "La Premiere",
+        "allowance": "3 checked bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air France baggage",
+        "url": "https://wwws.airfrance.fr/en/information/bagages/bagage-cabine-soute"
+      },
+      {
+        "label": "Air France and KLM fare options PDF",
+        "url": "https://image.mail.afkl.biz/lib/fe3411737364047e711072/m/1/EN_Fare_options.pdf"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "ryanair",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Ryanair free small bag and Priority cabin bag sizes from the Ryanair Help Centre and terms.",
+    "notes": [
+      "Priority and checked bag fees vary by route and when you buy. Use Ryanair Manage booking or the fees table for your price.",
+      "Gate fee for an oversized cabin bag is listed as \u20ac70 to \u20ac75 (plus VAT on domestic flights) in the June 2026 terms."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 small personal bag free",
+        "size": "Max 40 x 30 x 20 cm; must fit under the seat"
+      },
+      {
+        "fareOrCabin": "Priority and 2 Cabin Bags",
+        "allowance": "Small bag plus 1 large cabin bag",
+        "size": "Large cabin bag max 55 x 40 x 20 cm",
+        "weight": "Large cabin bag up to 10 kg",
+        "notes": "Includes priority boarding."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "10 kg check in bag",
+        "allowance": "Optional paid hold bag",
+        "fee": "Fee varies by route and purchase time; see Ryanair fees table",
+        "weight": "Up to 10 kg"
+      },
+      {
+        "fareOrCabin": "20 kg check in bag",
+        "allowance": "Optional paid hold bag",
+        "fee": "Fee varies by route and purchase time; see Ryanair fees table",
+        "weight": "Up to 20 kg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ryanair bag policy",
+        "url": "https://help.ryanair.com/hc/en-gb/articles/12888036565521-Ryanair-s-Bag-Policy"
+      },
+      {
+        "label": "Ryanair general terms and conditions",
+        "url": "https://www.ryanair.com/gb/en/useful-info/help-centre/terms-and-conditions/termsandconditionsar_368204930",
+        "note": "Effective 25 June 2026 baggage clauses."
+      }
+    ]
+  },
+  {
+    "airlineSlug": "emirates",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Cabin baggage by Emirates cabin and checked bag weight notes from Emirates cabin baggage and optional services pages.",
+    "notes": [
+      "Checked allowance uses piece or weight concept by route (Americas and Africa use pieces). Confirm on your ticket or Manage Your Booking.",
+      "Boarding in India limits Economy and Premium Economy to one carry on under 115 cm total dimensions."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 piece",
+        "size": "Max 55 x 38 x 22 cm",
+        "weight": "Up to 7 kg"
+      },
+      {
+        "fareOrCabin": "Premium Economy",
+        "allowance": "1 piece",
+        "size": "Max 55 x 38 x 22 cm",
+        "weight": "Up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Business and First",
+        "allowance": "2 pieces (briefcase plus handbag or garment bag)",
+        "size": "Briefcase max 45 x 35 x 20 cm; handbag max 55 x 38 x 22 cm; garment bag max 20 cm thick folded",
+        "weight": "Up to 7 kg per piece"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy (optional services summary)",
+        "allowance": "Included checked bag",
+        "fee": "No charge for the included allowance",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Premium Economy (optional services summary)",
+        "allowance": "Included checked bag",
+        "fee": "No charge for the included allowance",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Business (optional services summary)",
+        "allowance": "Included checked bag",
+        "fee": "No charge for the included allowance",
+        "weight": "Up to 32 kg"
+      },
+      {
+        "fareOrCabin": "First (optional services summary)",
+        "allowance": "Included checked bag",
+        "fee": "No charge for the included allowance",
+        "weight": "Up to 32 kg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Emirates cabin baggage rules",
+        "url": "https://www.emirates.com/english/before-you-fly/baggage/cabin-baggage-rules/"
+      },
+      {
+        "label": "Emirates optional services",
+        "url": "https://www.emirates.com/us/english/information/optional-services/"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "qatar",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Qatar Airways carry on and checked allowance by fare family from the Qatar Airways baggage allowance page.",
+    "notes": [
+      "Africa and Americas itineraries use a piece concept; other destinations use a weight concept.",
+      "Privilege Club and oneworld elites can receive extra allowance."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy (all fare types)",
+        "allowance": "1 piece",
+        "size": "Max 50 x 37 x 25 cm",
+        "weight": "Up to 7 kg (10 kg on flights to or from Brazil)"
+      },
+      {
+        "fareOrCabin": "Business (all fare types)",
+        "allowance": "2 pieces",
+        "size": "Max 50 x 37 x 25 cm each",
+        "weight": "Up to 15 kg total",
+        "notes": "From the USA: TSA limits cabin bags to 1 hand bag and 1 personal item."
+      },
+      {
+        "fareOrCabin": "First Elite",
+        "allowance": "2 pieces",
+        "size": "Max 50 x 37 x 25 cm each",
+        "weight": "Up to 15 kg total"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Lite (weight concept routes)",
+        "allowance": "Weight allowance",
+        "weight": "20 kg (44 lb)"
+      },
+      {
+        "fareOrCabin": "Economy Classic (weight concept routes)",
+        "allowance": "Weight allowance",
+        "weight": "25 kg (55 lb)"
+      },
+      {
+        "fareOrCabin": "Economy Convenience (weight concept routes)",
+        "allowance": "Weight allowance",
+        "weight": "30 kg (66 lb)"
+      },
+      {
+        "fareOrCabin": "Economy Comfort (weight concept routes)",
+        "allowance": "Weight allowance",
+        "weight": "35 kg (77 lb)"
+      },
+      {
+        "fareOrCabin": "Economy Lite (Africa or Americas)",
+        "allowance": "1 piece",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Economy Classic, Convenience, Comfort (Africa or Americas)",
+        "allowance": "2 pieces",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Business (weight concept routes)",
+        "allowance": "Weight allowance",
+        "weight": "40 kg (88 lb)"
+      },
+      {
+        "fareOrCabin": "Business (Africa or Americas)",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "First Elite (weight concept routes)",
+        "allowance": "Weight allowance",
+        "weight": "50 kg (110 lb)"
+      },
+      {
+        "fareOrCabin": "First Elite (Africa or Americas)",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Qatar Airways baggage allowance",
+        "url": "https://www.qatarairways.com/en/baggage/allowance.html"
+      },
+      {
+        "label": "Qatar Airways optional services and fees",
+        "url": "https://www.qatarairways.com/en-us/optional-services-and-fees.html"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "turkish",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Turkish Airlines cabin baggage sizes and domestic checked weights from Turkish Airlines cabin baggage and Economy Class pages.",
+    "notes": [
+      "International checked allowance varies by route and fare package. Use the Turkish Airlines baggage calculator or your ticket.",
+      "From the USA, TSA limits Business cabin bags through security to 1 cabin bag plus 1 personal item; the second Business cabin bag is checked free."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 cabin bag plus 1 personal item",
+        "size": "Cabin bag max 23 x 40 x 55 cm; personal item max 40 x 30 x 15 cm",
+        "weight": "Cabin bag up to 8 kg; personal item up to 4 kg"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "2 cabin bags plus 1 personal item",
+        "size": "Each cabin bag max 23 x 40 x 55 cm; personal item max 40 x 30 x 15 cm",
+        "weight": "Cabin bags up to 8 kg each (16 kg total); personal item up to 4 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Domestic EcoFly",
+        "allowance": "Checked allowance",
+        "weight": "15 kg"
+      },
+      {
+        "fareOrCabin": "Domestic ExtraFly",
+        "allowance": "Checked allowance",
+        "weight": "20 kg"
+      },
+      {
+        "fareOrCabin": "Domestic PrimeFly",
+        "allowance": "Checked allowance",
+        "weight": "25 kg"
+      },
+      {
+        "fareOrCabin": "Domestic Business",
+        "allowance": "Checked allowance",
+        "weight": "30 kg"
+      },
+      {
+        "fareOrCabin": "USA routes Business",
+        "allowance": "2 pieces",
+        "size": "Max 158 cm total per piece",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "USA routes Economy",
+        "allowance": "1 or 2 pieces depending on route",
+        "weight": "Up to 23 kg each",
+        "notes": "Printed on the ticket."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Turkish Airlines cabin baggage",
+        "url": "https://www.turkishairlines.com/en-us/any-questions/carry-on-baggage/"
+      },
+      {
+        "label": "Turkish Airlines Economy Class packages",
+        "url": "https://www.turkishairlines.com/en-us/flights/fly-different/economy-class/more-information-on-economy-class-that-suits-you/"
+      },
+      {
+        "label": "Turkish Airlines USA free baggage rules",
+        "url": "https://www.turkishairlines.com/en-int/any-questions/baggage-information/usa-free-baggage-rules/"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "air-canada",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Air Canada carry on rules and checked fees for Basic, Standard, and Flex fares from Air Canada baggage pages and 2026 fee updates.",
+    "notes": [
+      "Economy Basic tickets purchased on or after 3 January 2025 include only a personal item on Canada, U.S., Mexico, Central America, and Caribbean trips.",
+      "Checked fees below exclude taxes that may apply."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Standard carry on policy",
+        "allowance": "1 standard article and 1 personal item",
+        "size": "Standard max 23 x 40 x 55 cm; personal item max 33 x 43 x 16 cm"
+      },
+      {
+        "fareOrCabin": "Economy Basic (Canada, U.S., Mexico, Central America, Caribbean)",
+        "allowance": "1 personal item only",
+        "fee": "Gate handling fees CA/US $65 to $78 if a larger bag must be checked at the gate"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Basic and Standard within Canada or to U.S., Mexico, Caribbean, Central America (tickets on or after 13 April 2026)",
+        "allowance": "Up to 50 lb / 62 in",
+        "fee": "First bag CA/US $45; second bag CA/US $60"
+      },
+      {
+        "fareOrCabin": "Flex on those short haul regions (tickets on or after 13 April 2026)",
+        "allowance": "First bag free",
+        "fee": "Second bag CA/US $60"
+      },
+      {
+        "fareOrCabin": "Basic to Africa, Asia, Europe, Middle East, South America (tickets on or after 14 May 2026)",
+        "allowance": "Paid checked bags",
+        "fee": "First bag CA/US $90; second bag CA/US $120"
+      },
+      {
+        "fareOrCabin": "Standard and Flex on those long haul regions (tickets on or after 14 May 2026)",
+        "allowance": "First bag free",
+        "fee": "Second bag CA/US $120"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air Canada carry on baggage",
+        "url": "https://www.aircanada.com/ca/en/aco/home/plan/baggage/carry-on.html"
+      },
+      {
+        "label": "Air Canada baggage fee changes",
+        "url": "https://www.aircanada.com/ca/en/ado/home/book/travel-news-and-updates/baggage-fee-changes.html"
+      },
+      {
+        "label": "Air Canada baggage fees and optional services",
+        "url": "https://www.aircanada.com/ca/en/aco/home/legal/products-and-services.html"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "singapore",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Singapore Airlines cabin and checked baggage by cabin from Singapore Airlines baggage pages.",
+    "notes": [
+      "Weight concept applies except for Canada and the USA, which use pieces.",
+      "PPS Club and KrisFlyer elite members receive extra checked allowance on Singapore Airlines operated flights."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy and Premium Economy",
+        "allowance": "1 piece",
+        "size": "Sum of length, width, and height of each piece not more than 115 cm",
+        "weight": "Up to 7 kg"
+      },
+      {
+        "fareOrCabin": "Business, First, Suites",
+        "allowance": "2 pieces",
+        "size": "Sum of length, width, and height of each piece not more than 115 cm",
+        "weight": "Up to 7 kg each"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Lite or Value (not USA or Canada)",
+        "allowance": "Weight allowance",
+        "weight": "25 kg"
+      },
+      {
+        "fareOrCabin": "Economy Standard or Flexi (not USA or Canada)",
+        "allowance": "Weight allowance",
+        "weight": "30 kg"
+      },
+      {
+        "fareOrCabin": "Premium Economy (not USA or Canada)",
+        "allowance": "Weight allowance",
+        "weight": "35 kg"
+      },
+      {
+        "fareOrCabin": "Business (not USA or Canada)",
+        "allowance": "Weight allowance",
+        "weight": "40 kg"
+      },
+      {
+        "fareOrCabin": "Suites and First (not USA or Canada)",
+        "allowance": "Weight allowance",
+        "weight": "50 kg"
+      },
+      {
+        "fareOrCabin": "Economy or Premium Economy to or from USA or Canada",
+        "allowance": "2 pieces",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Business, First, Suites to or from USA or Canada",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Singapore Airlines cabin baggage",
+        "url": "https://www.singaporeair.com/en_UK/us/travel-info/baggage/cabin-baggage/"
+      },
+      {
+        "label": "Singapore Airlines checked baggage",
+        "url": "https://www.singaporeair.com/en_UK/sa/travel-info/baggage/checked-baggage/"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "cathay-pacific",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Cathay Pacific cabin baggage by cabin from Cathay conditions of contract notices, plus Economy fare checked pieces from Cathay Economy fares.",
+    "notes": [
+      "Hong Kong to New Zealand nonstop itineraries on Cathay or Air New Zealand only have a separate cabin bag table in the conditions PDF.",
+      "Member status can add cabin weight or checked pieces."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy and Premium Economy (most flights)",
+        "allowance": "1 cabin bag and 1 small item",
+        "size": "Cabin bag max 56 x 36 x 23 cm; small item max 40 x 30 x 15 cm",
+        "weight": "Combined up to 7 kg"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "1 cabin bag and 1 small item",
+        "size": "Same size limits",
+        "weight": "Combined up to 10 kg"
+      },
+      {
+        "fareOrCabin": "First and Cathay Diamond (any cabin)",
+        "allowance": "1 cabin bag and 1 small item",
+        "size": "Same size limits",
+        "weight": "Combined up to 15 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Light",
+        "allowance": "1 piece",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Economy Essential or Flex",
+        "allowance": "2 pieces",
+        "weight": "Up to 23 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cathay Pacific conditions of contract notices PDF",
+        "url": "https://www.cathaypacific.com/content/dam/cx/legal-and-privacy/cx-et-conditions-of-contracts-notices.pdf"
+      },
+      {
+        "label": "Cathay Pacific Economy fares",
+        "url": "https://www.cathaypacific.com/cx/en_US/book-a-trip/book-flights/new-economy-fares.html"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "klm",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "KLM cabin baggage by ticket type from the KLM hand baggage allowance page, plus Business checked pieces from KLM ticket options.",
+    "notes": [
+      "Economy Basic includes only the small bag; hand baggage can be purchased up to 4 hours before departure.",
+      "Departing the USA: TSA limits everyone to 1 hand baggage and 1 small bag."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Basic",
+        "allowance": "1 small bag",
+        "size": "Max 40 x 30 x 15 cm"
+      },
+      {
+        "fareOrCabin": "Economy Light, Standard, Flex",
+        "allowance": "1 small bag and 1 hand baggage",
+        "size": "Hand baggage max 55 x 35 x 25 cm",
+        "weight": "Combined max 12 kg"
+      },
+      {
+        "fareOrCabin": "Premium Comfort",
+        "allowance": "1 small bag and 2 hand baggage pieces",
+        "weight": "Combined max 12 kg"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "1 small bag and 2 hand baggage pieces",
+        "weight": "Combined max 18 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Business Light",
+        "allowance": "1 checked bag",
+        "weight": "Up to 32 kg"
+      },
+      {
+        "fareOrCabin": "Business Standard or Flex",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "Economy checked bags",
+        "allowance": "Depends on ticket type and route",
+        "notes": "Shown in My Trip and on the ticket. Not copied here when the public page does not list a single fixed piece count."
+      }
+    ],
+    "sources": [
+      {
+        "label": "KLM hand baggage allowance",
+        "url": "https://www.klm.com/information/baggage/hand-baggage-allowance"
+      },
+      {
+        "label": "KLM ticket options",
+        "url": "https://www.klm.com/information/ticket-services/ticket-options"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "virgin-atlantic",
+    "scope": "Carry on size and checked bags by Virgin Atlantic cabin from Virgin Atlantic seating and optional fees pages.",
+    "notes": [
+      "Routes to or from Ghana, India or Nigeria, and some UK or US routes, can raise the Economy Classic and Delight free piece count to two. Confirm on your ticket.",
+      "Extra bag fees depend on where the journey begins. Online check in fees are listed on the optional service fees page."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Light, Classic and Delight",
+        "allowance": "1 hand luggage item",
+        "size": "23 x 36 x 56 cm",
+        "weight": "Up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Premium",
+        "allowance": "1 hand luggage item",
+        "size": "23 x 36 x 56 cm",
+        "weight": "Up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Upper Class",
+        "allowance": "2 hand luggage pieces",
+        "size": "23 x 36 x 56 cm each",
+        "weight": "Max 12 kg per bag and 16 kg combined",
+        "notes": "A garment bag up to 20 cm thick can count toward the two bag limit."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Light",
+        "allowance": "No free checked bag",
+        "fee": "Extra bags from GBP 80 / USD 100 for bag 1 on journeys beginning in the UK, US, Canada or Euro zone (see fees page)",
+        "size": "Max 90 x 75 x 43 cm when purchased"
+      },
+      {
+        "fareOrCabin": "Economy Classic and Delight (most routes)",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg",
+        "size": "Max 90 x 75 x 43 cm"
+      },
+      {
+        "fareOrCabin": "Premium (most routes)",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each",
+        "size": "Max 90 x 75 x 43 cm"
+      },
+      {
+        "fareOrCabin": "Upper Class (most routes)",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each",
+        "size": "Max 90 x 75 x 43 cm"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Virgin Atlantic seating and cabin comparison",
+        "url": "https://www.virginatlantic.com/experience/seating",
+        "note": "Hand and checked allowance by cabin."
+      },
+      {
+        "label": "Virgin Atlantic Economy cabins",
+        "url": "https://www.virginatlantic.com/experience/economy",
+        "note": "Economy Light, Classic and Delight bag inclusions."
+      },
+      {
+        "label": "Virgin Atlantic optional service and travel fees",
+        "url": "https://www.virginatlantic.com/experience/upgrades-and-extras/optional-service-and-travel-fees",
+        "note": "Extra bag fee table."
+      },
+      {
+        "label": "Virgin Atlantic baggage PDF (bookings from 9 Dec 2019)",
+        "url": "https://www.virginatlantic.com/content/dam/vaa/documents/travelinformation/Baggage_Bookings_from_09-DEC-2019.pdf",
+        "note": "Cabin bag size and hold size limits."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "iberia",
+    "scope": "Hand luggage size and weight by Iberia cabin, plus checked piece rules from Iberia luggage pages.",
+    "notes": [
+      "Basic Economy fares usually need a purchased hold bag. Optimal, Comfort, Flexible and Air Shuttle short and medium haul fares typically include one hold piece.",
+      "On Iberia Regional Air Nostrum flights the 10 kg cabin bag may be collected at the aircraft door."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy and Premium Economy",
+        "allowance": "1 cabin bag and 1 personal item",
+        "size": "Cabin bag 56 x 40 x 25 cm; personal item 30 x 40 x 15 cm",
+        "weight": "Cabin bag up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Business (short and medium haul)",
+        "allowance": "1 cabin bag and 1 personal item",
+        "size": "Cabin bag 56 x 40 x 25 cm; personal item 30 x 40 x 15 cm",
+        "weight": "Cabin bag up to 14 kg"
+      },
+      {
+        "fareOrCabin": "Business (long haul / Business Plus)",
+        "allowance": "2 cabin bags and 1 personal item",
+        "size": "Each cabin bag 56 x 40 x 25 cm",
+        "weight": "Up to 14 kg each",
+        "notes": "US origin long haul Business may be limited to 1 cabin bag; see Iberia hand luggage page."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Basic (short and medium haul)",
+        "allowance": "No free hold bag",
+        "fee": "Purchase hold baggage on Iberia.com; standard piece up to 23 kg and 158 cm total"
+      },
+      {
+        "fareOrCabin": "Economy Optimal, Comfort, Flexible and Air Shuttle",
+        "allowance": "1 hold piece included on short and medium haul tables",
+        "weight": "Up to 23 kg",
+        "size": "Max 158 cm total"
+      },
+      {
+        "fareOrCabin": "Premium Economy Optimal and above (long haul)",
+        "allowance": "1 hold piece",
+        "weight": "Up to 23 kg",
+        "size": "Max 158 cm total",
+        "notes": "Premium Economy Basic: purchase required."
+      },
+      {
+        "fareOrCabin": "Overweight hold bag",
+        "allowance": "Accepted up to 32 kg with excess fee",
+        "fee": "Excess fees vary by short, medium or long haul; bags over 32 kg not accepted"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Iberia hand luggage",
+        "url": "https://www.iberia.com/gb/luggage/hand-luggage/",
+        "note": "Cabin and personal item size and weight by cabin."
+      },
+      {
+        "label": "Iberia baggage in the hold",
+        "url": "https://www.iberia.com/us/luggage/allowance-in-hold/",
+        "note": "23 kg standard and 32 kg max."
+      },
+      {
+        "label": "Iberia Economy fares",
+        "url": "https://www.iberia.com/us/fare-classes/economy/",
+        "note": "Which Economy brands include a hold bag."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "qantas",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Qantas carry on by route and cabin, plus checked piece or weight rules from Qantas baggage pages.",
+    "notes": [
+      "International excluding the Americas uses a weight concept. North and South America use pieces.",
+      "Dash 8 Q400 domestic flights have a lower carry on limit."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Domestic Economy and Business",
+        "allowance": "1 overhead bag, 1 underseat bag, and 1 personal item",
+        "weight": "14 kg total, max 10 kg per item"
+      },
+      {
+        "fareOrCabin": "Domestic QantasLink Dash 8 Q400",
+        "allowance": "1 overhead bag and 1 personal item",
+        "weight": "7 kg maximum"
+      },
+      {
+        "fareOrCabin": "International Economy",
+        "allowance": "1 overhead bag and 1 personal item",
+        "weight": "7 kg maximum"
+      },
+      {
+        "fareOrCabin": "International Premium Economy, Business, First",
+        "allowance": "1 overhead bag, 1 underseat bag, and 1 personal item",
+        "weight": "14 kg total, max 10 kg per item"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Domestic Economy",
+        "allowance": "1 piece",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Domestic Business",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "International excluding Americas Economy",
+        "allowance": "Weight allowance",
+        "weight": "30 kg (no single piece over 32 kg)"
+      },
+      {
+        "fareOrCabin": "International excluding Americas Premium Economy or Business",
+        "allowance": "Weight allowance",
+        "weight": "40 kg"
+      },
+      {
+        "fareOrCabin": "International excluding Americas First",
+        "allowance": "Weight allowance",
+        "weight": "50 kg"
+      },
+      {
+        "fareOrCabin": "To or from North or South America Economy",
+        "allowance": "1 piece",
+        "weight": "Up to 32 kg"
+      },
+      {
+        "fareOrCabin": "To or from Americas Premium Economy or Business",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "To or from Americas First",
+        "allowance": "3 pieces",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Qantas carry on baggage",
+        "url": "https://www.qantas.com/en-au/baggage/carry-on"
+      },
+      {
+        "label": "Qantas checked baggage",
+        "url": "https://www.qantas.com/en-au/baggage/checked"
+      },
+      {
+        "label": "Qantas US allowances and fees",
+        "url": "https://www.qantas.com/en-us/baggage/allowances-and-fees"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "etihad",
+    "scope": "Etihad cabin bag limits and Economy fare brand checked weights from Etihad baggage FAQs and fare pages.",
+    "notes": [
+      "Basic fare has no free checked bag. Guest status benefits do not add checked bags on Basic.",
+      "Piece concept applies to or from the US, Canada, Tunisia or Morocco. Other destinations use a weight total. Use the Etihad baggage calculator for your trip."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 cabin bag",
+        "size": "Max 56 x 36 x 23 cm",
+        "weight": "Up to 7 kg"
+      },
+      {
+        "fareOrCabin": "Business, First and The Residence",
+        "allowance": "2 cabin bags (1 bag on US routes) plus a smaller personal bag",
+        "size": "Each cabin bag max 56 x 36 x 23 cm; personal bag max 23 x 39 x 19 cm",
+        "weight": "Cabin bags combined up to 12 kg; personal bag up to 5 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Basic",
+        "allowance": "No free checked bag",
+        "fee": "Add bags in Manage booking; prices vary by route"
+      },
+      {
+        "fareOrCabin": "Economy Value / Comfort / Deluxe (rest of world weight concept)",
+        "allowance": "Weight allowance by brand",
+        "weight": "Value 25 kg; Comfort 30 kg; Deluxe 40 kg",
+        "notes": "No single bag over 32 kg."
+      },
+      {
+        "fareOrCabin": "Economy Value / Comfort / Deluxe (US and Canada piece concept)",
+        "allowance": "2 bags",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Business, First and The Residence (US and Canada)",
+        "allowance": "2 bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Etihad baggage FAQs",
+        "url": "https://www.etihad.com/en/help/faq/baggage",
+        "note": "Cabin sizes and US or Canada piece rules."
+      },
+      {
+        "label": "Etihad fares FAQ",
+        "url": "https://www.etihad.com/en/help/faq/fares",
+        "note": "Economy brand checked weights."
+      },
+      {
+        "label": "Etihad baggage calculator",
+        "url": "https://www.etihad.com/en/help/baggage-information/baggage-calculator",
+        "note": "Route specific allowance tool."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "hawaiian",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Carry on and checked bag rules when Alaska or Hawaiian baggage policy applies, from the shared Alaska Air Group baggage pages.",
+    "notes": [
+      "After the Alaska Hawaiian combination, baggage pages are published on alaskaair.com for both brands. Confirm which airline's rules apply on your ticket."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares (when Alaska or Hawaiian rules apply)",
+        "allowance": "1 carry on and 1 personal item free",
+        "size": "Carry on max 22 x 14 x 9 in or 45 linear in"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Main and Saver, North America (tickets on or after 10 April 2026)",
+        "allowance": "Up to 50 lb and 62 linear in",
+        "fee": "First bag $45 USD; second bag $55 USD"
+      },
+      {
+        "fareOrCabin": "Wholly within Hawaii",
+        "allowance": "Up to 50 lb and 62 linear in",
+        "fee": "First bag $30 USD; second bag $40 USD"
+      },
+      {
+        "fareOrCabin": "Huakai within Hawaii",
+        "allowance": "Two free bags up to 50 lb",
+        "fee": "Free for first two"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Alaska and Hawaiian carry on luggage",
+        "url": "https://www.alaskaair.com/content/travel-info/baggage/carry-on-luggage"
+      },
+      {
+        "label": "Alaska and Hawaiian checked bags",
+        "url": "https://www.alaskaair.com/content/travel-info/baggage/checked-bags"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "spirit",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Spirit personal item and bag sizes by travel option from Spirit support and optional services pages. Exact dollar fees are route based in Spirit's bag price finder, so they are not copied as fixed numbers here.",
+    "notes": [
+      "Value does not include a carry on or checked bag. Premium Economy includes a carry on. Spirit First includes a carry on and the first checked bag.",
+      "Use Spirit's bag price finder for the fee on your route and purchase time."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All guests",
+        "allowance": "1 personal item free",
+        "size": "Max 18 x 14 x 8 in (45 x 35 x 20 cm) including handles and wheels"
+      },
+      {
+        "fareOrCabin": "Premium Economy or Spirit First (or purchased on Value)",
+        "allowance": "1 carry on",
+        "fee": "Included on Premium Economy and Spirit First; paid add on for Value",
+        "size": "Max 22 x 18 x 10 in (56 x 46 x 25 cm) including handles and wheels"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Spirit First",
+        "allowance": "1 checked bag included",
+        "size": "Max 62 linear in (158 cm)",
+        "weight": "Up to 50 lb (22.6 kg)"
+      },
+      {
+        "fareOrCabin": "Value or Premium Economy",
+        "allowance": "Checked bags available for purchase",
+        "fee": "Shown in Spirit bag price finder",
+        "size": "Max 62 linear in",
+        "weight": "Up to 50 lb"
+      },
+      {
+        "fareOrCabin": "Overweight",
+        "allowance": "51 to 100 lb",
+        "fee": "+$125"
+      },
+      {
+        "fareOrCabin": "Oversized",
+        "allowance": "63 to 80 linear in",
+        "fee": "+$150"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Spirit bag info",
+        "url": "https://customersupport.spirit.com/en-us/category/article/KA-01535"
+      },
+      {
+        "label": "Spirit optional services",
+        "url": "https://www.spirit.com/optional-services"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "swiss",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "SWISS carry on and checked baggage by fare from SWISS hand baggage and baggage FAQ pages.",
+    "notes": [
+      "Economy Basic on short and medium haul includes only a personal item.",
+      "USA departures: TSA limits passengers to one carry on and one personal item through security."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Basic (short and medium haul)",
+        "allowance": "1 personal item",
+        "size": "Max 40 x 30 x 15 cm"
+      },
+      {
+        "fareOrCabin": "Economy Light, Comfort, Flex and long haul Economy",
+        "allowance": "1 personal item and 1 carry on",
+        "size": "Carry on max 55 x 40 x 23 cm",
+        "weight": "Carry on up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Premium Economy",
+        "allowance": "1 personal item and 1 carry on",
+        "weight": "Carry on up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Business and First",
+        "allowance": "1 personal item and 2 carry on bags",
+        "weight": "Up to 8 kg each"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Continental Economy (not Basic or Light)",
+        "allowance": "1 checked bag",
+        "size": "Max 158 cm total",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Continental Business",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each",
+        "notes": "Business Comfort: 1 x 32 kg"
+      },
+      {
+        "fareOrCabin": "Intercontinental Economy",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg",
+        "notes": "Economy Light: no free checked bag"
+      },
+      {
+        "fareOrCabin": "Intercontinental Premium Economy",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each",
+        "notes": "Premium Economy Light: 1 x 23 kg"
+      },
+      {
+        "fareOrCabin": "Intercontinental Business",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each",
+        "notes": "Business Light: 1 x 32 kg"
+      },
+      {
+        "fareOrCabin": "Intercontinental First",
+        "allowance": "3 checked bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SWISS hand baggage",
+        "url": "https://www.swiss.com/us/en/prepare/baggage/hand-baggage"
+      },
+      {
+        "label": "SWISS baggage FAQs",
+        "url": "https://www.swiss.com/us/en/customer-support/faq/baggage"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "ana",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "ANA cabin baggage limits and international checked piece rules from ANA baggage information pages.",
+    "notes": [
+      "Economy free checked piece count varies by fare (0 to 2). Confirm on the ticket.",
+      "Personal item size update to 40 x 30 x 20 cm applies for ANA Group flights boarding on or after 1 July 2026."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "1 carry on and 1 personal item",
+        "size": "Carry on within 55 x 40 x 25 cm and 115 cm total; personal item within 40 x 30 x 20 cm",
+        "weight": "Combined up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "First Class",
+        "allowance": "3 pieces",
+        "size": "Max 158 cm total per piece",
+        "weight": "Up to 32 kg / 70 lb each"
+      },
+      {
+        "fareOrCabin": "Business Class",
+        "allowance": "1 to 2 pieces",
+        "weight": "Up to 32 kg each"
+      },
+      {
+        "fareOrCabin": "Premium Economy",
+        "allowance": "1 to 2 pieces",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Economy Class",
+        "allowance": "0 to 2 pieces depending on fare",
+        "weight": "Up to 23 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "ANA carry on items",
+        "url": "https://www.ana.co.jp/en/in/travel-information/baggage-information/carry-on/"
+      },
+      {
+        "label": "ANA checked baggage",
+        "url": "https://www.ana.co.jp/en/at/travel-information/baggage-information/checked-baggage/"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "japan-airlines",
+    "scope": "JAL international carry on size and North America Hawaii checked piece rules from JAL baggage pages.",
+    "notes": [
+      "Checked piece counts and excess fees change by sector and cabin. Use the JAL baggage selector for your route.",
+      "Domestic Japan aircraft with fewer than 100 seats use a smaller carry on outline (within 100 cm total)."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "International flights",
+        "allowance": "1 carry on bag plus 1 personal belonging",
+        "size": "Within 55 x 40 x 25 cm or 115 cm total",
+        "weight": "Combined weight within 10 kg (22 lb)"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy and Premium Economy (North America or Hawaii sectors shown on JAL travel info)",
+        "allowance": "Up to 2 pieces",
+        "weight": "Up to 23 kg (50 lb) per piece",
+        "size": "Linear dimensions per piece within 203 cm including wheels",
+        "fee": "Additional bag examples on that sector page include JPY 20,000 (USD 200) per extra piece"
+      },
+      {
+        "fareOrCabin": "First and Business (international piece concept summary)",
+        "allowance": "Up to 3 pieces on some sectors",
+        "weight": "Up to 32 kg (70 lb) per piece",
+        "notes": "Confirm piece count on the JAL sector selector for your ticket."
+      }
+    ],
+    "sources": [
+      {
+        "label": "JAL international carry on baggage",
+        "url": "https://www.jal.co.jp/jp/en/inter/baggage/inflight/",
+        "note": "Two item and 10 kg cabin rule."
+      },
+      {
+        "label": "JAL travel information baggage allowance",
+        "url": "https://www.jal.co.jp/in/en/ihome/travelinfo/index.html",
+        "note": "North America Hawaii Economy piece table example."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "korean-air",
+    "scope": "Korean Air Economy carry on size and weight from Korean Air newsroom baggage explainers, plus domestic free checked weights from Korean Air domestic fee pages.",
+    "notes": [
+      "International checked piece counts vary by route and Saver versus other Economy brands. Confirm on the Korean Air baggage tool before you pack.",
+      "Carry on figures below are the Economy standard published in Korean Air newsroom explainers (1 bag plus one personal item, 10 kg total, 55 x 40 x 20 cm)."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 carry on bag plus 1 personal item (laptop bag, briefcase or handbag)",
+        "size": "Carry on within 55 x 40 x 20 cm or 115 cm total",
+        "weight": "Combined up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Korea domestic Economy",
+        "allowance": "Free checked weight",
+        "weight": "20 kg free; excess KRW 2,000 per kg on the domestic service fee page"
+      },
+      {
+        "fareOrCabin": "Korea domestic Prestige",
+        "allowance": "Free checked weight",
+        "weight": "30 kg free"
+      },
+      {
+        "fareOrCabin": "International Economy and Prestige",
+        "allowance": "Piece count depends on route and fare",
+        "notes": "Use the Korean Air baggage and excess baggage pages for your sector. Do not rely on third party summaries."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Korean Air baggage hub",
+        "url": "https://www.koreanair.com/contents/plan-your-travel/baggage",
+        "note": "Official baggage landing page and calculators."
+      },
+      {
+        "label": "Korean Air newsroom cabin baggage explainer",
+        "url": "https://news.koreanair.com/%ed%8e%b8%ec%95%88%ed%95%98%ea%b3%a0-%ec%95%88%ec%a0%84%ed%95%9c-%ed%95%ad%ea%b3%b5%ec%97%ac%ed%96%89-%ec%9c%84%ed%95%b4-%eb%8c%80%ed%95%9c%ed%95%ad%ea%b3%b5%ec%9d%b4-%ea%bc%ad-%ed%95%84/",
+        "note": "Economy 10 kg and 55 x 40 x 20 cm cabin rule."
+      },
+      {
+        "label": "Korean Air domestic service fees",
+        "url": "https://www.koreanair.com/contents/footer/terms-and-policies/service-fee/dom",
+        "note": "Domestic free checked weights."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "air-new-zealand",
+    "scope": "Air New Zealand carry on size and checked bag counts by fare from Air New Zealand baggage pages.",
+    "notes": [
+      "Seat only fares include carry on only. Some Economy international routes (for example Shanghai, Singapore, Taipei, or selected US and Canada routes from Australia) include two checked bags.",
+      "Each checked bag is 23 kg and 158 cm total before excess fees."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 carry on bag plus 1 small personal item",
+        "size": "Carry on 55 x 40 x 23 cm (118 cm total); personal item 35 x 30 x 15 cm",
+        "weight": "Carry on up to 7 kg",
+        "notes": "Q300 aircraft: depth max 22 cm."
+      },
+      {
+        "fareOrCabin": "Premium Economy, Business Premier, Koru Gold or above, Star Alliance Gold",
+        "allowance": "2 carry on bags plus 1 small personal item",
+        "weight": "Combined carry on up to 14 kg with one item up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "New Zealand domestic seat+bag and flexi change",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "New Zealand domestic flexi refund",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "International Economy (the works, works flexi, Economy)",
+        "allowance": "1 checked bag on most routes",
+        "weight": "Up to 23 kg",
+        "notes": "Some Asia and North America routes include 2 bags; seat only includes none."
+      },
+      {
+        "fareOrCabin": "International Premium Economy",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "International Business Premier",
+        "allowance": "3 checked bags",
+        "weight": "Up to 23 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air New Zealand carry on baggage",
+        "url": "https://www.airnewzealand.com/carry-on-baggage",
+        "note": "Size and weight by cabin and Koru tier."
+      },
+      {
+        "label": "Air New Zealand checked in baggage",
+        "url": "https://www.airnewzealand.com/checked-in-baggage",
+        "note": "Piece counts by fare and region."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "norwegian",
+    "scope": "Norwegian hand baggage by LowFare, LowFare+ and Flex from Norwegian hand baggage and ticket type pages.",
+    "notes": [
+      "LowFare includes only the underseat bag. LowFare+ and Flex add the overhead cabin bag.",
+      "Checked bags: LowFare+ includes 1 x 23 kg; Flex includes 2 x 23 kg. LowFare checked bags are add ons. Confirm fees in booking."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "LowFare",
+        "allowance": "1 small underseat cabin bag",
+        "size": "30 x 40 x 20 cm",
+        "weight": "Up to 10 kg",
+        "notes": "Plus one airport shopping bag."
+      },
+      {
+        "fareOrCabin": "LowFare+",
+        "allowance": "1 underseat bag and 1 overhead cabin bag",
+        "size": "Underseat 30 x 40 x 20 cm; overhead 55 x 40 x 23 cm",
+        "weight": "Combined up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Flex",
+        "allowance": "1 underseat bag and 1 overhead cabin bag",
+        "size": "Underseat 30 x 40 x 20 cm; overhead 55 x 40 x 23 cm",
+        "weight": "Combined up to 15 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "LowFare",
+        "allowance": "No free checked bag",
+        "fee": "Add checked baggage as an optional add on during booking"
+      },
+      {
+        "fareOrCabin": "LowFare+",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Flex",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Norwegian hand baggage",
+        "url": "https://www.norwegian.com/en/travel-info/baggage/hand-baggage/",
+        "note": "Underseat and overhead sizes by ticket type."
+      },
+      {
+        "label": "Norwegian ticket types",
+        "url": "https://www.norwegian.com/en/booking/helpful-booking-info/ticket-types/",
+        "note": "Checked bag inclusions for LowFare+ and Flex."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "sas",
+    "scope": "SAS underseat and carry on sizes by ticket type from SAS carry on and ticket type pages.",
+    "notes": [
+      "Economy Light within Europe includes only the underseat bag; the overhead carry on is a prepaid add on with fees that rise closer to departure.",
+      "Checked bag fees for bags not included in the ticket are shown in booking and on the optional services page."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All tickets",
+        "allowance": "1 underseat bag",
+        "size": "Max 40 x 30 x 15 cm (18 L)"
+      },
+      {
+        "fareOrCabin": "Economy Standard, Economy Flex, Premium and Business (and Economy Light outside Europe)",
+        "allowance": "1 underseat bag and 1 carry on",
+        "size": "Carry on max 55 x 40 x 23 cm",
+        "weight": "Carry on up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Economy Light within Europe",
+        "allowance": "Underseat bag only unless carry on purchased",
+        "fee": "Prepaid carry on examples on the optional fees page start around 12 EUR / 14 USD more than 8 days out within Scandinavia, rising at the airport"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Light",
+        "allowance": "No free checked bag",
+        "fee": "Add checked bags online; airport prices are higher"
+      },
+      {
+        "fareOrCabin": "Economy Standard and Flex",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "Premium",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each",
+        "notes": "Outside Europe Premium also lists 2 carry on bags."
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "SAS carry on baggage",
+        "url": "https://www.flysas.com/dk-en/travel-info/baggage/carry-on",
+        "note": "Underseat and carry on size and weight."
+      },
+      {
+        "label": "SAS regular ticket types",
+        "url": "https://www.flysas.com/en/travel-info/ticket-types/regular",
+        "note": "Bags included by Light, Standard, Premium and Business."
+      },
+      {
+        "label": "SAS optional fees",
+        "url": "https://www.flysas.com/us-en/legal-info/optional-services-fees",
+        "note": "Carry on prepaid fee bands for Economy Light."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "frontier",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Frontier personal item, carry on, and checked bag sizes from the Frontier bag options page.",
+    "notes": [
+      "Bag fees are dynamic and higher at the airport. Frontier directs travelers to My Trips for the price on a booking.",
+      "Checked bag standard weight is 40 lb on the bag options page."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 personal item included",
+        "size": "Max 18 x 14 x 8 in including handles, wheels, and straps",
+        "weight": "Up to 35 lb"
+      },
+      {
+        "fareOrCabin": "Carry on (purchased)",
+        "allowance": "Optional overhead bag",
+        "fee": "Priced in booking or My Trips; Board First can be added with the carry on",
+        "size": "Max 24 x 16 x 10 in",
+        "weight": "Up to 35 lb"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Checked bag (purchased)",
+        "allowance": "Hold bag",
+        "fee": "Priced in booking or My Trips",
+        "size": "Max 62 linear in",
+        "weight": "Up to 40 lb"
+      },
+      {
+        "fareOrCabin": "Overweight",
+        "allowance": "41 to 50 lb",
+        "fee": "$75 per bag each way"
+      },
+      {
+        "fareOrCabin": "Overweight (bookings on or after 4 April 2026)",
+        "allowance": "51 to 99.99 lb",
+        "fee": "$129 per bag"
+      },
+      {
+        "fareOrCabin": "Oversized",
+        "allowance": "63 to 110 linear in",
+        "fee": "$75 per bag each way"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Frontier bag options",
+        "url": "https://www.flyfrontier.com/travel/travel-info/bag-options/"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "wizz-air",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Wizz Air free carry on and Priority trolley bag sizes from the Wizz Air cabin baggage help page.",
+    "notes": [
+      "Checked bag weights of 10, 20, 26, or 32 kg are sold as add ons. Fees are shown during booking.",
+      "WIZZ Go bundle includes a 20 kg checked bag plus the free carry on."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 free carry on under the seat",
+        "size": "Max 40 x 30 x 20 cm",
+        "weight": "Up to 10 kg",
+        "notes": "Handles and wheels are outside the size box, but wheels may add no more than 5 cm."
+      },
+      {
+        "fareOrCabin": "WIZZ Priority",
+        "allowance": "Free carry on plus 1 trolley bag",
+        "size": "Trolley bag max 55 x 40 x 23 cm",
+        "weight": "Trolley bag up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Purchased checked bag",
+        "allowance": "Hold bag options",
+        "fee": "Priced in booking; up to 6 checked bags per passenger",
+        "size": "Max 149 x 119 x 171 cm on the allowance page",
+        "weight": "10, 20, 26, or 32 kg options"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wizz Air cabin baggage",
+        "url": "https://www.wizzair.com/en-gb/help-centre/booking-information-and-services/baggage/baggage-allowance/cabin-baggage"
+      },
+      {
+        "label": "Wizz Air fares and bundles",
+        "url": "https://www.wizzair.com/en-gb/information-and-services/prices-discounts/fares-bundles"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "aer-lingus",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Aer Lingus carry on size and European and North America checked allowances by fare from Aer Lingus baggage information.",
+    "notes": [
+      "Saver fares pay for European checked bags. Plus, Advantage, and AerSpace include one 20 kg bag in Europe.",
+      "Transatlantic Smart and Flex include one 23 kg bag; Business includes three bags totaling 69 kg."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Aer Lingus carry on",
+        "allowance": "1 carry on plus 1 small personal item",
+        "size": "Carry on max 55 x 40 x 24 cm; personal item max 40 x 30 x 20 cm",
+        "weight": "Carry on up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Europe Plus, Advantage, AerSpace",
+        "allowance": "1 checked bag included",
+        "weight": "20 kg"
+      },
+      {
+        "fareOrCabin": "Europe Saver",
+        "allowance": "Checked bags sold separately",
+        "fee": "Fees vary by near, mid, and far destination and by online versus airport purchase",
+        "weight": "20 kg, 25 kg, or 40 kg in 2 bags options"
+      },
+      {
+        "fareOrCabin": "North America Economy Smart or Flex",
+        "allowance": "1 free bag",
+        "size": "Max 158 cm total",
+        "weight": "Up to 23 kg"
+      },
+      {
+        "fareOrCabin": "North America Economy Saver",
+        "allowance": "No free checked bag in the fare table",
+        "weight": "Add ons available; max 32 kg per piece"
+      },
+      {
+        "fareOrCabin": "North America Business or Business Flex",
+        "allowance": "3 free bags",
+        "weight": "Combined total 69 kg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aer Lingus baggage information",
+        "url": "https://www.aerlingus.com/localized/en/modals/baggage-information.html"
+      }
+    ]
+  },
+  {
+    "airlineSlug": "finnair",
+    "scope": "Finnair carry on and checked bags by ticket type from Finnair baggage pages.",
+    "notes": [
+      "Economy Superlight includes only the small bag unless a carry on is purchased. Gate fees for an unpaid carry on are listed as EUR 60 to EUR 140 by destination.",
+      "Checked piece counts rise on Japan, Asia, Middle East and North America tables. Light brands usually include no free checked bag."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Superlight",
+        "allowance": "1 small bag only",
+        "size": "Small bag 40 x 30 x 15 cm",
+        "weight": "Combined up to 8 kg when a carry on is added",
+        "fee": "Carry on can be purchased; unpaid carry on at the gate incurs a hold fee"
+      },
+      {
+        "fareOrCabin": "Economy Light, Classic and Flex; Premium Economy",
+        "allowance": "1 carry on and 1 small bag",
+        "size": "Carry on 55 x 40 x 23 cm; small bag 40 x 30 x 15 cm",
+        "weight": "Combined up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "1 carry on and 1 small bag",
+        "weight": "Combined up to 12 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Light and Superlight; Business Light; Premium Economy Light",
+        "allowance": "No free checked bag",
+        "fee": "Purchase online for less than airport rates"
+      },
+      {
+        "fareOrCabin": "Economy Classic and Flex (most other destinations)",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg",
+        "size": "Up to 90 x 75 x 45 cm"
+      },
+      {
+        "fareOrCabin": "Economy Classic and Flex (Japan to Europe table)",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Business Classic and Flex (long haul tables)",
+        "allowance": "2 or 3 checked bags by region",
+        "weight": "Up to 32 kg each on long haul; 23 kg on short haul other destinations row"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Finnair carry on baggage",
+        "url": "https://www.finnair.com/en/baggage-on-finnair-flights/carry-on-baggage",
+        "note": "Ticket type cabin table."
+      },
+      {
+        "label": "Finnair checked baggage",
+        "url": "https://www.finnair.com/en/baggage-on-finnair-flights/checked-baggage",
+        "note": "Piece table by region."
+      },
+      {
+        "label": "Finnair ticket types",
+        "url": "https://www.finnair.com/en/finnair-ticket-types",
+        "note": "Summary of included bags."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "westjet",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "WestJet carry on sizes from the domestic tariff and checked bag fee ranges from WestJet service fees.",
+    "notes": [
+      "UltraBasic within Canada and the U.S. includes only a personal item for carry on.",
+      "Fee ranges reflect tax variation by departure airport. Confirm before you pay."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Most fares",
+        "allowance": "1 carry on and 1 personal item",
+        "size": "Carry on max 56 x 23 x 36 cm (22 x 9 x 14 in); personal item max 41 x 15 x 33 cm (16 x 6 x 13 in)"
+      },
+      {
+        "fareOrCabin": "UltraBasic / Basic fare type",
+        "allowance": "1 personal item only",
+        "size": "Personal item max 41 x 15 x 33 cm",
+        "notes": "Tariff Rule 55: Basic fare type is not entitled to general carry on baggage."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "UltraBasic within Canada and U.S. (airport)",
+        "allowance": "Paid checked bags",
+        "fee": "First bag about $80 to $94; second about $95 to $112 (CAD ranges on fees page)"
+      },
+      {
+        "fareOrCabin": "Econo within Canada and U.S. (airport)",
+        "allowance": "Paid checked bags",
+        "fee": "First bag about $70 to $83; second about $85 to $100"
+      },
+      {
+        "fareOrCabin": "EconoFlex, Premium, Business within Canada (airport table in tariff)",
+        "allowance": "First bag free on Flex and premium cabins",
+        "fee": "See WestJet domestic tariff Rule 55 fee table"
+      },
+      {
+        "fareOrCabin": "Standard size and weight",
+        "allowance": "Checked bag limits",
+        "size": "Max 62 in / 157 cm",
+        "weight": "Max 23 kg / 50 lb"
+      }
+    ],
+    "sources": [
+      {
+        "label": "WestJet carry on baggage",
+        "url": "https://www.westjet.com/en-ca/baggage/carry-on"
+      },
+      {
+        "label": "WestJet service fees",
+        "url": "https://www.westjet.com/en-ca/flights/fees"
+      },
+      {
+        "label": "WestJet domestic tariff PDF",
+        "url": "https://www.westjet.com/content/dam/westjet/documents/en/tariffs/WSD_EN_FE_2026-06-18.pdf",
+        "note": "Rule 55 baggage sizes and Canada fee table."
+      }
+    ]
+  },
+  {
+    "airlineSlug": "austrian",
+    "scope": "Austrian Airlines hand luggage by fare and free checked bags from Austrian hand luggage and baggage FAQ pages.",
+    "notes": [
+      "Economy Basic on short and medium haul includes only a personal item; carry on must be bought online and is not sold at the airport.",
+      "US departure TSA rules limit everyone to one carry on plus one personal item through security."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Basic (short and medium haul)",
+        "allowance": "1 personal item only",
+        "size": "Max 40 x 30 x 15 cm",
+        "fee": "Carry on purchase online only; gate fees if you bring an unpurchased cabin bag range about EUR 60 to EUR 110"
+      },
+      {
+        "fareOrCabin": "Economy Light, Comfort and Flex; long haul Economy and Premium Economy",
+        "allowance": "1 personal item and 1 carry on",
+        "size": "Carry on max 55 x 40 x 23 cm; personal item 40 x 30 x 15 cm",
+        "weight": "Carry on up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Business and First",
+        "allowance": "1 personal item and 2 carry on bags",
+        "weight": "Up to 8 kg each"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Continental Economy (not Basic or Light)",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg",
+        "size": "Max 158 cm total"
+      },
+      {
+        "fareOrCabin": "Continental Business",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each",
+        "notes": "Business Comfort: 1 x 32 kg"
+      },
+      {
+        "fareOrCabin": "Intercontinental Economy",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg",
+        "notes": "Economy Light: no free checked bag"
+      },
+      {
+        "fareOrCabin": "Intercontinental Premium Economy",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each",
+        "notes": "Premium Economy Light: 1 x 23 kg"
+      },
+      {
+        "fareOrCabin": "Intercontinental Business",
+        "allowance": "2 checked bags",
+        "weight": "Up to 32 kg each",
+        "notes": "Business Light: 1 x 32 kg"
+      },
+      {
+        "fareOrCabin": "Intercontinental First",
+        "allowance": "3 checked bags",
+        "weight": "Up to 32 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Austrian hand luggage",
+        "url": "https://www.austrian.com/ir/en/handgepaeck",
+        "note": "Personal item and carry on by fare."
+      },
+      {
+        "label": "Austrian baggage FAQs",
+        "url": "https://www.austrian.com/us/en/faq-baggage",
+        "note": "Continental and intercontinental checked tables."
+      },
+      {
+        "label": "Austrian Economy Basic",
+        "url": "https://www.austrian.com/ir/en/plan/tariffs/economy-basic",
+        "note": "Basic fare personal item only."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "eva-air",
+    "scope": "EVA Air cabin bag weight and long haul versus short haul checked pieces from EVA Air free baggage pages.",
+    "notes": [
+      "Fare Family Discount Economy on long haul includes 1 x 23 kg; Basic and above on long haul Economy include 2 x 23 kg.",
+      "Each checked piece must stay within 158 cm total including wheels."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Premium Economy and Economy",
+        "allowance": "1 hand carry piece",
+        "size": "Max 23 x 36 x 56 cm or 115 cm total",
+        "weight": "Up to 7 kg (15 lb)"
+      },
+      {
+        "fareOrCabin": "Royal Laurel, Premium Laurel and Business",
+        "allowance": "2 hand carry pieces",
+        "weight": "Up to 7 kg (15 lb) each"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Long haul Economy Fare Family Discount",
+        "allowance": "1 piece",
+        "weight": "Up to 23 kg (50 lb)",
+        "size": "Max 158 cm total"
+      },
+      {
+        "fareOrCabin": "Long haul Economy Basic, Standard and Up",
+        "allowance": "2 pieces",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Long haul Premium Economy",
+        "allowance": "2 pieces",
+        "weight": "Up to 23 kg each"
+      },
+      {
+        "fareOrCabin": "Long haul Business / Laurel",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg (70 lb) each"
+      },
+      {
+        "fareOrCabin": "Short haul Asia Economy Basic or Discount",
+        "allowance": "1 piece",
+        "weight": "Up to 23 kg",
+        "notes": "Economy Standard and Up on short haul: 2 x 23 kg."
+      }
+    ],
+    "sources": [
+      {
+        "label": "EVA Air carry on baggage",
+        "url": "https://www.evaair.com/en-global/fly-prepare/baggage/free-baggage/carry-on-baggage/Default.html",
+        "note": "Piece count and 7 kg cabin limit."
+      },
+      {
+        "label": "EVA Air checked baggage",
+        "url": "https://www.evaair.com/en-global/fly-prepare/baggage/free-baggage/checked-baggage/",
+        "note": "Long haul and short haul Fare Family tables."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "tap-air-portugal",
+    "scope": "TAP Air Portugal hand baggage and hold bag limits from TAP baggage pages.",
+    "notes": [
+      "Economy Discount does not include hold baggage. Classic and higher Economy brands usually include hold bags; confirm on your fare.",
+      "Business to or from North America is limited to 1 cabin bag; other Business routes allow 2."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy and Economy Prime",
+        "allowance": "1 hand bag plus 1 personal article",
+        "size": "Hand bag 55 x 40 x 25 cm; personal article 40 x 30 x 15 cm",
+        "weight": "Hand bag up to 10 kg; personal article up to 2 kg"
+      },
+      {
+        "fareOrCabin": "Business (Europe, Africa, South America, domestic)",
+        "allowance": "2 hand bags plus 1 personal article",
+        "weight": "Up to 10 kg each hand bag"
+      },
+      {
+        "fareOrCabin": "Business (to or from North America)",
+        "allowance": "1 hand bag plus 1 personal article",
+        "weight": "Hand bag up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy Discount",
+        "allowance": "No free hold bag",
+        "fee": "Add hold baggage to the booking"
+      },
+      {
+        "fareOrCabin": "Economy and Economy Prime (typical inclusion)",
+        "allowance": "1 hold piece when included in the fare",
+        "weight": "Up to 23 kg",
+        "size": "Max 158 cm total"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "1 hold piece when included",
+        "weight": "Up to 32 kg",
+        "size": "Max 158 cm total",
+        "notes": "Exceptions apply on some destinations."
+      }
+    ],
+    "sources": [
+      {
+        "label": "TAP baggage overview",
+        "url": "https://www.flytap.com/en-gb/information/baggage",
+        "note": "Cabin and hold summary."
+      },
+      {
+        "label": "TAP hand baggage",
+        "url": "https://www.flytap.com/en-us/information/baggage/hand-baggage",
+        "note": "Personal article size and Business North America exception."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "latam",
+    "scope": "LATAM personal item, cabin bag and checked bag inclusions by fare from LATAM baggage pages.",
+    "notes": [
+      "Basic fare does not include the 12 kg cabin bag. Light and Basic do not include a 23 kg checked bag.",
+      "Checked bag overweight and oversize fees vary by region; see LATAM excess baggage."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 small personal item",
+        "size": "Max 45 x 35 x 20 cm",
+        "weight": "Up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Light, Standard, Full, Premium Economy, Premium Business",
+        "allowance": "1 personal item and 1 small cabin bag",
+        "size": "Cabin bag max 55 x 35 x 25 cm",
+        "weight": "Cabin bag up to 12 kg in Economy or 16 kg in Premium Economy and Premium Business"
+      },
+      {
+        "fareOrCabin": "Basic",
+        "allowance": "Personal item only unless cabin bag purchased",
+        "fee": "Add the cabin bag in My Trips up to 6 hours before departure"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Basic and Light",
+        "allowance": "No free checked bag",
+        "fee": "Add a 23 kg bag in My Trips"
+      },
+      {
+        "fareOrCabin": "Standard, Full, Premium Economy Standard or Full, Premium Business Standard",
+        "allowance": "1 checked bag",
+        "weight": "Up to 23 kg",
+        "size": "Max 158 linear cm"
+      },
+      {
+        "fareOrCabin": "Premium Business Full",
+        "allowance": "2 checked bags",
+        "weight": "Up to 23 kg each"
+      }
+    ],
+    "sources": [
+      {
+        "label": "LATAM baggage overview",
+        "url": "https://www.latamairlines.com/us/en/experience/prepare-your-trip/baggage",
+        "note": "Personal item, cabin bag and checked sizes."
+      },
+      {
+        "label": "LATAM checked baggage",
+        "url": "https://www.latamairlines.com/es/en/experience/prepare-your-trip/baggage/checked-baggage",
+        "note": "Which fares include a hold bag."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "air-india",
+    "scope": "Air India cabin baggage limits and domestic checked weights by fare brand from Air India baggage guidelines.",
+    "notes": [
+      "Indian security rules allow only one hand bag through security regardless of cabin or status.",
+      "International checked allowance is highly route specific. Use the Air India baggage calculator or your e-ticket."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy and Premium Economy",
+        "allowance": "1 cabin bag plus one small personal item under the seat",
+        "size": "Max 55 x 40 x 20 cm and within 115 cm total",
+        "weight": "Up to 7 kg (15 lb)"
+      },
+      {
+        "fareOrCabin": "First and Business",
+        "allowance": "1 cabin bag plus one small personal item",
+        "size": "Max 55 x 40 x 20 cm and within 115 cm total",
+        "weight": "Up to 10 kg (22 lb)"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Domestic Economy Basic and Value",
+        "allowance": "Weight allowance",
+        "weight": "15 kg (33 lb)"
+      },
+      {
+        "fareOrCabin": "Domestic Economy Classic",
+        "allowance": "Weight allowance",
+        "weight": "20 kg (44 lb)"
+      },
+      {
+        "fareOrCabin": "Domestic Economy Flex",
+        "allowance": "Weight allowance",
+        "weight": "25 kg (55 lb)"
+      },
+      {
+        "fareOrCabin": "Domestic Business Value / Flex",
+        "allowance": "Weight allowance",
+        "weight": "30 kg / 40 kg"
+      },
+      {
+        "fareOrCabin": "International",
+        "allowance": "Depends on origin, destination and fare brand",
+        "notes": "Piece concept on some Israel and other tables; weight concept on Gulf, Africa and Asia tables. Confirm on the checked baggage page or calculator."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Air India cabin baggage",
+        "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/cabin-baggage.html",
+        "note": "7 kg / 10 kg cabin limits and one bag rule."
+      },
+      {
+        "label": "Air India checked baggage allowance",
+        "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/checked-baggage-allowance.html",
+        "note": "Domestic brand weights and international tables."
+      },
+      {
+        "label": "Air India baggage calculator",
+        "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/baggage-calculator.html",
+        "note": "Trip specific tool."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "thai-airways",
+    "scope": "Thai Airways carry on piece weight and size from the Thai Airways carry on baggage page.",
+    "notes": [
+      "Checked baggage piece or weight rules are route specific on Thai Airways pages. Confirm checked allowance on your ticket.",
+      "Star Alliance Gold can receive an extra cabin piece on some multi carrier journeys in Royal First or Royal Silk."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy and Economy Plus",
+        "allowance": "1 carry on bag",
+        "size": "Max 56 x 45 x 25 cm including wheels",
+        "weight": "Up to 7 kg",
+        "notes": "Plus a small personal item such as a handbag or laptop within 37.5 x 25 x 12.5 cm and 1.5 kg."
+      },
+      {
+        "fareOrCabin": "Royal First, Royal Silk and Premium Economy Plus",
+        "allowance": "1 carry on bag (same size and 7 kg)",
+        "notes": "Additional cabin piece may apply for Star Alliance Gold on qualifying itineraries."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "See ticket and Thai Airways checked baggage pages",
+        "notes": "Not summarized here because free checked weight or pieces vary widely by route on the official tables."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Thai Airways carry on baggage",
+        "url": "https://www.thaiairways.com/en-us/content/baggage/carry-on-baggage/",
+        "note": "7 kg cabin bag and personal item limits."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "lot-polish",
+    "scope": "LOT Polish Airlines short and mid haul cabin bag weights from the LOT short haul baggage page.",
+    "notes": [
+      "Long haul LOT pages publish separate tables. Confirm long haul checked and cabin limits on lot.com for your route.",
+      "Personal item examples are capped at 2 kg and 40 x 35 x 12 cm on the short haul page."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy (domestic Poland, Europe, Middle East, Central Asia short and mid haul)",
+        "allowance": "1 carry on plus 1 personal item",
+        "size": "Carry on max 55 x 40 x 23 cm (118 cm total); personal item 40 x 35 x 12 cm",
+        "weight": "Carry on up to 8 kg; personal item up to 2 kg"
+      },
+      {
+        "fareOrCabin": "Business (short haul Europe and Middle East)",
+        "allowance": "2 carry on bags plus 1 personal item",
+        "weight": "Up to 9 kg each carry on"
+      },
+      {
+        "fareOrCabin": "Premium Economy (mid haul UAE, Saudi Arabia, Uzbekistan, Kazakhstan)",
+        "allowance": "2 carry on bags plus 1 personal item",
+        "weight": "Up to 9 kg each"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Short and mid haul",
+        "allowance": "Depends on fare brand",
+        "notes": "See LOT short haul baggage page for the checked bag table for your fare. Fees are sold as add ons on Light style fares."
+      }
+    ],
+    "sources": [
+      {
+        "label": "LOT short and mid haul baggage",
+        "url": "https://www.lot.com/us/en/journey/baggage/short-haul-baggage",
+        "note": "Cabin weights by class and personal item size."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "aeromexico",
+    "scope": "Aeromexico carry on weight by fare family from Aeromexico carry on pages.",
+    "notes": [
+      "For flights to or from the United States, Aeromexico states a 10 kg combined cabin limit across fare families.",
+      "Light fares on domestic Mexico may require purchasing the carry on. Checked bag inclusions vary by fare; confirm on your ticket."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Light (domestic Mexico)",
+        "allowance": "Personal item; carry on optional purchase",
+        "size": "Carry on max 55 x 40 x 25 cm; personal item suggested max 45 x 35 x 20 cm and about 3 kg",
+        "weight": "Combined carry on allowance 10 kg when purchased"
+      },
+      {
+        "fareOrCabin": "Basic and Premier Basic",
+        "allowance": "1 carry on plus 1 personal item",
+        "weight": "Combined up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Classic and Flex (and Premier Classic or Flex)",
+        "allowance": "1 carry on plus 1 personal item",
+        "weight": "Combined up to 15 kg",
+        "notes": "US itineraries: 10 kg combined for all fare families per Aeromexico Spanish carry on page."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "Checked bag inclusion depends on fare brand and route",
+        "notes": "Use Aeromexico checked baggage pages or your e-ticket. Not invented here."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Aeromexico carry on baggage",
+        "url": "https://www.aeromexico.com/en-us/travel-information/baggage/carry-on-baggage",
+        "note": "Fare family cabin weight table."
+      },
+      {
+        "label": "Aeromexico equipaje de mano",
+        "url": "https://www.aeromexico.com/es-mx/informacion-de-vuelos/equipaje/equipaje-de-mano",
+        "note": "Size limits and US 10 kg note."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "ethiopian-airlines",
+    "scope": "Ethiopian Airlines carry on weight by cabin from the Ethiopian carry on baggage page.",
+    "notes": [
+      "Checked baggage on Ethiopian uses route and cabin tables. Confirm checked allowance on the Ethiopian baggage information pages or your ticket.",
+      "Star Alliance Gold in Business is entitled to at least 2 cabin pieces of 7 kg on qualifying itineraries."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 carry on piece",
+        "size": "Max 23 x 40 x 55 cm",
+        "weight": "Up to 7 kg (15 lb)"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "Carry on allowance listed per cabin on the Ethiopian page",
+        "weight": "7 kg (15 lb) per listed piece",
+        "notes": "Star Alliance Gold First or Business: at least 2 pieces of 7 kg each on qualifying trips."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "See Ethiopian checked baggage pages for your route",
+        "notes": "Official checked tables vary by destination; omitted here when not copied for the same page set."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ethiopian Airlines carry on baggage",
+        "url": "https://www.ethiopianairlines.com/information/baggage-information/carry-on-baggage",
+        "note": "Economy 7 kg and size outline."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "malaysia-airlines",
+    "scope": "Malaysia Airlines cabin baggage piece and weight limits from the Malaysia Airlines cabin baggage page.",
+    "notes": [
+      "Personal item options (briefcase, handbag, laptop bag or camera bag) count inside the cabin weight total.",
+      "Checked baggage is fare and route specific. Confirm on Malaysia Airlines checked baggage pages."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 cabin bag including one personal item option",
+        "weight": "Up to 7 kg (15 lb) total"
+      },
+      {
+        "fareOrCabin": "Business Suite and Business",
+        "allowance": "2 cabin bags including one personal item option",
+        "weight": "Combined up to 14 kg (31 lb), each piece up to 7 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "See ticket and Malaysia Airlines checked baggage pages",
+        "notes": "Not summarized with invented route weights."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Malaysia Airlines cabin baggage",
+        "url": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/cabin-baggage.html",
+        "note": "Economy 7 kg and Business 14 kg combined."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "indigo",
+    "scope": "IndiGo hand bag and domestic checked weight from IndiGo baggage allowance FAQs.",
+    "notes": [
+      "International checked weights on IndiGo vary widely by destination (examples on the FAQ include 20 kg, 25 kg and 30 kg sectors).",
+      "Stretch fare products can raise hand baggage to 12 kg; confirm on your fare rules."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Standard IndiGo fares",
+        "allowance": "1 hand bag plus 1 personal article",
+        "size": "Hand bag max 55 x 35 x 25 cm and within 115 cm total",
+        "weight": "Hand bag up to 7 kg; personal article up to 3 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Domestic India",
+        "allowance": "Weight allowance",
+        "weight": "15 kg per person (effective policy stated on IndiGo FAQ)",
+        "size": "Checked bag within 158 cm total (ATR aircraft use a separate outline on the FAQ)"
+      },
+      {
+        "fareOrCabin": "Selected international sectors",
+        "allowance": "Weight allowance by destination",
+        "notes": "Examples on the FAQ include 20 kg, 25 kg or 30 kg by city. Confirm the row for your sector."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IndiGo baggage allowance FAQ",
+        "url": "https://www.goindigo.in/travel-information/en/baggage-allowance.html",
+        "note": "Hand bag 7 kg and domestic 15 kg checked."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "copa-airlines",
+    "scope": "Copa Airlines cabin bag and personal item sizes from Copa Airlines hand baggage policy update.",
+    "notes": [
+      "Policy update COM-25-084 describes one cabin bag and one personal item for Main Cabin and Business.",
+      "Checked bag inclusions depend on fare; confirm on Copa checked baggage pages or your ticket."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Main Cabin and Business",
+        "allowance": "1 cabin bag plus 1 personal item",
+        "size": "Cabin bag 56 x 36 x 26 cm (118 cm / 46 in linear); personal item 25 x 22 x 43 cm (90 cm / 36 in linear)",
+        "weight": "Cabin bag up to 10 kg (22 lb)"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "See Copa checked baggage pages for your fare",
+        "notes": "Not invented here."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Copa Airlines hand baggage policy update PDF",
+        "url": "https://www.copaair.com/assets/atualizacao-da-politica-de-bagagem-de-mao.pdf",
+        "note": "Cabin and personal item dimensions and 10 kg cabin weight."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "avianca",
+    "scope": "Avianca personal item and carry on size from the Avianca baggage prepare page.",
+    "notes": [
+      "Carry on is included in all fares except Basic.",
+      "Checked bag rules and fees are fare and route specific on Avianca pages."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "1 personal item",
+        "size": "Max 45 x 35 x 20 cm"
+      },
+      {
+        "fareOrCabin": "Fares other than Basic",
+        "allowance": "1 personal item and 1 carry on",
+        "size": "Carry on max 55 x 35 x 25 cm including wheels",
+        "weight": "Carry on up to 10 kg (22 lb)"
+      },
+      {
+        "fareOrCabin": "Basic",
+        "allowance": "Personal item only unless carry on purchased",
+        "notes": "Carry on not included in Basic."
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "See Avianca checked baggage for your fare and route",
+        "notes": "Confirm on the Avianca baggage hub."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Avianca baggage",
+        "url": "https://www.avianca.com/en/my-booking/prepare-your-trip/baggage",
+        "note": "Personal item and carry on size; Basic exclusion."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "saudia",
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026",
+    "scope": "Saudia Guest cabin bag size and weight, plus Economy international hand bag notes from Saudia baggage allowance pages.",
+    "notes": [
+      "International Economy Saver often excludes a free checked bag while Basic, Semi-Flex and Flex list a 23 kg checked bag with a 7 kg hand bag on the Saudia allowance tables.",
+      "Domestic Saudi tables vary by Saver, Basic and Flex. Confirm the allowance printed during booking."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Guest (Economy)",
+        "allowance": "1 hand bag or pull bag",
+        "size": "Max 56 x 45 x 25 cm",
+        "weight": "Up to 7 kg"
+      },
+      {
+        "fareOrCabin": "First and Business",
+        "allowance": "1 hand, pull or garment bag plus 1 briefcase",
+        "size": "Hand bag max 56 x 45 x 25 cm; briefcase max 56 x 20 x 35 cm",
+        "weight": "Hand bag up to 12 kg; briefcase up to 9 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "International Economy Saver",
+        "allowance": "Checked bag often not included",
+        "notes": "Hand bag 7 kg still listed on the international Economy table."
+      },
+      {
+        "fareOrCabin": "International Economy Basic, Semi-Flex and Flex",
+        "allowance": "Checked bag listed as 23 kg on the international Economy table",
+        "weight": "Up to 23 kg when included",
+        "notes": "Confirm piece count for your country row on the Saudia baggage allowances page."
+      },
+      {
+        "fareOrCabin": "International Business",
+        "allowance": "Checked bag listed with 32 kg on Business tables",
+        "weight": "Up to 32 kg when included",
+        "notes": "Hand bag line lists 12 kg on the Business table."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Saudia baggage allowances",
+        "url": "https://www.saudia.com/pages/before-flying/baggage/baggage-allowances",
+        "note": "International Economy and cabin baggage tables."
+      },
+      {
+        "label": "Saudia hand baggage",
+        "url": "https://www.saudia.com/pages/before-flying/baggage/hand-baggage",
+        "note": "Hand baggage notes."
+      }
+    ]
+  },
+  {
+    "airlineSlug": "vietnam-airlines",
+    "scope": "Vietnam Airlines hand baggage piece and weight rules for tickets issued on or after 5 May 2025.",
+    "notes": [
+      "Older tickets issued before 5 May 2025 use a different Economy 12 kg table on the same page.",
+      "Accessory max size is 40 x 30 x 15 cm (within 85 cm). Main cabin bag max 56 x 36 x 23 cm (within 115 cm)."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy (Europe, Oceania, America itineraries, tickets from 5 May 2025)",
+        "allowance": "1 bag plus 1 accessory",
+        "weight": "Total up to 12 kg with the main bag up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Economy and Premium Economy (other itineraries, tickets from 5 May 2025)",
+        "allowance": "1 bag plus 1 accessory",
+        "weight": "Total up to 10 kg"
+      },
+      {
+        "fareOrCabin": "Business (tickets from 5 May 2025)",
+        "allowance": "2 bags plus 1 accessory",
+        "weight": "Total up to 18 kg with each bag up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "Use Vietnam Airlines baggage calculator or ticket",
+        "notes": "Checked free allowance not copied without the route table."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vietnam Airlines free carry on baggage allowance",
+        "url": "https://www.vietnamairlines.com/en/help-desk/common-topics/Baggage/hand-baggage-regulations",
+        "note": "Post 5 May 2025 cabin tables."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "philippine-airlines",
+    "scope": "Philippine Airlines carry on size and weight from the PAL carry on baggage page.",
+    "notes": [
+      "Intercepted hand carry fees apply from some North America gateways when cabin bags fail the size or piece check.",
+      "Checked allowance is route and cabin specific on PAL pages."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "All passengers",
+        "allowance": "1 carry on bag plus 1 listed personal item",
+        "size": "Carry on max 56 x 36 x 23 cm; laptop case personal item max 45 x 35 x 20 cm",
+        "weight": "Carry on up to 7 kg (15 lb)"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All cabins",
+        "allowance": "See PAL checked baggage allowance pages",
+        "notes": "Not invented here."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Philippine Airlines carry on baggage",
+        "url": "https://www.philippineairlines.com/us/en/before-you-fly/baggage-information/baggage-allowance/baggage-allowance-fees/carry-on-baggage.html",
+        "note": "7 kg and 56 x 36 x 23 cm cabin rule."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "garuda-indonesia",
+    "scope": "Garuda Indonesia cabin bag size and weight from the Garuda cabin baggage page.",
+    "notes": [
+      "Checked baggage depends on route and fare. Confirm on Garuda checked baggage pages.",
+      "One personal item is allowed in addition to the cabin bag."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Most Garuda Indonesia flights",
+        "allowance": "1 cabin bag plus 1 personal item",
+        "size": "Cabin bag max 56 x 36 x 23 cm (within 115 cm total)",
+        "weight": "Cabin bag up to 7 kg (15 lb)"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "All fares",
+        "allowance": "See Garuda checked baggage policy for your route",
+        "notes": "Omitted where not verified on the same page."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Garuda Indonesia cabin baggage",
+        "url": "https://www.garuda-indonesia.com/id/en/new-baggage-policy/cabin-baggage",
+        "note": "7 kg and 56 x 36 x 23 cm cabin rule."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "aegean-airlines",
+    "scope": "AEGEAN cabin bag dimensions by fare family from the AEGEAN baggage allowance page.",
+    "notes": [
+      "Economy Light may require gate checking a carry on when cabin storage is full, free of charge.",
+      "Checked bag piece and weight depend on Light, Flex, Family, Comfort Flex and Business. Confirm on the AEGEAN fare comparison for your booking."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy Light",
+        "allowance": "Personal item; carry on rules follow the Light fare family on AEGEAN",
+        "size": "Airbus carry on max 56 x 45 x 25 cm; turboprop 55 x 40 x 23 cm",
+        "notes": "If bins are full, Light fare carry on may be collected at the gate free."
+      },
+      {
+        "fareOrCabin": "Flex, Family, Comfort Flex and Business",
+        "allowance": "Carry on and personal item per the selected fare family",
+        "size": "Airbus 56 x 45 x 25 cm or turboprop 55 x 40 x 23 cm for the carry on piece"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "By fare family",
+        "allowance": "See AEGEAN baggage allowance fare comparison",
+        "notes": "Piece counts are not copied here without the interactive table values for a specific fare."
+      }
+    ],
+    "sources": [
+      {
+        "label": "AEGEAN baggage allowance",
+        "url": "https://en.aegeanair.com/travel-info/travelling-with-aegean/baggage/baggage-allowance/",
+        "note": "Cabin dimensions and Light fare gate note."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "vueling",
+    "scope": "Vueling cabin bag sizes by Fly Light versus Fly bundles from Vueling help.",
+    "notes": [
+      "Fly Light is underseat only unless you add 2 pieces on board or a Space seat product.",
+      "Gate fees for oversized underseat or overhead bags are listed on the help article (about EUR 60 to EUR 140)."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Fly Light",
+        "allowance": "1 underseat cabin bag",
+        "size": "Max 40 x 30 x 20 cm",
+        "fee": "Oversized underseat at the gate about EUR 60 to EUR 75 per the help article"
+      },
+      {
+        "fareOrCabin": "Fly, Fly Pro, Fly Grande and Flex variants",
+        "allowance": "1 underseat bag plus 1 overhead bag",
+        "size": "Underseat 40 x 30 x 20 cm; overhead max 55 x 40 x 20 cm",
+        "weight": "Overhead up to 10 kg"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Depends on bundle",
+        "allowance": "Hold bags are sold with higher Fly Pro or Grande style bundles or as add ons",
+        "notes": "Confirm the hold bag line on your Vueling confirmation."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Vueling hand luggage allowance",
+        "url": "https://help.vueling.com/hc/en-gb/articles/19798835176081-Hand-Luggage-Allowance-Cabin-bags-allowance",
+        "note": "Fly Light versus Fly overhead rules."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  },
+  {
+    "airlineSlug": "egyptair",
+    "scope": "EGYPTAIR international hand luggage and checked piece weights from the EGYPTAIR baggage allowance page.",
+    "notes": [
+      "Economy checked piece count follows fare rules on the ticket.",
+      "From 1 January 2026, tickets to or from Asmara are limited to one checked piece in Business and Economy."
+    ],
+    "carryOn": [
+      {
+        "fareOrCabin": "Economy",
+        "allowance": "1 hand luggage piece",
+        "size": "Max 118 cm total (55 + 40 + 23)",
+        "weight": "Up to 8 kg"
+      },
+      {
+        "fareOrCabin": "Business",
+        "allowance": "2 hand luggage pieces",
+        "size": "Max 118 cm total per piece",
+        "weight": "Up to 8 kg total across the Business hand luggage line on the page"
+      }
+    ],
+    "checked": [
+      {
+        "fareOrCabin": "Economy (international)",
+        "allowance": "Piece count according to fare rules",
+        "weight": "Up to 23 kg per piece",
+        "size": "Max 158 cm total"
+      },
+      {
+        "fareOrCabin": "Business (international)",
+        "allowance": "2 pieces",
+        "weight": "Up to 32 kg per piece",
+        "size": "Max 158 cm total"
+      },
+      {
+        "fareOrCabin": "Domestic Egypt Economy / Business",
+        "allowance": "1 piece",
+        "weight": "Economy 23 kg; Business 32 kg"
+      }
+    ],
+    "sources": [
+      {
+        "label": "EGYPTAIR baggage allowance",
+        "url": "https://www.egyptair.com/en/fly/baggage/pages/baggage-allowance.aspx",
+        "note": "International and domestic tables."
+      }
+    ],
+    "lastChecked": "2026-12-31",
+    "lastCheckedLabel": "31 December 2026"
+  }
+]

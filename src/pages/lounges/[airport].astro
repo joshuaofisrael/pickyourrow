@@ -1,0 +1,104 @@
+---
+import Byline from '../../components/Byline.astro';
+import CompareBox from '../../components/CompareBox.astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import lounges from '../../data/lounges.json';
+import { PUBLISHER } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return lounges.map((a) => ({ params: { airport: a.slug } }));
+}
+
+const { airport: slug } = Astro.params;
+const airport = lounges.find((a) => a.slug === slug)!;
+const pagePath = `/lounges/${airport.slug}/`;
+const title = `${airport.iata} airport lounges`;
+const description = `${airport.name} lounge locations and access rules from official lounge pages, checked ${airport.lastCheckedLabel}.`;
+
+if (/[–—]/.test(title) || /[–—]/.test(description)) {
+  throw new Error('Lounge title or description contains an em or en dash');
+}
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: airport.lastChecked,
+    dateModified: airport.lastChecked,
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pickyourrow.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Lounges', item: 'https://pickyourrow.com/lounges/' },
+      { '@type': 'ListItem', position: 3, name: airport.iata, item: `https://pickyourrow.com${pagePath}` },
+    ],
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb">
+      <a href="/">Home</a> / <a href="/lounges/">Lounges</a> / {airport.iata}
+    </nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date={airport.lastChecked} dateLabel={airport.lastCheckedLabel} />
+    <p class="lede">{airport.summary}</p>
+    <p class="muted">{airport.city}, {airport.country} · {airport.name}</p>
+
+    <h2>Lounges</h2>
+    {airport.lounges.map((lounge) => (
+      <section style="margin-bottom:1.5rem">
+        <h3>{lounge.name}</h3>
+        <p><strong>Location:</strong> {lounge.location}</p>
+        <p><strong>Access rules (from official pages):</strong></p>
+        <ul>
+          {lounge.access.map((a) => (
+            <li>{a.rule}</li>
+          ))}
+        </ul>
+        {lounge.notes && <p class="muted">{lounge.notes}</p>}
+        {lounge.sourceUrl && (
+          <p>
+            <a href={lounge.sourceUrl} rel="noopener noreferrer">Official lounge source</a>
+          </p>
+        )}
+      </section>
+    ))}
+
+    <aside class="cite-box" aria-label="Cite this page">
+      <h2>Cite this</h2>
+      <p>
+        Pick Your Row editorial team, {airport.iata} airport lounges, pickyourrow.com, checked {airport.lastCheckedLabel}.
+        Quote the airline or airport page named in Sources for the rule you use.
+      </p>
+    </aside>
+
+    <h2>Sources and references</h2>
+    <ol class="sources">
+      {airport.sources.map((s) => (
+        <li>
+          <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+          {s.note ? `. ${s.note}` : '.'} Checked {airport.lastCheckedLabel}.
+        </li>
+      ))}
+    </ol>
+
+    <CompareBox
+      heading="Related"
+      intro="Pair lounge access with baggage fees and a seat map for the same trip."
+      links={[
+        { href: '/lounges/', label: 'All lounge guides' },
+        { href: '/baggage/', label: 'Baggage finder' },
+        { href: '/airlines/', label: 'Airline seat maps' },
+        { href: '/trains/', label: 'Train seat maps' },
+      ]}
+    />
+  </div>
+</BaseLayout>

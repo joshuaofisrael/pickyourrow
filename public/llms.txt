@@ -1,6 +1,6 @@
 # Pick Your Row
 
-> Pick Your Row (pickyourrow.com) publishes original, illustrative airline seat maps and editorial best seat picks for 188 typical cabin configurations across 56 airlines and 33 aircraft types, plus 74 evergreen guides on choosing a seat. The maps are drawn from publicly known typical cabin facts, are not scraped from airlines or other seat map sites, and can differ from the aircraft on a given flight, so always confirm seats with the airline. Pick Your Row is not affiliated with, endorsed by, or sponsored by any airline.
+> Pick Your Row (pickyourrow.com) publishes original, illustrative airline seat maps and editorial best seat picks for 188 typical cabin configurations across 56 airlines and 33 aircraft types, plus 74 evergreen guides on choosing a seat, an airline baggage allowance finder, an airport lounge guide for major hubs, and a separate train seat map section for Amtrak, Eurostar and European high-speed coaches. The maps are drawn from publicly known typical cabin facts, are not scraped from airlines or other seat map sites, and can differ from the aircraft on a given flight, so always confirm seats with the airline. Pick Your Row is not affiliated with, endorsed by, or sponsored by any airline.
 
 Ownership, governing law and legal contact details are on the Terms page: https://pickyourrow.com/terms/
 
@@ -15,6 +15,9 @@ Seat scores and picks are editorial opinions for planning, not guarantees and no
 - [Guides](https://pickyourrow.com/guides/): Index of evergreen seat selection guides with cited sources.
 - [Methodology and sources](https://pickyourrow.com/methodology/): How the schematics and editorial seat scores are made, with citations to FAA, DOT, EU, IATA, ICAO and other public sources.
 - [Seat pitch and width table](https://pickyourrow.com/data/seat-pitch-and-width/): Pitch and width copied from airline pages, with a source link on every row and a CSV download.
+- [Baggage allowance finder](https://pickyourrow.com/baggage/): Carry on and checked bag limits and fees by airline and fare class, each page with an official source link and last-checked date.
+- [Airport lounge guide](https://pickyourrow.com/lounges/): Lounge locations by terminal at major hubs, with access rules (card, status, ticket class) from official lounge and airport pages.
+- [Train seat maps](https://pickyourrow.com/trains/): Separate section with illustrative coach seat maps for Amtrak, Eurostar, SNCF TGV and Deutsche Bahn ICE, in the same schematic format as the airline maps.
 
 ## Top guides
 

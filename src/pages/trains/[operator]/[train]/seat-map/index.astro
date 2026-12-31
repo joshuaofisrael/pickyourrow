@@ -1,0 +1,179 @@
+---
+import Byline from '../../../../../components/Byline.astro';
+import CompareBox from '../../../../../components/CompareBox.astro';
+import SeatMap from '../../../../../components/SeatMap.astro';
+import BaseLayout from '../../../../../layouts/BaseLayout.astro';
+import operators from '../../../../../data/train-operators.json';
+import trains from '../../../../../data/trains.json';
+import type { AircraftConfig } from '../../../../../data/types';
+import { PUBLISHER } from '../../../../../lib/schema';
+import { layoutString } from '../../../../../data';
+
+export function getStaticPaths() {
+  return trains.map((t) => ({
+    params: {
+      operator: t.operatorSlug,
+      train: t.slug.replace(new RegExp(`^${t.operatorSlug}-`), ''),
+    },
+  }));
+}
+
+const { operator: opSlug, train: trainParam } = Astro.params;
+const operator = operators.find((op) => op.slug === opSlug)!;
+const config = trains.find(
+  (t) => t.operatorSlug === opSlug && t.slug.replace(new RegExp(`^${t.operatorSlug}-`), '') === trainParam,
+)!;
+
+const aircraftConfig: AircraftConfig = {
+  slug: config.slug,
+  airlineSlug: config.operatorSlug,
+  aircraftType: config.aircraftType,
+  aircraftFamily: config.aircraftFamily,
+  name: config.name,
+  configNote: config.configNote,
+  totalSeatsApprox: config.totalSeatsApprox,
+  cabins: config.cabins as AircraftConfig['cabins'],
+  exitRows: config.exitRows,
+  facilities: config.facilities as AircraftConfig['facilities'],
+  notes: config.notes,
+};
+
+const pagePath = `/trains/${operator.slug}/${trainParam}/seat-map/`;
+const title = `${operator.name} ${config.trainType} seat map`;
+const description = `Original illustrative ${operator.name} ${config.trainType} seat map with about ${config.totalSeatsApprox} seats. Not an official operator diagram.`;
+const layout = layoutString(aircraftConfig);
+const cabinSummary = config.cabins.map((c) => c.label).join(', ');
+
+const sibling = trains
+  .filter((t) => t.operatorSlug === opSlug && t.slug !== config.slug)
+  .map((t) => ({
+    href: `/trains/${opSlug}/${t.slug.replace(new RegExp(`^${t.operatorSlug}-`), '')}/seat-map/`,
+    label: t.trainType,
+  }));
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: title,
+    description,
+    url: `https://pickyourrow.com${pagePath}`,
+    datePublished: '2026-12-31',
+    dateModified: '2026-12-31',
+    author: PUBLISHER,
+    publisher: PUBLISHER,
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://pickyourrow.com/' },
+      { '@type': 'ListItem', position: 2, name: 'Trains', item: 'https://pickyourrow.com/trains/' },
+      { '@type': 'ListItem', position: 3, name: operator.name, item: `https://pickyourrow.com/trains/${operator.slug}/` },
+      { '@type': 'ListItem', position: 4, name: config.trainType, item: `https://pickyourrow.com${pagePath}` },
+    ],
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: `Does this replace the ${operator.name} booking seat map?`,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: `No. This is an original illustrative schematic from public layout facts published by ${operator.name}. Pick Your Row is not affiliated with ${operator.name}. Trust the operator booking map if the two disagree.`,
+        },
+      },
+      {
+        '@type': 'Question',
+        name: 'How do I read this coach drawing?',
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: `Rows run along the coach. Seat letters sit in blocks, and gaps between blocks are aisles. On this drawing the layout pattern is ${layout}. Cabins shown: ${cabinSummary}. About ${config.totalSeatsApprox} seats are drawn.`,
+        },
+      },
+    ],
+  },
+];
+---
+<BaseLayout title={title} description={description} canonicalPath={pagePath} jsonLd={jsonLd}>
+  <div class="wrap prose">
+    <nav class="breadcrumb">
+      <a href="/">Home</a> /
+      <a href="/trains/">Trains</a> /
+      <a href={`/trains/${operator.slug}/`}>{operator.name}</a> /
+      {config.trainType}
+    </nav>
+    <h1 class="page-title">{title}</h1>
+    <Byline date="2026-12-31" dateLabel="31 December 2026" />
+    <p class="lede">{description}</p>
+    <p class="note info">{config.configNote}</p>
+
+    <SeatMap config={aircraftConfig} showControls={false} />
+
+    <h2>How to use this map</h2>
+    <p>
+      Read rows along the coach. Letters mark seats in each block; the gap is the aisle. Layout pattern on this drawing: {layout}.
+      Cabins shown: {cabinSummary}. About {config.totalSeatsApprox} seats are drawn.
+    </p>
+    <p>
+      Operator seat numbers on Eurostar, TGV, ICE, and Amtrak booking maps can differ from the letters on this schematic.
+      Use this page for coach shape, then confirm the live seat on the operator site.
+    </p>
+
+    {config.notes.length > 0 && (
+      <>
+        <h2>Notes from official sources</h2>
+        <ul>
+          {config.notes.map((n) => (
+            <li>{n}</li>
+          ))}
+        </ul>
+      </>
+    )}
+
+    <h2>FAQ</h2>
+    <div class="faq-block">
+      <div>
+        <h3>Does this replace the {operator.name} booking seat map?</h3>
+        <p>
+          No. This is an original illustrative schematic from public layout facts published by {operator.name}.
+          Pick Your Row is not affiliated with {operator.name}. Trust the operator booking map if the two disagree.
+        </p>
+      </div>
+      <div>
+        <h3>How do I read this coach drawing?</h3>
+        <p>
+          Rows run along the coach. Seat letters sit in blocks, and gaps between blocks are aisles.
+          On this drawing the layout pattern is {layout}. Cabins shown: {cabinSummary}. About {config.totalSeatsApprox} seats are drawn.
+        </p>
+      </div>
+    </div>
+
+    {operator.sources && operator.sources.length > 0 && (
+      <>
+        <h2>Sources and references</h2>
+        <ol class="sources">
+          {operator.sources.map((s) => (
+            <li>
+              <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+              {s.note ? `. ${s.note}` : ''}
+            </li>
+          ))}
+        </ol>
+      </>
+    )}
+
+    <CompareBox
+      heading="More coaches"
+      intro="Stay with this operator or switch to airline cabins."
+      links={[
+        { href: `/trains/${operator.slug}/`, label: `${operator.name} hub` },
+        ...sibling.slice(0, 3).map((s) => ({ href: s.href, label: s.label })),
+        { href: '/trains/', label: 'All trains' },
+        { href: '/airlines/', label: 'Airline seat maps' },
+      ]}
+    />
+  </div>
+</BaseLayout>
