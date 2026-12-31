@@ -541,6 +541,12 @@ const peerAirlines = airlines
         </p>
       </section>
     )}
+    {airline.seatSelectionNote && (
+      <section class="prose" aria-labelledby="seat-selection-works">
+        <h2 id="seat-selection-works">How seat selection works on {airline.name}</h2>
+        <p>{airline.seatSelectionNote}</p>
+      </section>
+    )}
     {airline.sources && airline.sources.length > 0 && (
       <section aria-labelledby="hub-sources" class="hub-sources">
         <h2 id="hub-sources">Sources and references</h2>
@@ -557,6 +563,13 @@ const peerAirlines = airlines
           ))}
         </ol>
       </section>
+    )}
+    {airline.slug === 'air-france' && (
+      <p class="note">
+        Air France flies two different Airbus A350-900 cabins with different seat counts.
+        See the <a href="/airlines/air-france/a350-900/seat-map/">Air France A350-900 seat map by cabin and configuration</a>{' '}
+        for the 292 seat and 324 seat breakdown and official sources, rather than this fleet wide overview.
+      </p>
     )}
     <p class="answer-block">
       {answerParts.map((part) => (part.href ? <a href={part.href}>{part.text}</a> : part.text))}
