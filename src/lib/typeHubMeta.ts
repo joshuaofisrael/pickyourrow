@@ -63,7 +63,8 @@ export function typeHubTitle(entry: TypeHubEntry): string {
   const count = entry.configs.length;
   const { min, max } = seatBounds(entry);
   if (entry.typeSlug === '737-max-7') {
-    return 'Boeing 737 MAX 7 seat map: Southwest, 150 seats';
+    // CTR title for type comparison intent; Southwest row advice lives on the seat map page.
+    return 'Boeing 737 MAX 7 Seating Layout Compared by Airline';
   }
 
   const short = shortAircraftType(entry.label);
@@ -92,7 +93,7 @@ export function typeHubTitle(entry: TypeHubEntry): string {
 
 export function typeHubDescription(entry: TypeHubEntry): string {
   if (entry.typeSlug === '737-max-7') {
-    return 'Boeing 737 MAX 7 seat map for the Southwest layout. Southwest lists 150 seats. Open the seating chart, then confirm the live map on your booking.';
+    return 'Compare Boeing 737 MAX 7 seating by airline. Southwest lists 150 seats in one cabin. Use this type page to compare; open the Southwest seating chart for rows.';
   }
   const count = entry.configs.length;
   const mapWord = count === 1 ? 'seat map' : 'seat maps';
@@ -155,14 +156,14 @@ export function typeHubDescription(entry: TypeHubEntry): string {
 }
 
 export function typeHubHeading(entry: TypeHubEntry): string {
-  if (entry.typeSlug === '737-max-7') return 'Boeing 737 MAX 7 seat map and seating plan';
+  if (entry.typeSlug === '737-max-7') return 'Boeing 737 MAX 7 seating layout compared by airline';
   const mapWord = entry.configs.length === 1 ? 'seat map' : 'seat maps';
   return `${entry.label} ${mapWord} and seating plan`;
 }
 
 export function typeHubIntro(entry: TypeHubEntry): string {
   if (entry.typeSlug === '737-max-7') {
-    return 'Southwest lists 150 seats on the Boeing 737 MAX 7, in one cabin with three seats on each side of the aisle. Seat 7A has no window. Open the Southwest seat map below. The drawing on this site is illustrative, so confirm the live map with Southwest.';
+    return 'This page compares Boeing 737 MAX 7 seating across airlines. Southwest is the only carrier drawn here so far, and Southwest lists 150 seats in one cabin with three seats on each side of the aisle. Seat 7A has no window. For the row by row schematic and editorial picks, open the Southwest 737 MAX 7 seat map instead of staying on this type comparison.';
   }
   const count = entry.configs.length;
   const seats = seatPhrase(entry);
@@ -186,7 +187,7 @@ export function typeHubAnalysis(entry: TypeHubEntry, airlines: Airline[]): strin
   });
   const { min, max } = seatBounds(entry);
   if (entry.typeSlug === '737-max-7') {
-    return 'Southwest Airlines is the only Boeing 737 MAX 7 layout drawn here. Southwest lists that aircraft at 150 seats. The table still shows the older planning figure stored on the drawing.';
+    return 'Southwest Airlines is the only Boeing 737 MAX 7 layout drawn here. Southwest lists that aircraft at 150 seats on its airplane seat specifications page. The comparison table still shows the older planning figure stored on the drawing (138), while the drawing itself has 24 rows of six (144). Use Southwest\'s published 150 when you compare aircraft, and use the Southwest seat map page when you need row numbers.';
   }
   if (rows.length === 1) {
     return `${rows[0].name} is the only ${entry.label} layout drawn here, with about ${min} seats.`;
@@ -243,17 +244,32 @@ export function assertTypeHubMeta(entries: TypeHubEntry[], airlines: Airline[]):
     if (title.length > TITLE_LIMIT) {
       throw new Error(`Type hub title is ${title.length} characters (${entry.typeSlug}): ${title}`);
     }
-    if (!title.includes('seat map')) {
+    const isMax7Compare = entry.typeSlug === '737-max-7';
+    if (!isMax7Compare && !title.includes('seat map')) {
       throw new Error(`Type hub title does not mention a seat map (${entry.typeSlug}): ${title}`);
     }
-    if (!heading.includes('seat map') || !heading.includes('seating plan')) {
+    if (isMax7Compare) {
+      if (!/seating layout/i.test(title) || !/compared by airline/i.test(title)) {
+        throw new Error(`MAX 7 type hub title must stay the seating layout comparison phrasing: ${title}`);
+      }
+      if (!/seating layout/i.test(heading) || !/compared by airline/i.test(heading)) {
+        throw new Error(`MAX 7 type hub H1 must stay the seating layout comparison phrasing: ${heading}`);
+      }
+    } else if (!heading.includes('seat map') || !heading.includes('seating plan')) {
       throw new Error(`Type hub H1 is missing seat map or seating plan (${entry.typeSlug}): ${heading}`);
     }
     if (description.length < DESC_MIN || description.length > DESC_MAX) {
       throw new Error(`Type hub description is ${description.length} characters (${entry.typeSlug}): ${description}`);
     }
-    if (!description.includes('seat layout') && !description.includes('seating chart')) {
+    if (
+      !isMax7Compare &&
+      !description.includes('seat layout') &&
+      !description.includes('seating chart')
+    ) {
       throw new Error(`Type hub description lacks seat layout or seating chart (${entry.typeSlug})`);
+    }
+    if (isMax7Compare && !/seat map|seating|150 seats/i.test(description)) {
+      throw new Error(`MAX 7 type hub description lacks seating answer (${entry.typeSlug})`);
     }
 
     const previousTitle = seenTitles.get(title);

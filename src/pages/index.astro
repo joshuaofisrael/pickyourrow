@@ -20,16 +20,16 @@ const latestNews = [...news].sort((a, b) => b.datePublished.localeCompare(a.date
 const inventoryLine = `${airlines.length} airlines, ${aircraftConfigs.length} aircraft configs, ${guides.length} guides`;
 
 const featuredGuideSlugs = [
+  'same-aircraft-different-seat-counts',
   'best-seats-on-a-737-max-for-sleep',
   'how-to-pick-an-exit-row',
   'window-or-aisle-on-a-long-haul-flight',
-  'best-seats-for-families-with-infants',
-  'premium-economy-or-extra-legroom',
-  'where-to-sit-on-a-787-overnight',
+  'how-to-verify-your-aircraft-type',
   'southwest-assigned-seating-guide',
   'seat-map-glossary',
   'how-to-read-a-seat-map',
-  'how-to-verify-your-aircraft-type',
+  'best-seats-for-families-with-infants',
+  'premium-economy-or-extra-legroom',
 ];
 const featuredGuides = [
   ...featuredGuideSlugs.map((s) => guides.find((g) => g.slug === s)).filter(Boolean),
@@ -42,11 +42,12 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
     mainEntity: [
+    { '@type': 'Question', name: "What is an airplane seating arrangement?", acceptedAnswer: { '@type': 'Answer', text: "It is the cabin layout for one airline configuration: seats across each row, aisle placement, exit rows, and cabin breaks. The same aircraft type can still use more than one seat count, so match the published total before you reuse a row number." } },
     { '@type': 'Question', name: "Are Pick Your Row seat maps official airline maps?", acceptedAnswer: { '@type': 'Answer', text: "No. They are original illustrative schematics drawn from public layout facts. Always confirm your seat on the airline's own seat map before you fly." } },
     { '@type': 'Question', name: "How do I know which aircraft my flight uses?", acceptedAnswer: { '@type': 'Answer', text: "Check the aircraft type in your booking or the airline app, then open the matching map here. Our guide on verifying your aircraft type walks through it." } },
     { '@type': 'Question', name: "Which seats are usually best on a short flight?", acceptedAnswer: { '@type': 'Answer', text: "An aisle near the front saves time at the gate, while an exit row gives extra legroom if you meet the rules. Seats beside lavatories and the last row are usually the ones to avoid." } },
     { '@type': 'Question', name: "Do exit row seats recline?", acceptedAnswer: { '@type': 'Answer', text: "Often the rear exit row reclines and the row directly in front of an exit does not. See our exit row recline guide for the details." } },
-    { '@type': 'Question', name: "Does Southwest still have open seating?", acceptedAnswer: { '@type': 'Answer', text: "No. Southwest moved to assigned seats on flights from 27 Jan 2026, so you choose or are given a seat rather than picking one at boarding." } },
+    { '@type': 'Question', name: "Does Southwest still have open seating?", acceptedAnswer: { '@type': 'Answer', text: "No. Southwest moved to assigned seats on flights from 27 January 2026, so you choose or are given a seat rather than picking one at boarding." } },
     { '@type': 'Question', name: "Is Pick Your Row free to use?", acceptedAnswer: { '@type': 'Answer', text: "Yes. Every seat map and guide is free to read." } }
     ],
   },
@@ -109,6 +110,31 @@ const jsonLd = [
         <span><a href="/about/">About</a> Pick Your Row · <a href="/contact/">Contact</a></span>
       </div>
     </div>
+  </section>
+
+  <section class="wrap" style="margin-bottom:2rem" aria-labelledby="seating-arrangements">
+    <h2 id="seating-arrangements">Airplane seating arrangements, explained</h2>
+    <p class="lede">
+      An airplane seating arrangement is the cabin layout for one airline configuration: how many seats across each row, where the aisles sit, which rows are exits, and how cabins break from front to back.
+      The same aircraft type can still hide two different seat counts, so match the published total before you reuse a row number.
+      Start with a verified schematic, then confirm the live map with the airline.
+    </p>
+    <p>
+      Narrowbodies on this site are usually six across with one aisle, as on the
+      <a href="/airlines/southwest/737-max-7/seat-map/">Southwest Boeing 737 MAX 7 seat map</a>
+      and the <a href="/aircraft/737-max-7/">Boeing 737 MAX 7 seating layout compared by airline</a> page.
+      Twin aisle widebodies change the letter map: see the
+      <a href="/airlines/air-france/a350-900/seat-map/">Air France A350 900 seat map</a>
+      for a cabin that seats either 292 or 324, and the
+      <a href="/guides/same-aircraft-different-seat-counts/">same aircraft different seat counts guide</a>
+      for how to tell which one you have.
+      For a short fleet overview, open the <a href="/airlines/delta/">Delta seat maps</a> or the <a href="/airlines/american/">American Airlines seat maps</a>, then drill into the aircraft that matches your ticket.
+    </p>
+    <p class="muted">
+      Seat charts here are original illustrative schematics, not official airline diagrams. Use
+      <a href="/guides/how-to-read-a-seat-map/">how to read a seat map</a> and
+      <a href="/guides/how-to-verify-your-aircraft-type/">how to verify your aircraft type</a> before you pay for a row.
+    </p>
   </section>
 
   <section class="wrap" style="margin-bottom:2rem">
@@ -229,13 +255,14 @@ const jsonLd = [
   </section>
   <section class="wrap" aria-labelledby="home-faq" style="margin-top:2rem">
     <h2 id="home-faq">Seat selection FAQ</h2>
+    <details><summary>What is an airplane seating arrangement?</summary><p>It is the cabin layout for one airline configuration: seats across each row, aisle placement, exit rows, and cabin breaks. The same aircraft type can still use more than one seat count, so match the published total before you reuse a row number.</p></details>
     <details><summary>Are Pick Your Row seat maps official airline maps?</summary><p>No. They are original illustrative schematics drawn from public layout facts. Always confirm your seat on the airline's own seat map before you fly.</p></details>
     <details><summary>How do I know which aircraft my flight uses?</summary><p>Check the aircraft type in your booking or the airline app, then open the matching map here. Our guide on verifying your aircraft type walks through it.</p></details>
     <details><summary>Which seats are usually best on a short flight?</summary><p>An aisle near the front saves time at the gate, while an exit row gives extra legroom if you meet the rules. Seats beside lavatories and the last row are usually the ones to avoid.</p></details>
     <details><summary>Do exit row seats recline?</summary><p>Often the rear exit row reclines and the row directly in front of an exit does not. See our exit row recline guide for the details.</p></details>
-    <details><summary>Does Southwest still have open seating?</summary><p>No. Southwest moved to assigned seats on flights from 27 Jan 2026, so you choose or are given a seat rather than picking one at boarding.</p></details>
+    <details><summary>Does Southwest still have open seating?</summary><p>No. Southwest moved to assigned seats on flights from 27 January 2026, so you choose or are given a seat rather than picking one at boarding.</p></details>
     <details><summary>Is Pick Your Row free to use?</summary><p>Yes. Every seat map and guide is free to read.</p></details>
-    <p><a href="/guides/how-to-verify-your-aircraft-type/">Verify your aircraft</a> · <a href="/guides/do-exit-row-seats-recline/">Exit row recline</a> · <a href="/guides/southwest-assigned-seating-guide/">Southwest assigned seating</a> · <a href="/guides/ryanair-737-8200-seats/">Ryanair 737 8200</a></p>
+    <p><a href="/guides/same-aircraft-different-seat-counts/">Same aircraft different seat counts</a> · <a href="/guides/how-to-verify-your-aircraft-type/">Verify your aircraft</a> · <a href="/guides/do-exit-row-seats-recline/">Exit row recline</a> · <a href="/guides/southwest-assigned-seating-guide/">Southwest assigned seating</a></p>
   </section>
 </BaseLayout>
 

@@ -5618,29 +5618,57 @@
         "label": "Air France: new A350 cabin standard",
         "url": "https://corporate.airfrance.com/en/news/air-frances-new-standard-travel-coming-soon-airbus-a350",
         "note": "Air France press release naming the 292 seat Airbus A350-900 configuration: 48 Business, 32 Premium Economy, 212 Economy, starting July 2023.",
-        "checked": "30 December 2026"
+        "checked": "31 December 2026"
       },
       {
         "label": "Air France: A350-900 aircraft page",
         "url": "https://wwws.airfrance.fr/en/information/prepare/nos-avions/a350-nouvelles-cabines",
         "note": "Current Air France aircraft page describing the new A350-900 cabin introduced since July 2023.",
-        "checked": "30 December 2026"
+        "checked": "31 December 2026"
       },
       {
         "label": "Air France: twentieth A350-900 delivery (Angers)",
         "url": "https://corporate.airfrance.com/en/press-releases/air-france-continues-modernize-its-fleet-and-takes-delivery-angers-its-twentieth",
         "note": "Air France press release naming the earlier 324 seat Airbus A350-900 configuration: 34 Business, 24 Premium Economy, 266 Economy.",
-        "checked": "30 December 2026"
+        "checked": "31 December 2026"
       }
     ],
     "configComparison": {
-      "caption": "Air France A350-900 cabins by configuration, from Air France's own figures (checked 30 December 2026)",
-      "columns": ["Cabin", "292 seat configuration (since July 2023)", "324 seat configuration (deliveries through Nov 2022)"],
+      "caption": "Air France A350-900 cabins by configuration, from Air France's own figures (checked 31 December 2026)",
+      "columns": [
+        "Cabin",
+        "292 seat configuration (since July 2023)",
+        "324 seat configuration (deliveries through Nov 2022)"
+      ],
       "rows": [
-        { "label": "Business", "values": ["48", "34"] },
-        { "label": "Premium Economy", "values": ["32", "24"] },
-        { "label": "Economy", "values": ["212", "266"] },
-        { "label": "Total seats", "values": ["292", "324"] }
+        {
+          "label": "Business",
+          "values": [
+            "48",
+            "34"
+          ]
+        },
+        {
+          "label": "Premium Economy",
+          "values": [
+            "32",
+            "24"
+          ]
+        },
+        {
+          "label": "Economy",
+          "values": [
+            "212",
+            "266"
+          ]
+        },
+        {
+          "label": "Total seats",
+          "values": [
+            "292",
+            "324"
+          ]
+        }
       ]
     }
   },
@@ -24062,32 +24090,76 @@
       "Illustrative denser short haul MAX 7 single cabin. Southwest assigned seating from 27 Jan 2026 means you choose rows at booking or check in.",
       "Overwing exits remain the usual extra space conversation on Southwest 737 family jets."
     ],
-    "citableAnswer": "Southwest lists the Boeing 737 MAX 7 at 150 seats in one economy cabin, six across, with Extra Legroom seats up front and at the exit rows, Preferred seats near the front, and Standard seats toward the back. Seat 7A has no window. These figures come from Southwest's own airplane seat specifications page, not from this schematic, so use them ahead of this drawing's row numbers.",
+    "citableAnswer": "Southwest lists the Boeing 737 MAX 7 at 150 seats in one economy cabin, six across, with Extra Legroom seats up front and at the exit rows, Preferred seats near the front, and Standard seats toward the back. Seat 7A has no window. These figures come from Southwest's own airplane seat specifications page, not from this schematic, so use them ahead of this drawing's row numbers. For how Southwest's MAX 7 compares with other carriers on this type, open the Boeing 737 MAX 7 seating layout page.",
     "configSources": [
       {
         "label": "Southwest: airplane seat specifications",
         "url": "https://support.southwest.com/helpcenter/article/airplane-specifications",
         "note": "Official Southwest page listing passenger capacity, seat pitch, seat width, armrests, lavatories and window notes by 737 model, including the MAX 7.",
-        "checked": "30 December 2026"
+        "checked": "31 December 2026"
       },
       {
         "label": "Southwest: Assigned vs. Open Seating",
         "url": "https://support.southwest.com/helpcenter/article/assigned-seats",
         "note": "Official Southwest page defining Extra Legroom, Preferred and Standard seat types and how fare and Rapid Rewards tier affect seat choice.",
-        "checked": "30 December 2026"
+        "checked": "31 December 2026"
+      },
+      {
+        "label": "Boeing: delivers first 737-7 to Southwest Airlines",
+        "url": "https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines",
+        "note": "Boeing news release dated 15 December 2026 confirming first 737-7 delivery to Southwest, with Southwest saying revenue service begins in the first quarter of 2027.",
+        "checked": "31 December 2026"
       }
     ],
     "configComparison": {
-      "caption": "What Southwest publishes for the Boeing 737 MAX 7 (checked 30 December 2026)",
-      "columns": ["Southwest figure", "Published value"],
+      "caption": "What Southwest publishes for the Boeing 737 MAX 7 (checked 31 December 2026)",
+      "columns": [
+        "Southwest figure",
+        "Published value"
+      ],
       "rows": [
-        { "label": "Passenger capacity", "values": ["150"] },
-        { "label": "Extra Legroom seat pitch", "values": ["34 inches"] },
-        { "label": "Standard and Preferred seat pitch", "values": ["31 to 32 inches"] },
-        { "label": "Seat width, narrowest to widest", "values": ["15.5 to 17.8 inches"] },
-        { "label": "Movable aisle armrests", "values": ["All rows except the front bulkhead"] },
-        { "label": "Lavatories", "values": ["One forward and two rear"] },
-        { "label": "Window note", "values": ["Seat 7A has no window"] }
+        {
+          "label": "Passenger capacity",
+          "values": [
+            "150"
+          ]
+        },
+        {
+          "label": "Extra Legroom seat pitch",
+          "values": [
+            "34 inches"
+          ]
+        },
+        {
+          "label": "Standard and Preferred seat pitch",
+          "values": [
+            "31 to 32 inches"
+          ]
+        },
+        {
+          "label": "Seat width, narrowest to widest",
+          "values": [
+            "15.5 to 17.8 inches"
+          ]
+        },
+        {
+          "label": "Movable aisle armrests",
+          "values": [
+            "All rows except the front bulkhead"
+          ]
+        },
+        {
+          "label": "Lavatories",
+          "values": [
+            "One forward and two rear"
+          ]
+        },
+        {
+          "label": "Window note",
+          "values": [
+            "Seat 7A has no window"
+          ]
+        }
       ]
     }
   }

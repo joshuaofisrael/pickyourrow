@@ -246,8 +246,14 @@ const compareLinks = [
     {officialSource && (
       <p class="note">
         Seat count and cabin figures above come from the <a href={officialSource.url} rel="noopener noreferrer">{officialSource.label}</a>.
-        Also open the <a href={typeHubHref}>{config.aircraftType} seat maps</a>
+        Also open the <a href={typeHubHref}>{config.slug === 'southwest-737-max-7' ? 'Boeing 737 MAX 7 seating layout compared by airline' : `${config.aircraftType} seat maps`}</a>
         and the <a href={`/airlines/${airline.slug}/`}>{airline.name} seat maps</a>.
+      </p>
+    )}
+    {config.slug === 'southwest-737-max-7' && (
+      <p class="note info">
+        This page is the Southwest row drawing and editorial picks. For how the MAX 7 compares as an aircraft type, including Southwest's published 150 seat figure against the rest of the Southwest 737 fleet, use the
+        <a href={typeHubHref}> Boeing 737 MAX 7 seating layout compared by airline</a> page.
       </p>
     )}
     <p class="note">{softenProseDashes(config.configNote)}</p>

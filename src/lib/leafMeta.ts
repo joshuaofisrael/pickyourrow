@@ -42,11 +42,12 @@ const LEAF_OVERRIDES: Record<
   { title: string; description: string; heading: string; lede: string; sourceLabel: string; sourceUrl: string }
 > = {
   'southwest-737-max-7': {
-    title: 'Southwest Boeing 737 MAX 7 seat map, 150 seats',
+    // Front load Boeing for the GSC query "boeing 737 max 7 seat map" (pos ~14.8).
+    title: 'Boeing 737 MAX 7 Southwest Seat Map, 150 Seats',
     description:
-      'Southwest Boeing 737 MAX 7 seat map. Southwest lists 150 seats and a 3-3 cabin, and seat 7A has no window. Open the seating chart, then confirm your flight.',
-    heading: 'Southwest Boeing 737 MAX 7 seat map',
-    lede: 'Southwest lists 150 seats on the Boeing 737 MAX 7, in one cabin with three seats on each side of the aisle. Seat 7A has no window. This drawing is an illustrative schematic, so confirm the live map on your booking.',
+      'Boeing 737 MAX 7 seat map for Southwest. Southwest lists 150 seats, six across, and seat 7A has no window. Open the seating chart, then confirm your flight.',
+    heading: 'Boeing 737 MAX 7 Southwest seat map',
+    lede: 'Southwest lists the Boeing 737 MAX 7 at 150 seats in one economy cabin, six across, with Extra Legroom seats up front and at the exit rows, Preferred seats near the front, and Standard seats toward the back. Seat 7A has no window. These figures come from Southwest airplane seat specifications, checked 31 December 2026. This page is the Southwest row drawing; the airline comparison lives on the Boeing 737 MAX 7 seating layout page.',
     sourceLabel: 'Southwest airplane seat specifications',
     sourceUrl: 'https://support.southwest.com/helpcenter/article/airplane-specifications',
   },

@@ -1,11 +1,15 @@
 ---
 import Photo from '../../components/Photo.astro';
+import Byline from '../../components/Byline.astro';
+import RelatedReads from '../../components/RelatedReads.astro';
+import CompareBox from '../../components/CompareBox.astro';
 import { photoForText, pickPhoto, photoForAircraft } from '../../lib/photos';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { airlines, getUniqueAircraftTypes, layoutString } from '../../data';
 import { shortAircraftType } from '../../lib/leafMeta';
 import { aircraftUrlParam } from '../../lib/resolve';
 import { breadcrumbItemList } from '../../lib/schema';
+import guides from '../../data/guides.json';
 import {
   CABIN_COUNT_NOTE,
   assertTypeHubMeta,
@@ -203,6 +207,40 @@ assertNoDash('Analysis', analysis);
 assertNoDash('Caption', caption);
 assertNoDash('Cabin count note', CABIN_COUNT_NOTE);
 
+const isMax7 = entry.typeSlug === '737-max-7';
+const max7SeatMap = '/airlines/southwest/737-max-7/seat-map/';
+const max7Best = '/best-seats/southwest/737-max-7/';
+const relatedGuideSlugs = isMax7
+  ? [
+      'best-seats-on-a-737-max-for-sleep',
+      'southwest-assigned-seating-guide',
+      'how-to-verify-your-aircraft-type',
+      'same-aircraft-different-seat-counts',
+    ]
+  : ['how-to-verify-your-aircraft-type', 'seat-map-glossary', 'how-to-read-a-seat-map', 'exit-row-tips'];
+const relatedItems = relatedGuideSlugs
+  .map((slug) => guides.find((guide) => guide.slug === slug))
+  .filter((guide): guide is (typeof guides)[number] => Boolean(guide))
+  .map((guide) => ({
+    href: `/guides/${guide.slug}/`,
+    title: guide.title,
+    description: guide.description,
+    photo: photoForText(guide.title, guide.slug),
+  }));
+const compareLinks = isMax7
+  ? [
+      { href: max7SeatMap, label: 'Southwest 737 MAX 7 seat map' },
+      { href: max7Best, label: 'Southwest 737 MAX 7 best seats' },
+      { href: '/airlines/southwest/', label: 'All Southwest seat maps' },
+      { href: '/aircraft/737-max-8/', label: 'Boeing 737 MAX 8 type page' },
+      { href: '/aircraft/', label: 'Aircraft index' },
+    ]
+  : [
+      { href: exampleSeatMap, label: `${example.airline.name} ${entry.label} seat map` },
+      { href: '/aircraft/', label: 'Aircraft index' },
+      { href: '/airlines/', label: 'Airlines directory' },
+    ];
+
 const jsonLd = [
   ...breadcrumbItemList({
     crumbs: [
@@ -243,15 +281,16 @@ const jsonLd = [
   <div class="wrap">
     <nav class="breadcrumb"><a href="/">Home</a> / <a href="/aircraft/">Aircraft</a> / {entry.label}</nav>
     <h1 class="page-title">{heading}</h1>
+    <Byline />
     <Photo name={photoForAircraft(heading)} variant="banner" />
     <p class="lede">
       {intro}
-      {entry.typeSlug === '737-max-7' && (
+      {isMax7 && (
         <>
           {' '}
-          Southwest figures are from the <a href="https://support.southwest.com/helpcenter/article/airplane-specifications" rel="noopener noreferrer">Southwest airplane seat specifications</a>.
-          Open the <a href="/airlines/southwest/737-max-7/seat-map/">Southwest Boeing 737 MAX 7 seat map</a>
-          or the <a href="/airlines/southwest/">Southwest Airlines seat map</a>.
+          Southwest figures are from the <a href="https://support.southwest.com/helpcenter/article/airplane-specifications" rel="noopener noreferrer">Southwest airplane seat specifications</a>, checked 31 December 2026.
+          Open the <a href={max7SeatMap}>Southwest Boeing 737 MAX 7 seat map</a>
+          or the <a href="/airlines/southwest/">Southwest Airlines seat map hub</a>.
         </>
       )}
       Confirm the aircraft and the live seat map with your carrier before you pay for a row.
@@ -320,6 +359,84 @@ const jsonLd = [
       })}
     </div>
 
+    {isMax7 && (
+      <section class="prose sourced-cabin-notes" id="max-7-southwest-published-facts">
+        <h2>Southwest published 737 MAX 7 figures</h2>
+        <p>
+          This type page answers how airlines configure the Boeing 737 MAX 7. The matching
+          <a href={max7SeatMap}> Southwest 737 MAX 7 seat map</a> answers which rows to pick on the drawing.
+          Keep the two pages separate: one is the airline comparison, the other is the cabin schematic.
+        </p>
+        <p>
+          Southwest is the launch customer for the Boeing 737 MAX 7, and it is the only airline whose MAX 7 cabin we draw.
+          Southwest's <a href="https://support.southwest.com/helpcenter/article/airplane-specifications" rel="noopener noreferrer">airplane seat specifications</a> list the MAX 7 at 150 seats, with Extra Legroom pitch of 34 inches and Standard or Preferred pitch of 31 to 32 inches.
+          Our drawing shows 24 rows of six, or 144 seats, and the table on this page still carries an older planning figure of 138. Use 150 when you compare aircraft.
+        </p>
+        <p>
+          The same Southwest page compares the MAX 7 with the rest of the fleet. The 737 700 has 137 seats, one forward lavatory and one rear lavatory.
+          The MAX 7, 737 800 and MAX 8 have one forward lavatory and two rear lavatories.
+          Southwest lists seat 7A on the MAX 7 as having no window, which is worth knowing before you pay for a window seat in that row.
+        </p>
+        <div class="table-scroll">
+          <table class="seats">
+            <caption>Southwest published narrowbody capacities (checked 31 December 2026)</caption>
+            <thead>
+              <tr>
+                <th scope="col">Southwest aircraft</th>
+                <th scope="col">Passenger capacity</th>
+                <th scope="col">Lavatories</th>
+                <th scope="col">Window notes published by Southwest</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Boeing 737 700</td>
+                <td>137</td>
+                <td>One forward and one rear</td>
+                <td>7A and 7F: limited window visibility</td>
+              </tr>
+              <tr>
+                <td>Boeing 737 MAX 7</td>
+                <td>150</td>
+                <td>One forward and two rear</td>
+                <td>7A: no window</td>
+              </tr>
+              <tr>
+                <td>Boeing 737 800</td>
+                <td>175</td>
+                <td>One forward and two rear</td>
+                <td>10A: no window; 11A and 11F: limited window visibility</td>
+              </tr>
+              <tr>
+                <td>Boeing 737 MAX 8</td>
+                <td>175</td>
+                <td>One forward and two rear</td>
+                <td>10A: no window; 11A and 11F: limited window visibility</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          Boeing delivered the first 737 7 to Southwest on 15 December 2026, according to
+          <a href="https://boeing.mediaroom.com/2026-12-15-Boeing-delivers-first-737-7-to-Southwest-Airlines" rel="noopener noreferrer"> Boeing's news release</a>.
+          In that release, Southwest said the aircraft would enter revenue service in the first quarter of 2027.
+          For seat advice on the drawing itself, open the <a href={max7SeatMap}>Southwest 737 MAX 7 seat map</a>.
+        </p>
+      </section>
+    )}
+
+    {relatedItems.length > 0 && <RelatedReads heading="Keep reading" items={relatedItems} />}
+
+    <CompareBox
+      heading={isMax7 ? 'Compare another MAX cabin' : 'Check another map'}
+      intro={
+        isMax7
+          ? 'Stay on this type page for the airline comparison, or open the Southwest seat map when you need the row drawing.'
+          : `Open a seat map for ${entry.label}, or browse other aircraft types.`
+      }
+      links={compareLinks}
+    />
+
     <h2>Aircraft type FAQ</h2>
     <div class="prose faq-block">
       {faqs.map((faq) => (
@@ -331,5 +448,7 @@ const jsonLd = [
         </div>
       ))}
     </div>
+
+    {relatedItems.length > 0 && <RelatedReads heading="Related reading" items={relatedItems} />}
   </div>
 </BaseLayout>
