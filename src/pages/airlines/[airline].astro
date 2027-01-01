@@ -540,12 +540,13 @@ const peerAirlines = airlines
         </p>
       </section>
     )}
-    {airline.sources && airline.sources.length > 0 && (
+    {airline.sources && airline.sources.length > 0 ? (
       <section aria-labelledby="hub-sources" class="hub-sources">
         <h2 id="hub-sources">Sources and references</h2>
         <p class="muted">
           Official {airline.name} pages and regulators we check against. Fleet and rule facts are <strong>fact</strong>;
-          our seat scores remain <strong>editorial</strong>. See our <a href="/methodology/">Methodology &amp; sources</a> page.
+          our seat scores remain <strong>editorial</strong>. Figures are not guarantees after the last-checked date in each note.
+          See our <a href="/methodology/">Methodology &amp; sources</a> page.
         </p>
         <ol class="sources">
           {airline.sources.map((s) => (
@@ -555,6 +556,16 @@ const peerAirlines = airlines
             </li>
           ))}
         </ol>
+      </section>
+    ) : (
+      <section aria-labelledby="hub-sources-hold" class="hub-sources">
+        <h2 id="hub-sources-hold">Sources and references</h2>
+        <p role="status">
+          <strong>Provenance hold:</strong> this {airline.name} hub does not yet list a timestamped official airline
+          source URL in our data pack. Schematics stay illustrative only. Fare, baggage, and seat-product claims for
+          this carrier should be confirmed on {airline.name}&apos;s own site. See
+          <a href="/methodology/">Methodology</a> and <a href="/disclaimer/">Disclaimer</a>.
+        </p>
       </section>
     )}
     <p class="answer-block">

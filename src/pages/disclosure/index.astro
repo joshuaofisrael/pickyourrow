@@ -23,11 +23,17 @@ const jsonLd = {
       Transparency first. If you buy or book through a partner link on this site, Pick Your Row may earn a commission.
       That does not change the price you pay.
     </p>
+    <p class="muted">Last updated 1 January 2027.</p>
 
-    <h2>Current status (November 2026)</h2>
+    <h2>Current status (January 2027)</h2>
     <p>
-      The site carries Google AdSense advertising. It has no live affiliate links and no booking buttons.
+      This build has <strong>no live affiliate links</strong> and no booking buttons that earn a commission.
       We do <strong>not</strong> invent affiliate IDs, tracking tokens, or fake “Book now” deep links.
+      Google AdSense is <strong>pending</strong> for this domain: the publisher id remains in
+      <code>ads.txt</code> for inventory readiness, but this build does not load the AdSense script until Accept
+      <em>and</em> an explicit enable flag after Joshua clears the AdSense queue. If the live Cloudflare Pages
+      deployment still injects AdSense without that gate, treat that as live-only drift that must be ported from
+      this branch before further exposure.
     </p>
 
     <h2>What stays independent</h2>
@@ -40,7 +46,7 @@ const jsonLd = {
     <h2>FTC style principles</h2>
     <p>
       When partner links go live, we will label them as affiliate or sponsored where required, keep this disclosure
-      easy to find from the footer, and list active programs here.
+      easy to find from the footer, and list active programs here with the date they started.
     </p>
 
     <h2>Questions</h2>

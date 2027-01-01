@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { LEGAL_FLAGS } from '../lib/legalFlags';
 
 interface Props {
   title: string;
@@ -22,13 +23,16 @@ const {
 const site = 'https://pickyourrow.com';
 const canonical = new URL(canonicalPath, site).toString();
 const fullTitle = title.includes('Pick Your Row') ? title : `${title} · Pick Your Row`;
+const adsEnabled = LEGAL_FLAGS.ADSENSE_ENABLED;
+const adsClient = LEGAL_FLAGS.ADSENSE_CLIENT;
+const consentBoot = `window.__mtmGaId="G-V69JBP9Y09";window.__mtmAdsEnabled=${adsEnabled ? 'true' : 'false'};window.__mtmAdsClient=${JSON.stringify(adsClient)};window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});`;
 ---
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script is:inline>window.__mtmGaId="G-V69JBP9Y09";window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments);};gtag("consent","default",{ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied",analytics_storage:"denied",functionality_storage:"denied",personalization_storage:"denied",security_storage:"granted"});</script>
+    <script is:inline set:html={consentBoot} />
     <script is:inline src="/consent.js" defer></script>
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
@@ -103,7 +107,7 @@ const fullTitle = title.includes('Pick Your Row') ? title : `${title} · Pick Yo
           ·
           <a href="/guides/">Guides</a>
           ·
-          <button type="button" class="consent-link" data-consent-open>Cookie choices</button>
+          <button type="button" class="consent-link" data-consent-open>Cookie settings</button>
         </p>
       </div>
     </footer>

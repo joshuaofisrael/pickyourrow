@@ -32,9 +32,9 @@ const jsonLd = [
     <h1 class="page-title">Privacy Policy</h1>
     <p class="lede">
       This policy explains what personal data pickyourrow.com collects, why, and what you can do about it. The short
-      version: we collect very little, we do not sell your data, and Google sets cookies to show ads.
+      version: we collect very little, we do not sell your data, and nonessential Google tags load only after you Accept.
     </p>
-    <p class="muted">Last updated 28 October 2026.</p>
+    <p class="muted">Last updated 1 January 2027.</p>
 
     <h2>Who is responsible</h2>
     <p>
@@ -65,12 +65,14 @@ const jsonLd = [
     <h3 id="google-analytics">Google Analytics 4</h3>
     <p>
       If you press Accept on our cookie banner, we also use Google Analytics 4, a service from Google, to measure how
-      visitors use the site. The Google Analytics script does not load until you accept. Once you accept, Google
+      visitors use the site. The Google Analytics script does not load until you accept. Consent Mode v2 defaults keep
+      ad_storage, analytics_storage, ad_user_data, and ad_personalization denied until then. Once you accept, Google
       Analytics sets cookies named _ga and _ga_ followed by an ID, which normally last up to two years, and collects
       information such as pages viewed, time on page, referring site, browser and device type and approximate
-      location. We turn off Google signals and ad personalisation for analytics. If you press Reject or make no choice,
-      Google Analytics does not load. You can change your choice at any time with the Cookie choices link in the footer.
-      You can also install the
+      location. We configure page_location without query strings, turn off Google signals, and turn off ad
+      personalisation signals for analytics. If you press Reject, make no choice, withdraw consent with Cookie settings
+      in the footer, or send Global Privacy Control (GPC), Google Analytics does not load and analytics cookies are
+      cleared. You can also install the
       <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Google Analytics opt out browser add on</a>.
       See <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">how Google uses data from sites that use its services</a>.
     </p>
@@ -82,21 +84,36 @@ const jsonLd = [
       <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub privacy statement</a>.
     </p>
 
-    <h2>Advertising</h2>
+    <h2 id="advertising">Advertising</h2>
     <p>
-      This site uses Google AdSense to show ads. Google and its advertising partners use cookies and similar
-      technologies to serve and measure ads, including ads based on your earlier visits to this and other sites. You
-      can learn how Google uses data from sites that use its services, and manage your ad settings, at
+      Google AdSense is pending for pickyourrow.com. This build keeps the publisher id in
+      <a href="/ads.txt">ads.txt</a> but does not load the AdSense script until (1) you Accept on the cookie banner and
+      (2) the site enable flag is turned on after the AdSense queue clears. Personalized AdSense in the EEA, UK, or
+      Switzerland also requires a Google-certified CMP; that CMP is not installed here yet, so if ads are later enabled
+      without a certified CMP they must stay non-personalized in those regions. You can learn how Google uses data from
+      sites that use its services at
       <a href="https://policies.google.com/technologies/ads" rel="noopener">policies.google.com/technologies/ads</a>.
-      Visitors in the European Union and the United Kingdom see a consent choice delivered by Google, and you can
-      change that choice at any time.
+      Note: the live Cloudflare Pages deployment has been observed loading AdSense and gtag before Accept; that
+      live-only behavior is out of date relative to this policy and must be ported from this branch before further
+      exposure.
     </p>
-<h2>Google advertising cookies and your choices</h2><p>Third-party vendors, including Google, use cookies to serve ads based on a user’s prior visits to this website or other websites. Google's use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites on the Internet. You may opt out of personalized advertising by visiting <a href="https://adssettings.google.com/" rel="nofollow noopener">Google Ads Settings</a>. Alternatively, you can opt out of a third-party vendor’s use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" rel="nofollow noopener">aboutads.info/choices</a>. For more information, see <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener">how Google uses information from sites or apps that use its services</a>.</p>
+
+    <h2>Google advertising cookies and your choices</h2>
+    <p>
+      When AdSense is enabled after Accept, third-party vendors including Google may use cookies to serve and measure
+      ads. You may opt out of personalized advertising at
+      <a href="https://adssettings.google.com/" rel="nofollow noopener">Google Ads Settings</a>
+      or <a href="https://www.aboutads.info/choices/" rel="nofollow noopener">aboutads.info/choices</a>.
+      See also
+      <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener">how Google uses information from sites or apps that use its services</a>.
+      Accept and Reject are equally available on the banner; Cookie settings in the footer withdraws consent.
+    </p>
 
     <h2>Cookies and affiliate tracking</h2>
     <p>
-      Apart from the cookies set by Google for advertising and the Google Analytics cookies set only if you accept them, this site does not set cookies of its own. We store your cookie choice in your browser's local storage. We do not
-      currently run affiliate tracking. If we add affiliate links in future, we will update this policy and our
+      Apart from Google Analytics cookies set only if you accept, this build does not set advertising cookies of its
+      own. We store your cookie choice in your browser's local storage. We do not currently run affiliate tracking. If
+      we add affiliate links in future, we will update this policy and our
       <a href="/disclosure/">Affiliate disclosure</a> before they go live.
     </p>
 

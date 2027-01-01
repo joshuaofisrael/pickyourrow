@@ -4,6 +4,7 @@ import SeatMap from '../../../../../components/SeatMap.astro';
 import OverheadView from '../../../../../components/OverheadView.astro';
 import BookingCTA from '../../../../../components/BookingCTA.astro';
 import Byline from '../../../../../components/Byline.astro';
+import ProvenancePanel from '../../../../../components/ProvenancePanel.astro';
 import RelatedReads from '../../../../../components/RelatedReads.astro';
 import CompareBox from '../../../../../components/CompareBox.astro';
 import { airlines, aircraftConfigs, layoutString } from '../../../../../data';
@@ -309,9 +310,12 @@ const compareLinks = [
       </>
     )}
 
+    <ProvenancePanel airline={airline} aircraftType={config.aircraftType} lastChecked="2026-11-20" />
+
     <h2>Trust signals</h2>
     <ul class="clean">
-      <li>Original SVG schematics only. Never scraped competitor maps.</li>
+      <li>Original SVG schematics only. We do not scrape SeatGuru, aeroLOPA, or airline PDF diagrams.</li>
+      <li>No seat, fare, or baggage figure on this page is a guarantee. Confirm with {airline.name}.</li>
       <li><a href="/methodology/">Methodology</a> explains editorial scores versus regulatory facts.</li>
       <li><a href="/about/">About</a> · <a href="/contact/">Contact</a> · <a href="/disclosure/">Affiliate disclosure</a></li>
     </ul>
