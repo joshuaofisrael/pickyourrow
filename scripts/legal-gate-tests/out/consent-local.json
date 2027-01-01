@@ -1,0 +1,164 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "note": "Real geo-IP cannot be simulated in Playwright; EEA-like is locale/timezone only. GPC scenario sets Sec-GPC header and navigator.globalPrivacyControl.",
+  "results": [
+    {
+      "name": "US-like (en-US, America/New_York)",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpcHeader": false,
+      "emulateGpc": false,
+      "phases": {
+        "1_first_load_before_interaction": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {},
+          "bannerButtons": {
+            "bothPresent": true,
+            "accMinHeight": "44px",
+            "rejMinHeight": "44px"
+          }
+        },
+        "2_after_reject": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "3_after_withdraw": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "4_after_accept": {
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "gaCookies": [
+            "_ga_V69JBP9Y09",
+            "_ga"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted",
+            "pyr-consent": "granted"
+          },
+          "bannerButtons": null
+        }
+      },
+      "pass": true,
+      "afterAcceptHasAds": false,
+      "afterAcceptHasGa": true
+    },
+    {
+      "name": "EEA-like locale (de-DE, Europe/Berlin) — geo-IP NOT simulated",
+      "locale": "de-DE",
+      "timezoneId": "Europe/Berlin",
+      "gpcHeader": false,
+      "emulateGpc": false,
+      "phases": {
+        "1_first_load_before_interaction": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {},
+          "bannerButtons": {
+            "bothPresent": true,
+            "accMinHeight": "44px",
+            "rejMinHeight": "44px"
+          }
+        },
+        "2_after_reject": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "3_after_withdraw": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "4_after_accept": {
+          "trackingRequests": [
+            "https://www.googletagmanager.com/gtag/js",
+            "https://www.google-analytics.com/g/collect"
+          ],
+          "gaCookies": [
+            "_ga_V69JBP9Y09",
+            "_ga"
+          ],
+          "localStorage": {
+            "mtm-analytics-consent": "granted",
+            "pyr-consent": "granted"
+          },
+          "bannerButtons": null
+        }
+      },
+      "pass": true,
+      "afterAcceptHasAds": false,
+      "afterAcceptHasGa": true
+    },
+    {
+      "name": "US-like with Sec-GPC: 1 + navigator.globalPrivacyControl",
+      "locale": "en-US",
+      "timezoneId": "America/New_York",
+      "gpcHeader": true,
+      "emulateGpc": true,
+      "phases": {
+        "1_first_load_before_interaction": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "2_after_reject": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "3_after_withdraw": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        },
+        "4_after_accept": {
+          "trackingRequests": [],
+          "gaCookies": [],
+          "localStorage": {
+            "mtm-analytics-consent": "denied",
+            "pyr-consent": "denied"
+          },
+          "bannerButtons": null
+        }
+      },
+      "pass": true,
+      "afterAcceptHasAds": false,
+      "afterAcceptHasGa": false
+    }
+  ]
+}

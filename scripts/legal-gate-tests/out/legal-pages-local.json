@@ -1,0 +1,61 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "findings": [
+    {
+      "url": "http://127.0.0.1:4321/privacy/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/terms/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/disclaimer/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/disclosure/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/image-policy/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/methodology/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/contact/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    },
+    {
+      "url": "http://127.0.0.1:4321/about/",
+      "status": 200,
+      "missingPatterns": [],
+      "hasCookieSettingsControl": true,
+      "ok": true
+    }
+  ]
+}

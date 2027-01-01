@@ -1,0 +1,23 @@
+{
+  "base": "http://127.0.0.1:4321",
+  "reports": [
+    {
+      "url": "http://127.0.0.1:4321/",
+      "violations": [],
+      "passes": 25,
+      "incomplete": 1
+    },
+    {
+      "url": "http://127.0.0.1:4321/privacy/",
+      "violations": [],
+      "passes": 23,
+      "incomplete": 0
+    },
+    {
+      "url": "http://127.0.0.1:4321/airlines/delta/737-900er/seat-map/",
+      "violations": [],
+      "passes": 28,
+      "incomplete": 3
+    }
+  ]
+}

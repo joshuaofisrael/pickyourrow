@@ -23,8 +23,8 @@ const prepared = items.slice(0, 4).map((item) => ({
     <ul class="related-reads-grid">
       {prepared.map((item) => (
         <li class="related-read-card">
-          <span class="related-read-thumb">
-            <a href={item.href}>
+          <a class="related-read-body" href={item.href}>
+            <span class="related-read-thumb">
               <img
                 src={`/images/photos/${item.photo}-sm.webp`}
                 alt=""
@@ -33,13 +33,11 @@ const prepared = items.slice(0, 4).map((item) => ({
                 loading="lazy"
                 decoding="async"
               />
-            </a>
-            <a class="ai-tag" href="/image-policy/">AI image</a>
-          </span>
-          <a class="related-read-body" href={item.href}>
+            </span>
             <span class="related-read-title">{item.title}</span>
             {item.description && <span class="related-read-desc">{item.description}</span>}
           </a>
+          <a class="ai-tag" href="/image-policy/">AI image policy</a>
         </li>
       ))}
     </ul>

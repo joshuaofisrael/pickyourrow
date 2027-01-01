@@ -3,6 +3,7 @@ import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SeatMap from '../../../../components/SeatMap.astro';
 import BookingCTA from '../../../../components/BookingCTA.astro';
 import Byline from '../../../../components/Byline.astro';
+import ProvenancePanel from '../../../../components/ProvenancePanel.astro';
 import RelatedReads from '../../../../components/RelatedReads.astro';
 import CompareBox from '../../../../components/CompareBox.astro';
 import { aircraftConfigs } from '../../../../data';
@@ -226,6 +227,8 @@ const moreAdvice = guides
         ))}
       </tbody>
     </table>
+
+    <ProvenancePanel airline={airline} aircraftType={config.aircraftType} lastChecked="2026-11-20" />
 
     <h2>FAQ and objections</h2>
     <div class="prose faq-block">

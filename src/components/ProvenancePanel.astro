@@ -1,0 +1,88 @@
+---
+import type { Airline } from '../data/types';
+import { LEGAL_FLAGS } from '../lib/legalFlags';
+
+interface Props {
+  airline: Airline;
+  aircraftType: string;
+  /** ISO date shown as the review / last-checked stamp for listed sources. */
+  lastChecked?: string;
+}
+
+const { airline, aircraftType, lastChecked = '2026-11-20' } = Astro.props;
+const sources = airline.sources ?? [];
+const hasOfficialSources = sources.some((s) => typeof s.url === 'string' && s.url.startsWith('http'));
+const showHold =
+  LEGAL_FLAGS.LEGAL_HOLD_UNSOURCED_CABIN_CLAIMS && !hasOfficialSources;
+const checkedLabel = new Date(`${lastChecked}T12:00:00Z`).toLocaleDateString('en-US', {
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
+---
+<aside class="provenance-panel" aria-labelledby="provenance-heading">
+  <h2 id="provenance-heading">Sources, dates, and limits</h2>
+  <p>
+    This {airline.name} {aircraftType} drawing is an original Pick Your Row schematic for planning.
+    It is <strong>not</strong> an official airline diagram, not a SeatGuru or aeroLOPA extract, and not a guarantee
+    that your flight matches these rows. Seat, fare, and baggage rules change. Confirm the live map and product rules
+    on {airline.name}&apos;s own site before you pay.
+  </p>
+
+  {showHold ? (
+    <p class="provenance-hold" role="status">
+      <strong>Provenance hold (feature flag LEGAL_HOLD_UNSOURCED_CABIN_CLAIMS):</strong>
+      this carrier hub does not yet list a timestamped official airline source URL in our data pack.
+      The schematic remains published as an illustrative original drawing, but fare, baggage, and seat-product claims
+      for this airline should be treated as unverified until an official page is cited with a last-checked date.
+      Owner follow-up: Joshua / counsel for rights evidence if any third-party diagram was used historically.
+    </p>
+  ) : (
+    <p>
+      Official pages we cite for this airline (opened or recorded with last-checked dates in the notes where present).
+      Figures and layouts are not guaranteed after the check date.
+    </p>
+  )}
+
+  {hasOfficialSources && (
+    <ol class="sources">
+      {sources.map((s) => (
+        <li>
+          <a href={s.url} rel="noopener noreferrer">{s.label}</a>
+          {s.note ? `. ${s.note}` : '.'}
+          {' '}Last checked reference date on this page: {checkedLabel}.
+        </li>
+      ))}
+    </ol>
+  )}
+
+  <p class="muted">
+    Methodology for how we draw maps (and what we do not scrape) is on the
+    <a href="/methodology/">Methodology</a> page. Affiliate status is on the
+    <a href="/disclosure/">Affiliate disclosure</a>. Accuracy limits are on the
+    <a href="/disclaimer/">Disclaimer</a>.
+  </p>
+</aside>
+
+<style>
+  .provenance-panel {
+    margin: 1.5rem 0;
+    padding: 1rem 1.1rem;
+    border-left: 3px solid #0b3d5c;
+    background: linear-gradient(180deg, #f3f7fa 0%, #eef3f7 100%);
+  }
+  .provenance-panel h2 {
+    margin-top: 0;
+    font-size: 1.15rem;
+  }
+  .provenance-hold {
+    border: 1px solid #b45309;
+    background: #fff7ed;
+    padding: 0.75rem 0.9rem;
+  }
+  .provenance-panel .sources {
+    margin: 0.75rem 0;
+    padding-left: 1.2rem;
+  }
+</style>

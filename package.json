@@ -7,14 +7,19 @@
     "dev": "astro dev",
     "build": "python3 scripts/legal_gate.py check --no-queue && node scripts/check-seat-pitch-csv.mjs && astro build && node scripts/check-leaf-titles.mjs && node scripts/check-type-hub-titles.mjs && node scripts/check-internal-links.mjs && node scripts/indexnow-manifest.mjs && node scripts/sitemap-lastmod.mjs",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "test:consent": "node scripts/legal-gate-tests/consent-check.mjs",
+    "test:a11y": "node scripts/legal-gate-tests/a11y-check.mjs",
+    "test:legal-pages": "node scripts/legal-gate-tests/legal-pages-check.mjs"
   },
   "dependencies": {
     "astro": "^5.1.0"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
-    "@astrojs/sitemap": "^3.2.0"
+    "@astrojs/sitemap": "^3.2.0",
+    "@axe-core/playwright": "^4.14.1",
+    "playwright": "^1.66.1",
+    "typescript": "^5.7.0"
   },
   "engines": {
     "node": ">=20.3.0"
